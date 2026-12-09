@@ -24,7 +24,8 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "AI 应用工程的本质仍是扎实的软件工程——先把异步代码基础和 LLM 工作机制摸透。"
     },
     {
       "id": "python-async",
@@ -33,7 +34,9 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "熟练掌握 Python asyncio 并发、Type Hints、Pydantic 校验与 FastAPI（或 TypeScript 全栈）。",
+      "link": "/languages/python"
     },
     {
       "id": "llm-basics",
@@ -42,7 +45,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "理解 Token 切分、上下文窗口限制、采样参数（Temperature/Top-P）、KV Cache 与首字延迟（TTFT）。"
     },
     {
       "id": "api-sdk",
@@ -51,7 +55,15 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "直接用原生 SDK 封装带超时、指数退避重试、SSE 流式输出与 Token 成本统计的调用层。",
+      "resources": [
+        {
+          "label": "OpenAI Cookbook",
+          "url": "https://cookbook.openai.com/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "prompt-struct",
@@ -60,7 +72,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "把概率性的文本生成约束为确定、可解析、可编程调用的软件模块。"
     },
     {
       "id": "prompt-design",
@@ -69,7 +82,15 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "写清楚角色目标、硬性约束、边界拒答策略与高代表性 Few-shot 示例，拒绝玄学堆砌长文。",
+      "resources": [
+        {
+          "label": "Anthropic 提示工程指南",
+          "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "structured-out",
@@ -78,7 +99,8 @@
       "position": {
         "x": 464,
         "y": 448
-      }
+      },
+      "summary": "借助 JSON Schema / Pydantic / Zod 强制模型输出严格类型化 JSON，让下游代码可靠消费。"
     },
     {
       "id": "tool-calling",
@@ -87,7 +109,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "掌握 Function Calling 协议往返：模型输出结构化意图 → 服务端执行真实逻辑 → 回传结果继续生成。"
     },
     {
       "id": "rag",
@@ -96,7 +119,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "让大模型基于你的最新私有文档精准作答，核心瓶颈通常在“检索召回”而非“模型生成”。"
     },
     {
       "id": "embeddings",
@@ -105,7 +129,8 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "做好文档解析（保留表格与标题结构）、合理切块（Chunking + 重叠窗口）与向量化编码。"
     },
     {
       "id": "vector-hybrid",
@@ -114,7 +139,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "单独向量检索常漏掉专有名词与精确编号，生产级 RAG 强烈建议采用「向量 + BM25 混合检索」。"
     },
     {
       "id": "rerank",
@@ -123,7 +149,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "对粗召回结果引入 Rerank 模型精排，并强制输出可核验的原文引用溯源与无答案拒答。"
     },
     {
       "id": "evals",
@@ -132,7 +159,8 @@
       "position": {
         "x": 192,
         "y": 912
-      }
+      },
+      "summary": "区分玩具 Demo 和可维护 AI 应用的关键：用量化评测驱动每一次 Prompt 和检索改动。"
     },
     {
       "id": "eval-dataset",
@@ -141,7 +169,8 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "收集至少 50~100 条覆盖典型需求与刁钻边界的黄金测试集，每次改动自动回归跑分。"
     },
     {
       "id": "llm-judge",
@@ -150,7 +179,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "优先用确定性规则断言（格式/召回率/工具命中），开放问答质量再辅以校准过的 LLM-as-a-Judge。"
     },
     {
       "id": "tracing-cost",
@@ -159,7 +189,8 @@
       "position": {
         "x": 464,
         "y": 968
-      }
+      },
+      "summary": "接入链路追踪（如 Langfuse / OpenTelemetry），监控每一步上下文、P95 延迟与单次请求成本。"
     },
     {
       "id": "agent-workflow",
@@ -168,7 +199,9 @@
       "position": {
         "x": 568,
         "y": 1144
-      }
+      },
+      "summary": "把单次模型调用升级为多步编排与外部工具协作，同时严守安全边界。",
+      "link": "/ai-data/ai-agents"
     },
     {
       "id": "workflows",
@@ -177,7 +210,15 @@
       "position": {
         "x": 296,
         "y": 1088
-      }
+      },
+      "summary": "优先用清晰的确定性工作流（路由、并行拆解、生成-反思验证）解决问题，必要时再交由自主 Agent。",
+      "resources": [
+        {
+          "label": "Building Effective Agents",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "mcp-tools",
@@ -186,7 +227,8 @@
       "position": {
         "x": 296,
         "y": 1144
-      }
+      },
+      "summary": "通过标准化的 MCP 协议安全接入数据库、GitHub、文档与内部 API 工具生态。"
     },
     {
       "id": "guardrails",
@@ -195,7 +237,8 @@
       "position": {
         "x": 296,
         "y": 1200
-      }
+      },
+      "summary": "对输入输出设置安全护栏：防范提示注入、敏感隐私泄露（PII）以及高风险写操作越权。"
     },
     {
       "id": "finetune-deploy",
@@ -204,7 +247,8 @@
       "position": {
         "x": 192,
         "y": 1376
-      }
+      },
+      "summary": "理清微调与推理部署的真实边界，避免盲目烧卡炼丹。"
     },
     {
       "id": "lora-sft",
@@ -215,7 +259,15 @@
         "y": 1320
       },
       "choice": "alternative",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "记住取舍：补新知识优先 RAG；固定格式风格、领域专有小模型降本提速再考虑 SFT / LoRA 微调。",
+      "resources": [
+        {
+          "label": "Hugging Face Learn",
+          "url": "https://huggingface.co/learn",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "vllm-ollama",
@@ -224,7 +276,8 @@
       "position": {
         "x": 464,
         "y": 1376
-      }
+      },
+      "summary": "本机验证开源模型用 Ollama，生产高吞吐私有部署学习 vLLM、量化（AWQ/FP8）与批处理调度。"
     },
     {
       "id": "prod-app",
@@ -233,7 +286,8 @@
       "position": {
         "x": 464,
         "y": 1432
-      }
+      },
+      "summary": "上线一个完整可访问的 AI 应用，附带评测优化对比报告与延迟/成本治理复盘。"
     }
   ],
   "edges": [

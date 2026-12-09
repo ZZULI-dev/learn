@@ -24,7 +24,8 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "打通前后端的第一步，是用扎实的 Web 基础把浏览器、协议与版本控制串成一体。"
     },
     {
       "id": "html-css",
@@ -33,7 +34,9 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "熟练掌握语义化 HTML、Flexbox/Grid 与移动端响应式适配，快速搭出舒服的界面。",
+      "link": "/core-skills/html-css"
     },
     {
       "id": "ts-js",
@@ -42,7 +45,9 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "全栈效率最高的选择是统一使用 TypeScript，让前后端共享类型定义与校验 Schema。",
+      "link": "/languages/typescript"
     },
     {
       "id": "http-git",
@@ -51,7 +56,9 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "吃透 HTTP 联调、Cookie/CORS 与 Git 协作流，前后端一人开发同样需要清晰提交历史。",
+      "link": "/core-skills/http"
     },
     {
       "id": "frontend-stack",
@@ -60,7 +67,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "选择一套现代元框架（Meta-framework），省去大量重复胶水代码，专注产品交付。"
     },
     {
       "id": "react-next",
@@ -71,7 +79,15 @@
         "y": 392
       },
       "choice": "recommended",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "全球最主流的全栈 React 方案，支持 Server Components、Route Handlers 与灵活部署。",
+      "resources": [
+        {
+          "label": "Next.js 官方 Learn 课程",
+          "url": "https://nextjs.org/learn",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "vue-nuxt",
@@ -82,7 +98,15 @@
         "y": 448
       },
       "choice": "alternative",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "如果你偏爱 Vue 生态，Nuxt 3 提供了同样丝滑的全栈目录约定与 Nitro 服务端引擎。",
+      "resources": [
+        {
+          "label": "Nuxt 官方文档",
+          "url": "https://nuxt.com/docs",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "tailwind-ui",
@@ -91,7 +115,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "搭配 Tailwind CSS 与无障碍组件原语（如 shadcn/ui、Radix/Reka UI）高效做出精致界面。"
     },
     {
       "id": "backend-api",
@@ -100,7 +125,9 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "补齐服务端思维：接口契约、身份权限、外部文件与异步耗时任务处理。",
+      "link": "/directions/backend"
     },
     {
       "id": "api-routes",
@@ -109,7 +136,8 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "根据项目规模选用 REST API、tRPC 或 Server Actions，保持边界清晰与运行时参数校验。"
     },
     {
       "id": "auth-session",
@@ -118,7 +146,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "实现安全的邮箱/OAuth 登录、HttpOnly Cookie 会话管理与资源归属权限校验。"
     },
     {
       "id": "file-jobs",
@@ -127,7 +156,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "学会用 S3 兼容对象存储（如 R2/MinIO）做直传，用后台队列与定时任务解耦发邮件等慢操作。"
     },
     {
       "id": "data-layer",
@@ -136,7 +166,9 @@
       "position": {
         "x": 192,
         "y": 912
-      }
+      },
+      "summary": "全栈最怕“只会调 ORM 却不懂底层表设计”，务必兼顾开发效率与数据库基本功。",
+      "link": "/core-skills/sql"
     },
     {
       "id": "postgres",
@@ -147,7 +179,8 @@
         "y": 856
       },
       "choice": "recommended",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "首选 PostgreSQL 作为主力数据库，覆盖关系事务、JSONB、全文搜索乃至向量检索。"
     },
     {
       "id": "orm",
@@ -156,7 +189,15 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "使用 Drizzle 或 Prisma 管理 Schema 迁移和类型安全查询，同时养成查看慢 SQL 执行计划的习惯。",
+      "resources": [
+        {
+          "label": "Drizzle ORM 文档",
+          "url": "https://orm.drizzle.team/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "redis-cache",
@@ -165,7 +206,8 @@
       "position": {
         "x": 464,
         "y": 968
-      }
+      },
+      "summary": "引入 Redis 处理限流、验证码、热点缓存与短生命周期会话数据。"
     },
     {
       "id": "deploy-ops",
@@ -174,7 +216,8 @@
       "position": {
         "x": 568,
         "y": 1144
-      }
+      },
+      "summary": "自己写的代码自己上线，跑通从 git push 到公网 HTTPS 可访问的完整流程。"
     },
     {
       "id": "docker-compose",
@@ -183,7 +226,9 @@
       "position": {
         "x": 296,
         "y": 1088
-      }
+      },
+      "summary": "用 Docker Compose 在本地与服务器一键编排全栈应用、数据库与反向代理。",
+      "link": "/core-skills/docker"
     },
     {
       "id": "vercel-vps",
@@ -192,7 +237,8 @@
       "position": {
         "x": 296,
         "y": 1144
-      }
+      },
+      "summary": "快速原型可用 Vercel / Cloudflare 零运维托管；进阶务必亲手在云服务器配一次 Nginx/Caddy + HTTPS。"
     },
     {
       "id": "ci-cd",
@@ -201,7 +247,8 @@
       "position": {
         "x": 296,
         "y": 1200
-      }
+      },
+      "summary": "配置 GitHub Actions 在每次 PR/Push 时自动跑类型检查、测试与构建，守住主干质量。"
     },
     {
       "id": "product-delivery",
@@ -210,7 +257,8 @@
       "position": {
         "x": 192,
         "y": 1376
-      }
+      },
+      "summary": "全栈最大的乐趣在于能独立把点子做成可访问的产品，再按真实用户反馈继续迭代。"
     },
     {
       "id": "seo-perf",
@@ -219,7 +267,8 @@
       "position": {
         "x": 464,
         "y": 1320
-      }
+      },
+      "summary": "配置好 Meta/OG 标签、Sitemap、图片优化与缓存策略，让产品打开快且能被搜到。"
     },
     {
       "id": "monitoring",
@@ -228,7 +277,8 @@
       "position": {
         "x": 464,
         "y": 1376
-      }
+      },
+      "summary": "接入错误追踪（如 Sentry）、关键业务日志与基础访问统计，告别上线后两眼一抹黑。"
     },
     {
       "id": "payments-mvp",
@@ -237,7 +287,15 @@
       "position": {
         "x": 464,
         "y": 1432
-      }
+      },
+      "summary": "学会砍需求：两周内先上线解决核心痛点的最小可用版本（MVP），拿到真实反馈再做加法。",
+      "resources": [
+        {
+          "label": "Full Stack Open 中文课",
+          "url": "https://fullstackopen.com/zh/",
+          "type": "course"
+        }
+      ]
     }
   ],
   "edges": [

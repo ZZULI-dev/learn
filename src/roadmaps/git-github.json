@@ -24,7 +24,15 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "先记住“工作区 → 暂存区 → 本地仓库”三个区域，后面的 Git 命令就很容易理解了。",
+      "resources": [
+        {
+          "label": "Pro Git 免费中文书",
+          "url": "https://git-scm.com/book/zh/v2",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "init-commit",
@@ -33,7 +41,8 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "熟练使用 git init/clone、git add（推荐 git add -p 精确暂存）与小步原子化的 git commit。"
     },
     {
       "id": "log-diff",
@@ -42,7 +51,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "提交前用 git status 和 git diff 自查每一行改动，用 git log --oneline --graph 清晰俯瞰提交树。"
     },
     {
       "id": "gitignore",
@@ -51,7 +61,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "项目第一天就写好 .gitignore，严禁提交 .env 密钥、node_modules 与构建产物，推荐遵循 Conventional Commits。"
     },
     {
       "id": "branch-merge",
@@ -60,7 +71,15 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "Git 分支本质只是极轻量的提交指针，放心为每个新特性或 Bug 修复开独立分支。",
+      "resources": [
+        {
+          "label": "Learn Git Branching 互动沙盒",
+          "url": "https://learngitbranching.js.org/?locale=zh_CN",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "branch-switch",
@@ -69,7 +88,8 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "优先用语义清晰的 git switch -c 与 git merge；保持 main 分支随时可构建、可发布。"
     },
     {
       "id": "conflict",
@@ -78,7 +98,8 @@
       "position": {
         "x": 464,
         "y": 448
-      }
+      },
+      "summary": "遇到合并冲突别慌！看懂 <<<< ==== >>>> 标记，与队友确认保留哪侧逻辑后再 git add 并继续完成合并。"
     },
     {
       "id": "rebase-stash",
@@ -87,7 +108,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "用 git stash 临时收起半成品改动；用 git pull --rebase / 交互式 rebase 整理自己未推送的本地提交。"
     },
     {
       "id": "undo-rescue",
@@ -96,7 +118,15 @@
       "position": {
         "x": 568,
         "y": 652
-      }
+      },
+      "summary": "掌握撤销与救火三件套，就算把分支操作乱了也能从容找回，再也不用删仓库重来。",
+      "resources": [
+        {
+          "label": "Oh Shit, Git!?! 救火指南",
+          "url": "https://ohshitgit.com/zh",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "restore-reset",
@@ -105,7 +135,8 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "分清 git restore（丢工作区改动）、git reset（移动本地分支指针）与 git revert（生成反向提交，安全撤销公共历史）。"
     },
     {
       "id": "reflog-bisect",
@@ -114,7 +145,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "git reflog 通常能找回误删的提交；git bisect 可以用二分法快速定位引入 Bug 的那次提交。"
     },
     {
       "id": "github-collab",
@@ -123,7 +155,8 @@
       "position": {
         "x": 192,
         "y": 856
-      }
+      },
+      "summary": "把代码托管到 GitHub，掌握全球软件工程通用的远程协作与代码评审流程。"
     },
     {
       "id": "ssh-remote",
@@ -132,7 +165,8 @@
       "position": {
         "x": 464,
         "y": 800
-      }
+      },
+      "summary": "生成 Ed25519 SSH 密钥并配置到 GitHub，告别反复输密码；理清 origin 与 upstream 远程别名。"
     },
     {
       "id": "pr-review",
@@ -141,7 +175,8 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "熟悉 Fork/特性分支 → 小步提交 → 提 PR 评审 → 修改合并的完整远程协作流程。"
     },
     {
       "id": "issues-wiki",
@@ -150,7 +185,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "配好 Issue 模板、标签、PR 模板和 Releases，仓库协作起来会清楚很多。"
     },
     {
       "id": "automation",
@@ -159,7 +195,8 @@
       "position": {
         "x": 568,
         "y": 1088
-      }
+      },
+      "summary": "借助 GitHub 生态把测试、构建、部署与开源协作全部自动化。"
     },
     {
       "id": "gh-actions",
@@ -168,7 +205,8 @@
       "position": {
         "x": 296,
         "y": 1032
-      }
+      },
+      "summary": "编写 .github/workflows/*.yml，每次提交自动跑 Lint、单测与静态构建，守住代码质量防线。"
     },
     {
       "id": "gh-pages",
@@ -177,7 +215,8 @@
       "position": {
         "x": 296,
         "y": 1088
-      }
+      },
+      "summary": "免费把个人博客、项目文档站或课程作品自动部署到公网 HTTPS 地址。"
     },
     {
       "id": "open-source",
@@ -186,7 +225,9 @@
       "position": {
         "x": 296,
         "y": 1144
-      }
+      },
+      "summary": "从给 ZZULI.dev 或常用开源库修一个错别字、补一个测试开始，发出你的第一个真实开源 PR！",
+      "link": "/contributing/guide"
     }
   ],
   "edges": [

@@ -24,7 +24,15 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "熟悉无图形界面的终端操作，告别鼠标点点点，打通服务器与容器的通用工作环境。",
+      "resources": [
+        {
+          "label": "MIT Missing Semester 中文版",
+          "url": "https://missing-semester-cn.github.io/",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "fhs-tree",
@@ -33,7 +41,8 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "记住关键目录分工：/etc（配置）、/var/log（日志）、/home（用户）、/tmp（临时）与 /proc（内核虚拟文件）。"
     },
     {
       "id": "file-ops",
@@ -42,7 +51,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "熟练组合 ls -la、find、grep/rg、less、tail -f 与 tar 打包解压，敲 rm -rf 前务必确认路径。"
     },
     {
       "id": "vim-nano",
@@ -51,7 +61,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "至少掌握 Vim 生存与高频键位（i 插入、Esc、/ 搜索、dd 删行、:wq 保存、:q! 强制退出），远程改配置极省心。"
     },
     {
       "id": "perm-proc",
@@ -60,7 +71,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "理解多用户权限隔离与进程生命周期，是保障服务器安全和稳定运维的关键。"
     },
     {
       "id": "chmod-chown",
@@ -69,7 +81,8 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "吃透 rwx 数字权限（644/755/600）、用户组归属 chown 与 sudo 最小权限原则，平时绝不用 root 裸奔。"
     },
     {
       "id": "process-mgmt",
@@ -78,7 +91,8 @@
       "position": {
         "x": 464,
         "y": 448
-      }
+      },
+      "summary": "用 ps aux、top/htop 观察进程资源，分清 SIGTERM（优雅停机）与 SIGKILL（kill -9 强杀）区别。"
     },
     {
       "id": "systemd",
@@ -87,7 +101,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "学会编写简单 .service 文件托管后台服务，用 systemctl 启停开机自启，用 journalctl -f 实时查日志。"
     },
     {
       "id": "net-pkg",
@@ -96,7 +111,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "掌握远程连接、网络连通性诊断、包管理与磁盘体检，轻松搞定云主机日常维护。"
     },
     {
       "id": "ssh-scp",
@@ -105,7 +121,8 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "配置 ~/.ssh/config 别名与公钥免密登录，掌握 rsync 增量同步文件与 ssh -L 本地端口转发。"
     },
     {
       "id": "net-tools",
@@ -114,7 +131,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "熟练运用 ss -tulpn 查端口占用、curl -i 测接口、dig 查 DNS，并用 UFW/firewalld 收敛暴露端口。"
     },
     {
       "id": "pkg-disk",
@@ -123,7 +141,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "熟悉 apt/dnf 包管理和软件源配置，会用 df -h、du -sh * 和 free -h 快速排查磁盘或内存占用。"
     },
     {
       "id": "scripting-env",
@@ -132,7 +151,9 @@
       "position": {
         "x": 192,
         "y": 884
-      }
+      },
+      "summary": "学会把零散命令通过管道和定时任务串成自动化工作流。",
+      "link": "/core-skills/bash"
     },
     {
       "id": "pipes-redir",
@@ -141,7 +162,8 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "吃透标准输入/输出/错误重定向（>、>>、2>&1）与管道 |，配合 grep/sed/awk 快速提炼海量日志。"
     },
     {
       "id": "env-cron",
@@ -150,7 +172,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "理解环境变量与 PATH 查找顺序，配置 .bashrc/.zshrc 提效，并用 crontab/systemd timer 跑定时任务。"
     },
     {
       "id": "server-ops",
@@ -159,7 +182,15 @@
       "position": {
         "x": 568,
         "y": 1060
-      }
+      },
+      "summary": "在真实或模拟环境中练就冷静排查故障的系统思维。",
+      "resources": [
+        {
+          "label": "OverTheWire: Bandit 命令行闯关",
+          "url": "https://overthewire.org/wargames/bandit/",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "logs-debug",
@@ -168,7 +199,8 @@
       "position": {
         "x": 296,
         "y": 1032
-      }
+      },
+      "summary": "牢记 Linux 排障四步体检：看日志 → 查端口与进程 → 看磁盘内存 CPU → 核对文件权限。"
     },
     {
       "id": "docker-wsl",
@@ -177,7 +209,9 @@
       "position": {
         "x": 296,
         "y": 1088
-      }
+      },
+      "summary": "Windows 直接用 WSL2 Ubuntu，再配合 Docker 或一台学生云服务器完整上线并维护一个真实服务。",
+      "link": "/core-skills/docker"
     }
   ],
   "edges": [

@@ -24,7 +24,8 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "安全建立在扎实的开发与系统功底之上——不懂正常系统如何运行，就无法真正看清它哪里会漏。"
     },
     {
       "id": "tcp-http",
@@ -33,7 +34,9 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "吃透 TCP/IP 协议栈、DNS、TLS 握手与 HTTP 报文细节，是分析一切网络攻防流量的基础。",
+      "link": "/core-skills/http"
     },
     {
       "id": "linux-win",
@@ -42,7 +45,9 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "熟悉 Linux 权限/进程/日志与 Windows 注册表/服务/域环境，能快速定位异常驻留与提权路径。",
+      "link": "/core-skills/linux"
     },
     {
       "id": "python-c",
@@ -51,7 +56,9 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "用 Python 高效编写漏洞验证（PoC）与自动化脚本；走二进制安全方向则必须精通 C 与内存模型。",
+      "link": "/languages/python"
     },
     {
       "id": "security-basics",
@@ -60,7 +67,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "建立现代密码学通识、身份认证边界认知，以及必须牢记的法律法规与授权红线。"
     },
     {
       "id": "crypto-basics",
@@ -69,7 +77,8 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "分清对称加密（AES）、非对称加密（RSA/ECC）、单向哈希（SHA-256/Argon2）与签名验签的正确用法。"
     },
     {
       "id": "auth-pki",
@@ -78,7 +87,8 @@
       "position": {
         "x": 464,
         "y": 448
-      }
+      },
+      "summary": "理解 HTTPS 证书链与中间人攻击防护，以及 Cookie/Session/JWT/OAuth 常见的认证设计缺陷。"
     },
     {
       "id": "legal-ethics",
@@ -87,7 +97,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "底线：严禁对任何未获明确书面授权的系统做测试或扫描，所有练习严格限定在本地与授权靶场。"
     },
     {
       "id": "web-security",
@@ -96,7 +107,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "最适合入门与就业的主流赛道，重点掌握漏洞成因、利用链路与业务代码层面的彻底修复。"
     },
     {
       "id": "owasp-top10",
@@ -105,7 +117,20 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "吃透 SQL 注入、XSS、CSRF、SSRF、越权（IDOR）、文件上传与反序列化漏洞的原理和防御方案。",
+      "resources": [
+        {
+          "label": "PortSwigger 免费 Web 安全靶场",
+          "url": "https://portswigger.net/web-security",
+          "type": "practice"
+        },
+        {
+          "label": "OWASP Cheat Sheet 防御手册",
+          "url": "https://cheatsheetseries.owasp.org/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "burp-suite",
@@ -114,7 +139,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "熟练使用 Burp Suite 代理抓包、Repeater 重放改包与请求分析，观察应用真实交互边界。"
     },
     {
       "id": "code-audit",
@@ -123,7 +149,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "学会顺着“外部可控输入（Source）→ 危险执行点（Sink）”读懂源码并发现隐蔽的业务逻辑漏洞。"
     },
     {
       "id": "binary-track",
@@ -132,7 +159,9 @@
       "position": {
         "x": 192,
         "y": 912
-      }
+      },
+      "summary": "偏底层极客的高壁垒方向，适合热爱逆向分析、操作系统底层和漏洞挖掘的同学选修。",
+      "link": "/languages/c"
     },
     {
       "id": "assembly",
@@ -143,7 +172,8 @@
         "y": 856
       },
       "choice": "alternative",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "读懂 x86-64 / ARM 常见指令、调用约定、函数栈帧布局与编译器生成的机器代码逻辑。"
     },
     {
       "id": "reverse-eng",
@@ -154,7 +184,15 @@
         "y": 912
       },
       "choice": "alternative",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "熟练使用 Ghidra / IDA Pro 配合动态调试器分析可执行文件结构与核心算法。",
+      "resources": [
+        {
+          "label": "pwn.college 系统安全免费平台",
+          "url": "https://pwn.college/",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "pwn-exploit",
@@ -165,7 +203,8 @@
         "y": 968
       },
       "choice": "alternative",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "理解栈溢出、格式化字符串、堆管理漏洞以及 ASLR/NX/Canary 等现代内存缓解机制。"
     },
     {
       "id": "defense-ops",
@@ -174,7 +213,8 @@
       "position": {
         "x": 568,
         "y": 1144
-      }
+      },
+      "summary": "企业真实招聘需求大且稳定，核心关注检测入侵、阻断攻击、加固基线与事后溯源。"
     },
     {
       "id": "siem-logs",
@@ -183,7 +223,8 @@
       "position": {
         "x": 296,
         "y": 1088
-      }
+      },
+      "summary": "能从 Web 访问日志、系统认证日志和进程审计记录中拼凑出完整攻击时间线。"
     },
     {
       "id": "waf-ids",
@@ -192,7 +233,8 @@
       "position": {
         "x": 296,
         "y": 1144
-      }
+      },
+      "summary": "熟练使用 Wireshark 过滤分析恶意数据包，理解 WAF 规则设计与误报/绕过权衡。"
     },
     {
       "id": "hardening",
@@ -201,7 +243,8 @@
       "position": {
         "x": 296,
         "y": 1200
-      }
+      },
+      "summary": "落实最小权限、端口收敛、补丁管理、密钥轮换以及中毒/被入侵后的标准应急处置流程。"
     },
     {
       "id": "practice",
@@ -210,7 +253,8 @@
       "position": {
         "x": 192,
         "y": 1376
-      }
+      },
+      "summary": "安全能力必须靠合法靶场实操与深度复盘锤炼出来，切忌只背漏洞名词。"
     },
     {
       "id": "ctf-labs",
@@ -219,7 +263,15 @@
       "position": {
         "x": 464,
         "y": 1320
-      }
+      },
+      "summary": "结合 CTF 赛事与 PortSwigger 靶场建立攻防手感，优先打通 Web 或系统单一主线。",
+      "resources": [
+        {
+          "label": "CTF Wiki 中文百科",
+          "url": "https://ctf-wiki.org/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "writeups",
@@ -228,7 +280,8 @@
       "position": {
         "x": 464,
         "y": 1376
-      }
+      },
+      "summary": "用 Docker 复现几个经典历史 CVE 到源码层，顺手写清楚复盘笔记（Writeup）方便回头查阅。"
     },
     {
       "id": "src-bounty",
@@ -237,7 +290,8 @@
       "position": {
         "x": 464,
         "y": 1432
-      }
+      },
+      "summary": "能力成熟后可在各大厂商公开授权的 SRC 平台合规提交有效漏洞，积累真实实战履历。"
     }
   ],
   "edges": [

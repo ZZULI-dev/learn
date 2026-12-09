@@ -24,7 +24,15 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "直接从现代 LTS 版本（JDK 17 / JDK 21）起步，写出简洁规范的面向对象代码。",
+      "resources": [
+        {
+          "label": "Dev.java 官方现代教程",
+          "url": "https://dev.java/learn/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "oop-basics",
@@ -33,7 +41,8 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "理解封装、继承、多态、接口与抽象类，遵守“优先组合而非深层继承”的设计原则。"
     },
     {
       "id": "generics-enum",
@@ -42,7 +51,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "掌握泛型与类型擦除、枚举、注解以及 JDK 17+ 的 record 数据类、switch 模式匹配与 Optional。"
     },
     {
       "id": "exceptions",
@@ -51,7 +61,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "分清受检异常与非受检异常，用 try-with-resources 自动关闭流与连接，避免吞掉异常堆栈。"
     },
     {
       "id": "collections-fp",
@@ -60,7 +71,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "集合底层原理是 Java 面试常考点，Stream API 则是日常处理集合数据很顺手的写法。"
     },
     {
       "id": "list-map-set",
@@ -69,7 +81,8 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "吃透 ArrayList 扩容、HashMap 哈希冲突/红黑树转换、LinkedHashMap 与 ConcurrentHashMap 底层实现。"
     },
     {
       "id": "stream-lambda",
@@ -78,7 +91,8 @@
       "position": {
         "x": 464,
         "y": 448
-      }
+      },
+      "summary": "熟练运用 Lambda、函数式接口与 Stream（filter/map/collect/groupingBy）编写声明式数据处理链。"
     },
     {
       "id": "io-nio",
@@ -87,7 +101,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "了解字符流/字节流、缓冲 I/O、NIO（Buffer/Channel/Selector）基础以及 Jackson JSON 序列化。"
     },
     {
       "id": "jvm-concurrency",
@@ -96,7 +111,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "从“只会写 CRUD”过渡到扎实 Java 后端的关键一块，建议结合工具亲手看一遍而不是纯背。"
     },
     {
       "id": "jvm-memory",
@@ -105,7 +121,8 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "理解类加载双亲委派、堆/栈/元空间、G1/ZGC 垃圾回收思路，会用 jstack/jmap/Arthas 排查内存泄漏。"
     },
     {
       "id": "threads-locks",
@@ -114,7 +131,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "理解 JMM 可见性/有序性、volatile、synchronized 锁升级、ReentrantLock 与 AQS 核心思想。"
     },
     {
       "id": "juc",
@@ -123,7 +141,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "掌握 ThreadPoolExecutor 七大参数与拒绝策略、CAS 原子类、CompletableFuture 与 JDK 21 虚拟线程。"
     },
     {
       "id": "build-test",
@@ -132,7 +151,8 @@
       "position": {
         "x": 192,
         "y": 912
-      }
+      },
+      "summary": "熟练驾驭依赖构建、日志规范与自动化测试，保证大型团队协作秩序。"
     },
     {
       "id": "maven-gradle",
@@ -141,7 +161,8 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "掌握 Maven 生命周期、依赖传递与冲突排除（或 Gradle），能独立配置多模块企业工程。"
     },
     {
       "id": "junit",
@@ -150,7 +171,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "用 JUnit 5 与 Mockito 编写清晰的服务层单元测试，用切片测试验证 Web/数据访问层。"
     },
     {
       "id": "logging-git",
@@ -159,7 +181,9 @@
       "position": {
         "x": 464,
         "y": 968
-      }
+      },
+      "summary": "统一通过 SLF4J + Logback 输出结构化日志（严禁业务里写 System.out.println），规范 Git 提交。",
+      "link": "/core-skills/git-github"
     },
     {
       "id": "spring-eco",
@@ -168,7 +192,9 @@
       "position": {
         "x": 568,
         "y": 1144
-      }
+      },
+      "summary": "直接切入 Spring Boot 3 现代开发生态，跳过古老的 JSP 与繁琐 XML 配置。",
+      "link": "/directions/backend"
     },
     {
       "id": "spring-boot",
@@ -179,7 +205,15 @@
         "y": 1088
       },
       "choice": "recommended",
-      "choicePosition": "left"
+      "choicePosition": "left",
+      "summary": "理解 IoC 容器、AOP、自动装配原理、全局异常拦截、参数校验以及 @Transactional 常见失效坑。",
+      "resources": [
+        {
+          "label": "Spring Boot 官方文档",
+          "url": "https://docs.spring.io/spring-boot/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "mybatis-jpa",
@@ -188,7 +222,9 @@
       "position": {
         "x": 296,
         "y": 1144
-      }
+      },
+      "summary": "熟练使用 MyBatis-Plus 或 Spring Data JPA，警惕 #{} 与 ${} 区别严防 SQL 注入，保持手写复杂 SQL 能力。",
+      "link": "/core-skills/sql"
     },
     {
       "id": "redis-cloud",
@@ -197,7 +233,8 @@
       "position": {
         "x": 296,
         "y": 1200
-      }
+      },
+      "summary": "结合 Redis 缓存与分布式锁、消息队列以及基础微服务治理，完成具备高并发深度的后端作品。"
     }
   ],
   "edges": [

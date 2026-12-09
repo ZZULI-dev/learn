@@ -24,7 +24,15 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "学 C 语言最重要的是拿掉高级语言滤镜，亲眼看清源代码如何一步步变成机器指令。",
+      "resources": [
+        {
+          "label": "Beej's Guide to C Programming",
+          "url": "https://beej.us/guide/bgc/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "types-ops",
@@ -33,7 +41,8 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "推荐使用 <stdint.h> 定宽整数（int32_t/uint8_t/size_t），熟练掌握位运算与补码溢出边界。"
     },
     {
       "id": "compile-link",
@@ -42,7 +51,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "亲手走通预处理（-E）、编译（-S）、汇编（-c）与链接，彻底明白头文件声明与 undefined reference 报错。"
     },
     {
       "id": "functions-scope",
@@ -51,7 +61,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "理解函数调用栈帧、值传递，以及 auto/static/extern 存储期和作用域对变量寿命的决定作用。"
     },
     {
       "id": "pointers-mem",
@@ -60,7 +71,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "指针与显式内存管理是 C 语言的灵魂，画内存地址图 + 调试器观察是攻克它的最佳途径。"
     },
     {
       "id": "pointer-array",
@@ -69,7 +81,8 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "理清指针运算步长、数组退化规则、多级指针，以及 C 字符串必须以 '\\0' 结尾且严防越界拷贝。"
     },
     {
       "id": "malloc-free",
@@ -78,7 +91,8 @@
       "position": {
         "x": 464,
         "y": 448
-      }
+      },
+      "summary": "分清栈区自动回收与堆区手动管理，坚持谁分配谁释放，警惕野指针、重复释放、内存泄漏与未定义行为（UB）。"
     },
     {
       "id": "struct-union",
@@ -87,7 +101,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "掌握结构体内存对齐（sizeof 计算）、联合体共享内存、位域以及函数指针实现回调抽象。"
     },
     {
       "id": "files-modular",
@@ -96,7 +111,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "脱离单文件练习题，学会像真实系统项目一样拆分模块并与操作系统交互。"
     },
     {
       "id": "header-files",
@@ -105,7 +121,8 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "规范拆分 .h 接口与 .c 实现，加头文件防卫宏、用 static 隐藏内部函数，了解静态库与动态库链接。"
     },
     {
       "id": "stdio-file",
@@ -114,7 +131,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "熟练使用 fopen/fread/fwrite/fgets 与错误检查（errno/perror），理解标准库缓冲与二进制文件读写。"
     },
     {
       "id": "posix-api",
@@ -123,7 +141,9 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "在 Linux 下初探 open/read/write、fork/exec/pipe 与 Socket 系统调用，直通操作系统内核世界。",
+      "link": "/core-skills/linux"
     },
     {
       "id": "toolchain",
@@ -132,7 +152,8 @@
       "position": {
         "x": 192,
         "y": 912
-      }
+      },
+      "summary": "用好现代编译器警告和 Sanitizer，能帮你尽早抓出大部分隐蔽的越界和内存泄漏。"
     },
     {
       "id": "gcc-clang",
@@ -141,7 +162,15 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "告别裸编译！日常始终加上 -std=c17 -Wall -Wextra -Werror，把隐患消灭在编译阶段。",
+      "resources": [
+        {
+          "label": "cppreference C 语言参考",
+          "url": "https://zh.cppreference.com/w/c",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "gdb-asan",
@@ -150,7 +179,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "编译时开启 -g -fsanitize=address,undefined，再配合 GDB 单步查看寄存器、堆栈与变量内存。"
     },
     {
       "id": "make-cmake",
@@ -159,7 +189,8 @@
       "position": {
         "x": 464,
         "y": 968
-      }
+      },
+      "summary": "学会编写清晰的 Makefile（或 CMakeLists.txt）实现增量编译与自动化测试运行。"
     },
     {
       "id": "c-practice",
@@ -168,7 +199,8 @@
       "position": {
         "x": 568,
         "y": 1116
-      }
+      },
+      "summary": "用纯 C 亲手造几个底层轮子，你对计算机系统的理解会远远超过同龄人。"
     },
     {
       "id": "data-struct",
@@ -177,7 +209,8 @@
       "position": {
         "x": 296,
         "y": 1088
-      }
+      },
+      "summary": "手写泛型动态数组、双向链表、哈希表或迷你内存分配器，在 ASan 下做到零内存泄漏全测试通过。"
     },
     {
       "id": "sys-embedded",
@@ -186,7 +219,9 @@
       "position": {
         "x": 296,
         "y": 1144
-      }
+      },
+      "summary": "扎实掌握 C 语言后，可无缝深入操作系统内核、嵌入式 MCU/Linux 驱动或二进制安全方向。",
+      "link": "/directions/embedded"
     }
   ],
   "edges": [

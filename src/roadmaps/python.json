@@ -24,7 +24,15 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "快速吃透 Python 简洁语法与对象引用模型，避开可变对象共享引用等初学者高频陷阱。",
+      "resources": [
+        {
+          "label": "Python 官方中文教程",
+          "url": "https://docs.python.org/zh-cn/3/tutorial/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "types-control",
@@ -33,7 +41,8 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "掌握动态类型、可变/不可变对象区别、函数作用域与参数解包（*args / **kwargs），绝不把 [] 或 {} 当默认参数。"
     },
     {
       "id": "collections",
@@ -42,7 +51,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "熟练运用 list/tuple/dict/set、切片与推导式，牢记 dict/set 查找为 O(1) 而 list 成员判断为 O(n)。"
     },
     {
       "id": "oop-exceptions",
@@ -51,7 +61,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "掌握类与魔术方法（__repr__/__eq__）、精准捕获具体异常，以及用 with 上下文管理器安全释放资源。"
     },
     {
       "id": "pythonic",
@@ -60,7 +71,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "写地道、可读、可维护的现代 Python，而不是把 C/Java 写法硬搬到 Python 里。"
     },
     {
       "id": "iter-gen",
@@ -69,7 +81,8 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "理解迭代器协议与 yield 生成器的惰性求值优势，能读懂并编写常见函数装饰器（含 functools.wraps）。"
     },
     {
       "id": "typing",
@@ -78,7 +91,8 @@
       "position": {
         "x": 464,
         "y": 448
-      }
+      },
+      "summary": "从第一个项目就习惯写 Type Hints（如 list[str]、dict[str, int] | None），让编辑器帮你提前拦截 Bug。"
     },
     {
       "id": "dataclasses",
@@ -87,7 +101,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "内部数据结构用标准库 @dataclass，跨网络或配置文件边界用 Pydantic 做强类型校验与序列化。"
     },
     {
       "id": "toolchain",
@@ -96,7 +111,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "用现代工具链管好 Python 版本、虚拟环境和锁文件，省去环境冲突的折腾。"
     },
     {
       "id": "uv-venv",
@@ -107,7 +123,15 @@
         "y": 624
       },
       "choice": "recommended",
-      "choicePosition": "left"
+      "choicePosition": "left",
+      "summary": "强烈推荐直接用 uv 管理 Python 版本、虚拟环境与 pyproject.toml 锁文件，极速且零心智负担。",
+      "resources": [
+        {
+          "label": "uv 官方文档",
+          "url": "https://docs.astral.sh/uv/",
+          "type": "tool"
+        }
+      ]
     },
     {
       "id": "ruff-mypy",
@@ -116,7 +140,15 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "用 Ruff 一站式完成代码规范检查与自动格式化，配合 Pyright / Mypy 做静态类型检查。",
+      "resources": [
+        {
+          "label": "Ruff 官方文档",
+          "url": "https://docs.astral.sh/ruff/",
+          "type": "tool"
+        }
+      ]
     },
     {
       "id": "pytest",
@@ -125,7 +157,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "熟练使用 Pytest 断言、fixture 复用与 @pytest.mark.parametrize 参数化测试。"
     },
     {
       "id": "stdlib-io",
@@ -134,7 +167,8 @@
       "position": {
         "x": 192,
         "y": 912
-      }
+      },
+      "summary": "Python 号称“自带电池”，善用标准库和恰当的并发模型能少写大量脆弱代码。"
     },
     {
       "id": "pathlib-json",
@@ -143,7 +177,8 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "优先用面向对象的 pathlib.Path 处理跨平台路径，掌握 json、re、logging、collections 与 itertools。"
     },
     {
       "id": "asyncio",
@@ -152,7 +187,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "面对高并发网络请求与大模型 API 调用，用 async/await、httpx 与 asyncio.gather 显著提速。"
     },
     {
       "id": "multiprocess",
@@ -161,7 +197,8 @@
       "position": {
         "x": 464,
         "y": 968
-      }
+      },
+      "summary": "分清 I/O 密集（多线程 / asyncio）与 CPU 密集（多进程或 NumPy/Rust 扩展），理解 GIL 的真实影响。"
     },
     {
       "id": "ecosystem",
@@ -170,7 +207,8 @@
       "position": {
         "x": 568,
         "y": 1144
-      }
+      },
+      "summary": "结合你的主方向切入对应生态，把语言真正变成产出项目的武器。"
     },
     {
       "id": "fastapi",
@@ -181,7 +219,16 @@
         "y": 1088
       },
       "choice": "recommended",
-      "choicePosition": "left"
+      "choicePosition": "left",
+      "summary": "现代 Python 后端首选 FastAPI（原生异步 + 自动 OpenAPI 文档），重后台管理场景可选 Django。",
+      "link": "/directions/backend",
+      "resources": [
+        {
+          "label": "FastAPI 中文文档",
+          "url": "https://fastapi.tiangolo.com/zh/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "data-ai",
@@ -192,7 +239,9 @@
         "y": 1144
       },
       "choice": "recommended",
-      "choicePosition": "left"
+      "choicePosition": "left",
+      "summary": "切入 NumPy/Pandas/PyTorch 或大模型应用工程，发挥 Python 在 AI 与数据领域的绝对生态优势。",
+      "link": "/ai-data/ai-engineer"
     },
     {
       "id": "cli-auto",
@@ -203,7 +252,8 @@
         "y": 1200
       },
       "choice": "alternative",
-      "choicePosition": "left"
+      "choicePosition": "left",
+      "summary": "用 Typer + Rich 快速写出带精美帮助文档与进度条的命令行效率工具和自动化脚本。"
     }
   ],
   "edges": [

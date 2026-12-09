@@ -24,7 +24,15 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "掌握关系型数据库查询思维与逻辑执行顺序，这是后端、全栈与数据分析共同的硬通货。",
+      "resources": [
+        {
+          "label": "SQLBolt 交互式免费入门",
+          "url": "https://sqlbolt.com/",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "select-where",
@@ -33,7 +41,8 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "熟练组合 SELECT/WHERE/ORDER BY/LIMIT，牢记 SQL 逻辑执行顺序（FROM → WHERE → GROUP BY → HAVING → SELECT）。"
     },
     {
       "id": "agg-group",
@@ -42,7 +51,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "分清 WHERE（分组前滤行）与 HAVING（分组后滤组），熟练使用 COUNT/SUM/AVG/MIN/MAX 与条件聚合。"
     },
     {
       "id": "null-types",
@@ -51,7 +61,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "警惕 NULL 三值逻辑（判断空必须用 IS NULL，善用 COALESCE），金额严禁使用 FLOAT/DOUBLE 必须用 DECIMAL。"
     },
     {
       "id": "joins-cte",
@@ -60,7 +71,15 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "真实业务数据分散在多张关联表中，写出清晰高效的多表分析查询能解决绝大多数取数需求。",
+      "resources": [
+        {
+          "label": "PostgreSQL Exercises 实战题库",
+          "url": "https://pgexercises.com/",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "joins",
@@ -69,7 +88,8 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "彻底分清 INNER JOIN、LEFT JOIN 与自连接，尤其注意 LEFT JOIN 过滤条件写在 ON 与 WHERE 里的结果差异。"
     },
     {
       "id": "subquery-cte",
@@ -78,7 +98,8 @@
       "position": {
         "x": 464,
         "y": 448
-      }
+      },
+      "summary": "用 CTE（WITH ... AS）拆分多层嵌套子查询，让复杂业务 SQL 像模块化代码一样易读易调试。"
     },
     {
       "id": "window-fn",
@@ -87,7 +108,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "掌握 ROW_NUMBER/RANK/LAG/LEAD 与 SUM() OVER(...)，一行优雅写出每组 Top N、累计求和与留存分析。"
     },
     {
       "id": "schema-dml",
@@ -96,7 +118,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "好的表结构和数据库级约束，能替业务代码挡掉一半数据脏乱差的问题。"
     },
     {
       "id": "constraints",
@@ -105,7 +128,8 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "善用 PRIMARY KEY、FOREIGN KEY、UNIQUE、NOT NULL 与 CHECK 约束，在存储层守住数据完整性。"
     },
     {
       "id": "normalization",
@@ -114,7 +138,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "理解一/二/三范式如何消除数据冗余与更新异常，也知道读多写少场景何时可以有意识地适度反范式。"
     },
     {
       "id": "dml-upsert",
@@ -123,7 +148,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "掌握安全批量写入、带条件的 UPDATE/DELETE（先 SELECT 验证！）以及 UPSERT（ON CONFLICT / ON DUPLICATE KEY）。"
     },
     {
       "id": "tx-index",
@@ -132,7 +158,8 @@
       "position": {
         "x": 192,
         "y": 912
-      }
+      },
+      "summary": "决定高并发系统会不会锁死和接口会不会慢成蜗牛的核心底层知识。"
     },
     {
       "id": "acid-isolation",
@@ -141,7 +168,8 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "吃透事务 ACID 与脏读/不可重复读/幻读，对比 READ COMMITTED 与 REPEATABLE READ 下的锁与 MVCC 行为。"
     },
     {
       "id": "btree-index",
@@ -150,7 +178,15 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "理解 B+ 树结构、联合索引最左前缀、覆盖索引与回表代价，避免对索引列套函数或隐式类型转换导致失效。",
+      "resources": [
+        {
+          "label": "Use The Index, Luke! 中文版",
+          "url": "https://use-the-index-luke.com/zh-hans",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "explain-plan",
@@ -159,7 +195,8 @@
       "position": {
         "x": 464,
         "y": 968
-      }
+      },
+      "summary": "遇到慢查询第一时间跑 EXPLAIN ANALYZE，看懂全表扫描（Seq Scan）与索引扫描（Index Scan）的真实耗时。"
     },
     {
       "id": "db-practice",
@@ -168,7 +205,8 @@
       "position": {
         "x": 568,
         "y": 1116
-      }
+      },
+      "summary": "将数据库纳入工程化版本管理，并死守防注入安全底线。"
     },
     {
       "id": "migrations",
@@ -177,7 +215,8 @@
       "position": {
         "x": 296,
         "y": 1088
-      }
+      },
+      "summary": "禁止在生产库手工乱改表结构！用迁移脚本工具版本化管理 Schema 演进，并定期演练备份恢复。"
     },
     {
       "id": "sql-injection",
@@ -186,7 +225,8 @@
       "position": {
         "x": 296,
         "y": 1144
-      }
+      },
+      "summary": "安全红线：所有外部输入一律通过参数化查询（Prepared Statements）绑定，绝不拼接 SQL 字符串。"
     }
   ],
   "edges": [

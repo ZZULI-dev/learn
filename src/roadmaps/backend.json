@@ -24,7 +24,8 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "在选框架写接口之前，先补齐网络协议、Linux 环境和 Git 协作这三块后端通用底盘。"
     },
     {
       "id": "tcp-http",
@@ -33,7 +34,9 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "理解 TCP 连接建立/断开、超时重传、HTTP 语义、Header、HTTPS 与反向代理基础。",
+      "link": "/core-skills/http"
     },
     {
       "id": "linux-cli",
@@ -42,7 +45,9 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "能在无界面的 Linux 终端熟练查日志、看端口、管进程与配置基础服务。",
+      "link": "/core-skills/linux"
     },
     {
       "id": "git-flow",
@@ -51,7 +56,9 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "掌握分支开发、冲突解决、Pull Request 评审与规范提交信息，顺利融入团队协作。",
+      "link": "/core-skills/git-github"
     },
     {
       "id": "language",
@@ -60,7 +67,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "结合招聘目标选定一门主服务端语言深挖到底层并发与生态，切忌四处浅尝辄止。"
     },
     {
       "id": "go-lang",
@@ -71,7 +79,9 @@
         "y": 392
       },
       "choice": "recommended",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "语法克制、原生高并发、单文件部署，云原生与现代互联网后端增长稳健。",
+      "link": "/languages/go"
     },
     {
       "id": "java-lang",
@@ -82,7 +92,9 @@
         "y": 448
       },
       "choice": "recommended",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "国内校招岗位基数最大、Spring Boot 生态极成熟，但需重点啃透 JVM 与 JUC 并发原理。",
+      "link": "/languages/java"
     },
     {
       "id": "python-node",
@@ -93,7 +105,9 @@
         "y": 504
       },
       "choice": "alternative",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "开发迭代极快，非常适合结合 AI 应用工程（FastAPI）或全栈 TypeScript 快速落地产品。",
+      "link": "/languages/python"
     },
     {
       "id": "database",
@@ -102,7 +116,9 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "绝大多数后端性能瓶颈和数据事故都在存储层，把关系数据库与缓存学透收益最高。",
+      "link": "/core-skills/sql"
     },
     {
       "id": "postgresql",
@@ -113,7 +129,15 @@
         "y": 624
       },
       "choice": "recommended",
-      "choicePosition": "left"
+      "choicePosition": "left",
+      "summary": "掌握规范表建模、主键/外键/唯一约束、复杂关联查询与窗口函数，优先从 PostgreSQL 或 MySQL 入手。",
+      "resources": [
+        {
+          "label": "PostgreSQL 官方文档",
+          "url": "https://www.postgresql.org/docs/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "index-tx",
@@ -122,7 +146,15 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "吃透 B+ 树索引、最左前缀、EXPLAIN 慢查询调优，以及事务 ACID、隔离级别与行锁机制。",
+      "resources": [
+        {
+          "label": "Use The Index, Luke!",
+          "url": "https://use-the-index-luke.com/zh-hans",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "redis",
@@ -131,7 +163,15 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "掌握 String/Hash/List/Set/ZSet 适用场景、过期淘汰策略、持久化与分布式锁/限流实战。",
+      "resources": [
+        {
+          "label": "Redis 官方文档",
+          "url": "https://redis.io/docs/latest/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "api-design",
@@ -140,7 +180,8 @@
       "position": {
         "x": 192,
         "y": 940
-      }
+      },
+      "summary": "设计语义清晰、安全健壮、文档齐全的服务接口，是后端对外交付的核心产物。"
     },
     {
       "id": "restful",
@@ -149,7 +190,8 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "规范资源路径、HTTP 方法与状态码、游标/偏移分页、幂等键设计与 OpenAPI 文档生成。"
     },
     {
       "id": "auth",
@@ -158,7 +200,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "分清 Session、JWT 与 OAuth 2.0 适用边界，安全哈希存储密码并实现 RBAC 权限控制。"
     },
     {
       "id": "rpc-grpc",
@@ -169,7 +212,15 @@
         "y": 968
       },
       "choice": "alternative",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "了解 Protobuf 强类型接口定义与 HTTP/2 多路复用，理解服务间内部通信为何常用 gRPC。",
+      "resources": [
+        {
+          "label": "gRPC 官方文档",
+          "url": "https://grpc.io/docs/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "validation",
@@ -178,7 +229,8 @@
       "position": {
         "x": 464,
         "y": 1024
-      }
+      },
+      "summary": "永远不要信任客户端输入：做好边界参数校验、统一错误码封装与不泄露内部堆栈的异常处理。"
     },
     {
       "id": "architecture",
@@ -187,7 +239,8 @@
       "position": {
         "x": 568,
         "y": 1200
-      }
+      },
+      "summary": "把单体架构写扎实后，再结合真实高并发场景按需引入异步队列、多级缓存与限流降级。"
     },
     {
       "id": "mq",
@@ -196,7 +249,8 @@
       "position": {
         "x": 296,
         "y": 1144
-      }
+      },
+      "summary": "用 Kafka 或 RabbitMQ 实现异步解耦与削峰填谷，重点掌握消息不丢、防重复消费（幂等）与死信队列。"
     },
     {
       "id": "caching-strategy",
@@ -205,7 +259,8 @@
       "position": {
         "x": 296,
         "y": 1200
-      }
+      },
+      "summary": "理解 Cache-Aside 模式，掌握缓存穿透、击穿、雪崩及缓存与数据库双写一致性的工程解法。"
     },
     {
       "id": "concurrency",
@@ -214,7 +269,8 @@
       "position": {
         "x": 296,
         "y": 1256
-      }
+      },
+      "summary": "掌握乐观锁/悲观锁防超卖、令牌桶/滑动窗口限流、熔断降级与超时控制。"
     },
     {
       "id": "ops-quality",
@@ -223,7 +279,8 @@
       "position": {
         "x": 192,
         "y": 1460
-      }
+      },
+      "summary": "让后端不仅“能跑”，还能自动测试、一键容器化部署，并在出问题时快速定位根因。"
     },
     {
       "id": "testing",
@@ -232,7 +289,8 @@
       "position": {
         "x": 464,
         "y": 1376
-      }
+      },
+      "summary": "为核心业务规则写单元测试，用测试数据库或 Testcontainers 验证关键接口集成链路。"
     },
     {
       "id": "docker",
@@ -241,7 +299,9 @@
       "position": {
         "x": 464,
         "y": 1432
-      }
+      },
+      "summary": "编写多阶段 Dockerfile 与 Docker Compose 一键编排应用、数据库与 Redis，消除环境差异。",
+      "link": "/core-skills/docker"
     },
     {
       "id": "observability",
@@ -250,7 +310,8 @@
       "position": {
         "x": 464,
         "y": 1488
-      }
+      },
+      "summary": "建立结构化日志（带 Request ID）、Prometheus 核心指标与 OpenTelemetry 链路追踪意识。"
     },
     {
       "id": "security",
@@ -259,7 +320,15 @@
       "position": {
         "x": 464,
         "y": 1544
-      }
+      },
+      "summary": "守住防 SQL 注入、防越权访问（IDOR）、防 SSRF、速率限制与敏感数据脱敏等安全底线。",
+      "resources": [
+        {
+          "label": "OWASP API Security Top 10",
+          "url": "https://owasp.org/API-Security/",
+          "type": "doc"
+        }
+      ]
     }
   ],
   "edges": [

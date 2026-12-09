@@ -24,7 +24,8 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "软硬结合的第一步：扎实掌握 C 语言底层内存模型，同时守住电路接线安全底线。"
     },
     {
       "id": "c-pointers",
@@ -33,7 +34,9 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "吃透指针、位运算、结构体对齐、大小端与 volatile 关键字（防止编译器误优化硬件寄存器读写）。",
+      "link": "/languages/c"
     },
     {
       "id": "circuit-basics",
@@ -42,7 +45,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "看懂基本原理图，理解电压/电流/供电/共地与上拉下拉电阻；接线前务必断电并核对耐压与限流。"
     },
     {
       "id": "tools-hw",
@@ -51,7 +55,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "学会用万用表测通断与供电电压，用逻辑分析仪抓取 UART/I2C/SPI 真实波形排错。"
     },
     {
       "id": "mcu-baremetal",
@@ -60,7 +65,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "选一块资料齐全的主流单片机开发板，跑通编译、烧录、在线调试与基础外设控制。"
     },
     {
       "id": "stm32",
@@ -71,7 +77,15 @@
         "y": 392
       },
       "choice": "recommended",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "国内嵌入式教学和校招用得最多的平台，配合 STM32CubeMX + HAL 库并对照参考手册理解寄存器。",
+      "resources": [
+        {
+          "label": "社区校友嵌入式指南",
+          "url": "https://github.com/vow0328/embedded-learning-guide",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "esp32",
@@ -82,7 +96,15 @@
         "y": 448
       },
       "choice": "recommended",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "自带 Wi-Fi/BLE 与强大 ESP-IDF 框架，性价比极高，非常适合做物联网与智能硬件作品。",
+      "resources": [
+        {
+          "label": "ESP-IDF 中文编程指南",
+          "url": "https://docs.espressif.com/projects/esp-idf/zh_CN/latest/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "gpio-irq",
@@ -91,7 +113,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "掌握 GPIO 输入输出、按键消抖、外部中断、定时器周期调度与中断服务函数（ISR）快进快出原则。"
     },
     {
       "id": "protocols",
@@ -100,7 +123,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "学会直接对照传感器 Datasheet 时序图，用常见总线把陌生硬件独立驱动起来。"
     },
     {
       "id": "uart-i2c-spi",
@@ -109,7 +133,8 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "吃透三大板级必会通信协议：UART（串口日志与通信）、I2C（双线多设备）与 SPI（高速屏幕/Flash）。"
     },
     {
       "id": "adc-pwm-dma",
@@ -118,7 +143,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "用 ADC 采集模拟量、用 PWM 调光与控制舵机/电机，用 DMA 解放 CPU 实现高效外设搬运。"
     },
     {
       "id": "can-modbus",
@@ -129,7 +155,8 @@
         "y": 736
       },
       "choice": "alternative",
-      "choicePosition": "left"
+      "choicePosition": "left",
+      "summary": "面向汽车电子、机器人与工业自动化方向的抗干扰现场总线协议，按目标行业选修。"
     },
     {
       "id": "rtos",
@@ -138,7 +165,8 @@
       "position": {
         "x": 192,
         "y": 912
-      }
+      },
+      "summary": "当系统需要同时响应多个并发外设与联网任务时，用实时操作系统替代臃肿的裸机大循环。"
     },
     {
       "id": "freertos",
@@ -149,7 +177,15 @@
         "y": 856
       },
       "choice": "recommended",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "全球普及率最高的开源 RTOS，吃透任务优先级调度、时间片、软件定时器与堆栈水位监控。",
+      "resources": [
+        {
+          "label": "FreeRTOS 官方免费教材",
+          "url": "https://www.freertos.org/Documentation/RTOS_book.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "rt-thread",
@@ -160,7 +196,8 @@
         "y": 912
       },
       "choice": "alternative",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "国内社区与组件生态极佳的国产开源 RTOS，内置设备驱动框架与丰富软件包。"
     },
     {
       "id": "sync-ipc",
@@ -169,7 +206,8 @@
       "position": {
         "x": 464,
         "y": 968
-      }
+      },
+      "summary": "熟练运用队列、信号量、互斥锁（理解优先级反转与优先级继承）以及事件组协调多任务。"
     },
     {
       "id": "embedded-linux",
@@ -178,7 +216,9 @@
       "position": {
         "x": 568,
         "y": 1144
-      }
+      },
+      "summary": "迈向中大厂嵌入式软件 / BSP / 驱动岗的关键进阶路线，不强制先走完完整 RTOS 路线。",
+      "link": "/core-skills/linux"
     },
     {
       "id": "cross-compile",
@@ -187,7 +227,8 @@
       "position": {
         "x": 296,
         "y": 1088
-      }
+      },
+      "summary": "在宿主机搭建 ARM 交叉编译工具链，用 Makefile/CMake 构建并远程调试目标板程序。"
     },
     {
       "id": "uboot-kernel",
@@ -196,7 +237,15 @@
       "position": {
         "x": 296,
         "y": 1144
-      }
+      },
+      "summary": "理清嵌入式 Linux 完整启动链路：Bootloader（U-Boot）→ 内核镜像 → 设备树（DTS）→ 根文件系统。",
+      "resources": [
+        {
+          "label": "Bootlin 嵌入式 Linux 讲义",
+          "url": "https://bootlin.com/docs/",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "linux-driver",
@@ -205,7 +254,8 @@
       "position": {
         "x": 296,
         "y": 1200
-      }
+      },
+      "summary": "编写字符设备驱动，理解平台总线、内核并发锁、中断上下半部与用户态/内核态数据交互。"
     },
     {
       "id": "product",
@@ -214,7 +264,8 @@
       "position": {
         "x": 192,
         "y": 1376
-      }
+      },
+      "summary": "用完整工程标准打磨软硬协同作品，做到可复现、抗异常、能稳定长跑。"
     },
     {
       "id": "ota-boot",
@@ -223,7 +274,8 @@
       "position": {
         "x": 464,
         "y": 1320
-      }
+      },
+      "summary": "理解 Flash 分区规划、自定义 Bootloader 校验与远程 OTA 固件升级防变砖机制。"
     },
     {
       "id": "low-power",
@@ -232,7 +284,8 @@
       "position": {
         "x": 464,
         "y": 1376
-      }
+      },
+      "summary": "掌握休眠/停机低功耗模式唤醒策略，以及独立/窗口看门狗（Watchdog）防止设备死机。"
     },
     {
       "id": "iot-project",
@@ -241,7 +294,8 @@
       "position": {
         "x": 464,
         "y": 1432
-      }
+      },
+      "summary": "完成完整软硬项目（如物联网监测或电机 PID 闭环控制），记录接线、测试与传感器断连异常复现报告。"
     }
   ],
   "edges": [

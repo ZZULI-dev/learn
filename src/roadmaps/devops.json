@@ -24,7 +24,8 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "所有云原生和自动化工具底层跑的都是 Linux 与网络协议，这块地基越牢排障越快。"
     },
     {
       "id": "linux-admin",
@@ -33,7 +34,9 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "熟练掌握用户权限、文件系统、进程信号、systemd 守护进程与 journalctl 日志管理。",
+      "link": "/core-skills/linux"
     },
     {
       "id": "networking",
@@ -42,7 +45,9 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "吃透 DNS 解析、TCP/IP 路由、端口排查（ss）、TLS 证书、反向代理与防火墙规则。",
+      "link": "/core-skills/http"
     },
     {
       "id": "bash-python",
@@ -51,7 +56,9 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "用健壮的 Bash 脚本做系统粘合与运维任务，复杂自动化与 API 编排则用 Python 或 Go 实现。",
+      "link": "/core-skills/bash"
     },
     {
       "id": "vcs-ci",
@@ -60,7 +67,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "把构建、测试、安全扫描和发布彻底从“手工敲命令”变成可审计、可回滚的自动流水线。"
     },
     {
       "id": "git-branching",
@@ -69,7 +77,9 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "理解 GitHub Flow / Trunk-Based 开发、语义化版本标签（Tag）与 Release 发布规范。",
+      "link": "/core-skills/git-github"
     },
     {
       "id": "github-actions",
@@ -80,7 +90,15 @@
         "y": 448
       },
       "choice": "recommended",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "开源与现代团队最顺手的 CI/CD 平台，掌握 Workflow 触发、缓存、矩阵测试与 Secrets 管理。",
+      "resources": [
+        {
+          "label": "GitHub Actions 文档",
+          "url": "https://docs.github.com/zh/actions",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "gitlab-jenkins",
@@ -91,7 +109,8 @@
         "y": 504
       },
       "choice": "alternative",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "了解企业内网自托管常用的 GitLab CI 或 Jenkins Pipeline 思路，工作时可无缝迁移。"
     },
     {
       "id": "containers",
@@ -100,7 +119,9 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "容器把“环境一致性”固化成不可变镜像，是现代交付的标准最小单位。",
+      "link": "/core-skills/docker"
     },
     {
       "id": "docker-core",
@@ -109,7 +130,8 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "写出分层合理、多阶段构建、体积极小且以非 root 用户运行的安全 Dockerfile。"
     },
     {
       "id": "compose",
@@ -118,7 +140,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "用 Docker Compose 管理多容器开发/测试栈、健康检查、网络隔离与卷持久化。"
     },
     {
       "id": "registry",
@@ -127,7 +150,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "规范镜像标签（避免生产只用 latest）、私有仓库推送与镜像漏洞扫描（如 Trivy）。"
     },
     {
       "id": "orchestration",
@@ -136,7 +160,8 @@
       "position": {
         "x": 192,
         "y": 912
-      }
+      },
+      "summary": "当服务需要多副本高可用、滚动更新与弹性伸缩时，进入 Kubernetes 与云平台世界。"
     },
     {
       "id": "k8s-core",
@@ -145,7 +170,15 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "理解 Pod、Deployment、Service、ConfigMap/Secret、探针与资源限制，可用 k3s/kind 本地实操。",
+      "resources": [
+        {
+          "label": "Kubernetes 中文文档",
+          "url": "https://kubernetes.io/zh-cn/docs/home/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "ingress-helm",
@@ -154,7 +187,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "掌握 Ingress/Gateway 流量入口、自动 HTTPS（cert-manager）与 Helm Chart 应用打包发布。"
     },
     {
       "id": "cloud-basics",
@@ -163,7 +197,8 @@
       "position": {
         "x": 464,
         "y": 968
-      }
+      },
+      "summary": "理解主流云厂商的通用核心原语：VPC 私有网络、负载均衡、对象存储、托管数据库与 IAM 最小权限。"
     },
     {
       "id": "iac",
@@ -172,7 +207,8 @@
       "position": {
         "x": 568,
         "y": 1144
-      }
+      },
+      "summary": "拒绝在云控制台手工点点点，用版本受控的代码声明和管理一切基础设施。"
     },
     {
       "id": "terraform",
@@ -183,7 +219,15 @@
         "y": 1088
       },
       "choice": "recommended",
-      "choicePosition": "left"
+      "choicePosition": "left",
+      "summary": "用声明式 HCL 定义云资源，掌握 plan/apply 变更预览、State 状态管理与模块化复用。",
+      "resources": [
+        {
+          "label": "Terraform 官方教程",
+          "url": "https://developer.hashicorp.com/terraform/tutorials",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "ansible",
@@ -194,7 +238,8 @@
         "y": 1144
       },
       "choice": "alternative",
-      "choicePosition": "left"
+      "choicePosition": "left",
+      "summary": "无需在目标机装 Agent 的批量服务器配置与自动化运维工具，适合传统主机环境。"
     },
     {
       "id": "gitops",
@@ -203,7 +248,8 @@
       "position": {
         "x": 296,
         "y": 1200
-      }
+      },
+      "summary": "以 Git 仓库作为唯一事实来源，通过 ArgoCD 等控制器自动将集群状态对齐到目标声明。"
     },
     {
       "id": "observability",
@@ -212,7 +258,8 @@
       "position": {
         "x": 192,
         "y": 1376
-      }
+      },
+      "summary": "线上系统没有观测就像蒙眼开车，靠指标、日志与链路三大支柱提前发现风险。"
     },
     {
       "id": "prometheus",
@@ -221,7 +268,15 @@
       "position": {
         "x": 464,
         "y": 1320
-      }
+      },
+      "summary": "用 Prometheus 采集节点与业务指标、编写 PromQL 与告警规则，并通过 Grafana 可视化。",
+      "resources": [
+        {
+          "label": "Prometheus 官方文档",
+          "url": "https://prometheus.io/docs/introduction/overview/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "logging",
@@ -230,7 +285,8 @@
       "position": {
         "x": 464,
         "y": 1376
-      }
+      },
+      "summary": "落地结构化 JSON 日志与集中式采集检索（如轻量级 Loki 或 ELK），告别逐台 SSH 翻日志。"
     },
     {
       "id": "sre-incident",
@@ -239,7 +295,15 @@
       "position": {
         "x": 464,
         "y": 1432
-      }
+      },
+      "summary": "理解 SLI/SLO/错误预算、压测容量评估、灰度回滚与“对事不对人”的无指责故障复盘。",
+      "resources": [
+        {
+          "label": "Google SRE Book（免费）",
+          "url": "https://sre.google/sre-book/table-of-contents/",
+          "type": "article"
+        }
+      ]
     }
   ],
   "edges": [

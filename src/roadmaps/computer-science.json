@@ -24,7 +24,15 @@
       "position": {
         "x": 380,
         "y": 150
-      }
+      },
+      "summary": "先用一门主流语言建立可运行、可调试、可抽象的编程能力，再往底层深入。",
+      "resources": [
+        {
+          "label": "Harvard CS50x",
+          "url": "https://cs50.harvard.edu/x/",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "language",
@@ -33,7 +41,9 @@
       "position": {
         "x": 576,
         "y": 112
-      }
+      },
+      "summary": "零基础优先选 Python 或 C 吃透基础语法与思维，不要花两个月纠结哪门语言最好。",
+      "link": "/getting-started/developer-basics"
     },
     {
       "id": "debugging",
@@ -42,7 +52,8 @@
       "position": {
         "x": 576,
         "y": 168
-      }
+      },
+      "summary": "学会用断点调试器、单元测试和函数模块化分解问题，不再只靠 print 盲猜 Bug。"
     },
     {
       "id": "representation",
@@ -51,7 +62,8 @@
       "position": {
         "x": 576,
         "y": 224
-      }
+      },
+      "summary": "理解二进制补码、IEEE 754 浮点数精度陷阱、UTF-8 字符编码以及栈与堆的基本内存布局。"
     },
     {
       "id": "discrete-math",
@@ -60,7 +72,8 @@
       "position": {
         "x": 196,
         "y": 344
-      }
+      },
+      "summary": "计算机科学的数学语言，支撑算法证明、图论建模、数据库关系代数与密码学。"
     },
     {
       "id": "logic-proofs",
@@ -69,7 +82,8 @@
       "position": {
         "x": 438,
         "y": 288
-      }
+      },
+      "summary": "掌握命题与谓词逻辑、反证法与数学归纳法，能严谨推导循环不变式和递归正确性。"
     },
     {
       "id": "graphs-probability",
@@ -78,7 +92,8 @@
       "position": {
         "x": 438,
         "y": 344
-      }
+      },
+      "summary": "掌握排列组合、图与树的基本性质、条件概率与期望，直接服务于算法、网络与 AI 方向。"
     },
     {
       "id": "recurrence",
@@ -87,7 +102,8 @@
       "position": {
         "x": 438,
         "y": 400
-      }
+      },
+      "summary": "学会用主定理（Master Theorem）和递归树分析分治与递归算法的时间复杂度。"
     },
     {
       "id": "algorithms",
@@ -96,7 +112,16 @@
       "position": {
         "x": 560,
         "y": 546
-      }
+      },
+      "summary": "决定你能否写出高效、可扩展代码的核心内功，也是笔试面试手撕题的主要考察区。",
+      "link": "/career/leetcode",
+      "resources": [
+        {
+          "label": "UCB CS61B 数据结构",
+          "url": "https://sp24.datastructur.es/",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "complexity",
@@ -105,7 +130,8 @@
       "position": {
         "x": 318,
         "y": 476
-      }
+      },
+      "summary": "掌握大 O 渐进上界、空间复杂度与均摊复杂度（如动态数组扩容为何均摊 O(1)）。"
     },
     {
       "id": "data-structures",
@@ -114,7 +140,8 @@
       "position": {
         "x": 318,
         "y": 532
-      }
+      },
+      "summary": "亲手实现数组、链表、栈、队列、哈希表、堆、二叉搜索树与邻接表，理解各自的内存与耗时取舍。"
     },
     {
       "id": "classic-algorithms",
@@ -123,7 +150,8 @@
       "position": {
         "x": 318,
         "y": 588
-      }
+      },
+      "summary": "熟练掌握二分查找、快排/归并、DFS/BFS、拓扑排序、并查集与 Dijkstra 最短路。"
     },
     {
       "id": "algorithm-design",
@@ -132,7 +160,8 @@
       "position": {
         "x": 318,
         "y": 644
-      }
+      },
+      "summary": "学会用分治、贪心选择性质和动态规划状态转移方程拆解复杂优化问题。"
     },
     {
       "id": "systems",
@@ -141,7 +170,15 @@
       "position": {
         "x": 196,
         "y": 800
-      }
+      },
+      "summary": "揭开高级语言的黑盒，理解代码如何变成 CPU 指令、操作系统如何隔离与调度资源。",
+      "resources": [
+        {
+          "label": "CMU 15-213 (CSAPP)",
+          "url": "https://www.cs.cmu.edu/~213/",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "architecture",
@@ -150,7 +187,8 @@
       "position": {
         "x": 438,
         "y": 714
-      }
+      },
+      "summary": "了解指令集、CPU 流水线、分支预测与 L1/L2/L3 多级缓存局部性对程序性能的巨大影响。"
     },
     {
       "id": "operating-systems",
@@ -159,7 +197,15 @@
       "position": {
         "x": 438,
         "y": 770
-      }
+      },
+      "summary": "吃透进程与线程抽象、虚拟内存分页/缺页异常、系统调用与文件系统底层组织。",
+      "resources": [
+        {
+          "label": "OSTEP 免费操作系统教材",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "concurrency",
@@ -168,7 +214,8 @@
       "position": {
         "x": 438,
         "y": 826
-      }
+      },
+      "summary": "理解竞态条件、互斥锁、条件变量、信号量与死锁四条件，写出线程安全的并发程序。"
     },
     {
       "id": "storage-io",
@@ -177,7 +224,8 @@
       "position": {
         "x": 438,
         "y": 882
-      }
+      },
+      "summary": "理解缓冲 I/O、零拷贝、磁盘顺序写 vs 随机写，以及崩溃恢复与持久化基本思路。"
     },
     {
       "id": "network-data",
@@ -186,7 +234,8 @@
       "position": {
         "x": 560,
         "y": 1038
-      }
+      },
+      "summary": "现代软件几乎都是联网且有状态的，打通网络通信与关系型数据存储是工程化关键。"
     },
     {
       "id": "networking",
@@ -195,7 +244,9 @@
       "position": {
         "x": 318,
         "y": 952
-      }
+      },
+      "summary": "沿着输入网址到页面加载的全链路，吃透 DNS、TCP 三次握手/拥塞控制、TLS 与 HTTP。",
+      "link": "/core-skills/http"
     },
     {
       "id": "databases",
@@ -204,7 +255,9 @@
       "position": {
         "x": 318,
         "y": 1008
-      }
+      },
+      "summary": "掌握关系模型、SQL 查询、表结构范式与约束，学会设计干净可靠的业务数据模型。",
+      "link": "/core-skills/sql"
     },
     {
       "id": "transactions",
@@ -213,7 +266,15 @@
       "position": {
         "x": 318,
         "y": 1064
-      }
+      },
+      "summary": "理解 B+ 树索引原理、ACID 事务、隔离级别与锁机制，看懂高并发下的读写一致性。",
+      "resources": [
+        {
+          "label": "CMU 15-445 数据库系统",
+          "url": "https://15445.courses.cs.cmu.edu/",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "distributed-basics",
@@ -222,7 +283,8 @@
       "position": {
         "x": 318,
         "y": 1120
-      }
+      },
+      "summary": "建立主从复制、分片、CAP 权衡、幂等性与超时重试等基础分布式系统认知。"
     },
     {
       "id": "theory",
@@ -231,7 +293,8 @@
       "position": {
         "x": 196,
         "y": 1276
-      }
+      },
+      "summary": "了解计算能力的边界与编程语言背后的编译/类型原理，建立更长远的技术视野。"
     },
     {
       "id": "automata",
@@ -240,7 +303,8 @@
       "position": {
         "x": 438,
         "y": 1220
-      }
+      },
+      "summary": "理解有限状态机（DFA/NFA）与正则表达式的等价关系，以及图灵机与停机问题。"
     },
     {
       "id": "complexity-classes",
@@ -249,7 +313,8 @@
       "position": {
         "x": 438,
         "y": 1276
-      }
+      },
+      "summary": "知道 P、NP 与 NP-Complete 的工程意义：遇到 NP 难问题时果断转向近似解或启发式策略。"
     },
     {
       "id": "programming-languages",
@@ -258,7 +323,8 @@
       "position": {
         "x": 438,
         "y": 1332
-      }
+      },
+      "summary": "理解词法/语法分析、AST、解释器与编译器区别，以及静态类型、函数式与面向对象范式。"
     },
     {
       "id": "practice",
@@ -267,7 +333,8 @@
       "position": {
         "x": 380,
         "y": 1464
-      }
+      },
+      "summary": "把理论转化为可运行的工程作品，再用实战中踩到的瓶颈反哺底层知识。"
     },
     {
       "id": "build-tool",
@@ -276,7 +343,8 @@
       "position": {
         "x": 576,
         "y": 1406
-      }
+      },
+      "summary": "实现一个带参数解析、文件处理与单元测试的命令行小工具（如 mini grep 或静态检查器）。"
     },
     {
       "id": "build-system",
@@ -285,7 +353,8 @@
       "position": {
         "x": 576,
         "y": 1462
-      }
+      },
+      "summary": "试着写一个迷你 KV 存储（WAL + 索引）或并发 HTTP 服务器，把系统、网络和存储知识连起来。"
     },
     {
       "id": "choose-track",
@@ -294,7 +363,9 @@
       "position": {
         "x": 576,
         "y": 1518
-      }
+      },
+      "summary": "夯实 CS 主干后，结合兴趣与就业目标切入前端、后端、AI、嵌入式或安全等专项路线。",
+      "link": "/getting-started/developer-basics"
     }
   ],
   "edges": [

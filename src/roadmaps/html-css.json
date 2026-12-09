@@ -24,7 +24,15 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "先写出结构清晰、语义准确、对键盘和搜索引擎友好的 HTML，后面写样式和交互会轻松很多。",
+      "resources": [
+        {
+          "label": "MDN HTML/CSS 学习区",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Learn_web_development",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "doc-tags",
@@ -33,7 +41,8 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "正确使用 header/nav/main/article/section/footer 与 h1→h3 标题层级，跳链接用 a、动作按钮用 button。"
     },
     {
       "id": "links-media",
@@ -42,7 +51,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "掌握相对/绝对路径、图片 alt 属性、width/height 防布局抖动、WebP/AVIF 与 loading='lazy' 懒加载。"
     },
     {
       "id": "forms-a11y",
@@ -51,7 +61,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "给每个表单控件绑定 label，善用原生 type 与校验属性，保证焦点轮廓清晰与键盘 Tab 完整可达。"
     },
     {
       "id": "css-core",
@@ -60,7 +71,15 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "吃透层叠、优先级与盒模型三大底座，改样式从此胸有成竹，告别盲目堆 !important。",
+      "resources": [
+        {
+          "label": "web.dev Learn CSS",
+          "url": "https://web.dev/learn/css",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "cascade",
@@ -69,7 +88,8 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "理解选择器优先级权重、继承规则与层叠顺序，克制嵌套深度与 !important 滥用。"
     },
     {
       "id": "box-model",
@@ -78,7 +98,8 @@
       "position": {
         "x": 464,
         "y": 448
-      }
+      },
+      "summary": "全局开启 box-sizing: border-box，理清 margin 折叠、inline/block 区别以及 rem/em/dvh/clamp() 单位。"
     },
     {
       "id": "vars-color",
@@ -87,7 +108,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "用 CSS 自定义属性（--color-*）统一设计 Token，优雅实现浅色/深色主题与透明混色。"
     },
     {
       "id": "modern-layout",
@@ -96,7 +118,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "忘掉古老的 float 布局！吃透 Flexbox 与 CSS Grid 即可从容应对几乎所有页面排版。"
     },
     {
       "id": "flexbox",
@@ -105,7 +128,15 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "一维布局利器：主轴/交叉轴对齐、gap 间距与 flex-grow/shrink/basis 弹性伸缩。",
+      "resources": [
+        {
+          "label": "Flexbox Froggy 闯关",
+          "url": "https://flexboxfroggy.com/#zh-cn",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "css-grid",
@@ -114,7 +145,15 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "二维网格布局：用 grid-template-columns 配 repeat(auto-fill, minmax(...)) 就能写自适应卡片墙。",
+      "resources": [
+        {
+          "label": "CSS Grid Garden 闯关",
+          "url": "https://cssgridgarden.com/#zh-cn",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "position-stack",
@@ -123,7 +162,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "分清 relative/absolute/fixed/sticky 定位基准，吃透层叠上下文（解释为何 z-index: 9999 有时仍被遮挡）。"
     },
     {
       "id": "responsive-motion",
@@ -132,7 +172,8 @@
       "position": {
         "x": 192,
         "y": 912
-      }
+      },
+      "summary": "把多端适配、克制动效和中文排版细节调顺，整个页面读起来会舒服很多。"
     },
     {
       "id": "media-container",
@@ -141,7 +182,8 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "掌握响应式断点（@media）与面向组件复用的容器查询（@container），真机测试移动端触控体验。"
     },
     {
       "id": "transition-anim",
@@ -150,7 +192,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "动画优先只改 transform 与 opacity 以保持流畅 60fps，并尊重 prefers-reduced-motion 降级偏好。"
     },
     {
       "id": "typography",
@@ -159,7 +202,8 @@
       "position": {
         "x": 464,
         "y": 968
-      }
+      },
+      "summary": "注意中文字体栈、正文 1.6~1.85 舒适行高、单行字数宽度限制（~720px）与层次分明的留白节奏。"
     },
     {
       "id": "architecture",
@@ -168,7 +212,8 @@
       "position": {
         "x": 568,
         "y": 1144
-      }
+      },
+      "summary": "页面变多后引入工程化样式策略，让样式代码长期易改且无全局污染。"
     },
     {
       "id": "tailwind-css",
@@ -179,7 +224,15 @@
         "y": 1088
       },
       "choice": "recommended",
-      "choicePosition": "left"
+      "choicePosition": "left",
+      "summary": "现代项目与 AI 协作首选的原子化 CSS 框架，内置克制设计标尺且自动裁剪未使用样式。",
+      "resources": [
+        {
+          "label": "Tailwind CSS 文档",
+          "url": "https://tailwindcss.com/docs",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "bem-modules",
@@ -190,7 +243,8 @@
         "y": 1144
       },
       "choice": "alternative",
-      "choicePosition": "left"
+      "choicePosition": "left",
+      "summary": "写原生样式时，用 BEM 命名约定或 CSS Modules / Vue Scoped 防止多人协作样式互相覆盖。"
     },
     {
       "id": "clone-practice",
@@ -199,7 +253,9 @@
       "position": {
         "x": 296,
         "y": 1200
-      }
+      },
+      "summary": "挑选 2 个高审美官网（如 Linear/Vercel），用 DevTools 拆解网格与留白后纯手写高还原响应式页面。",
+      "link": "/directions/frontend"
     }
   ],
   "edges": [

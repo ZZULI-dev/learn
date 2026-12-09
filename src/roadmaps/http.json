@@ -24,7 +24,15 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "搞懂每一次请求和响应的真实报文结构与生命周期，前后端联调从此告别玄学扯皮。",
+      "resources": [
+        {
+          "label": "MDN HTTP 权威指南",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "url-dns-tcp",
@@ -33,7 +41,8 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "理清 URL 组成、DNS 分层解析、TCP 三次握手与连接建立，串起“回车到出画面”的完整网络链路。"
     },
     {
       "id": "req-res",
@@ -42,7 +51,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "熟悉请求行、状态行、高频 Header（Host/Content-Type/Authorization/Cache-Control）与 Body 格式。"
     },
     {
       "id": "methods-status",
@@ -51,7 +61,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "牢记 GET/POST/PUT/PATCH/DELETE 的幂等语义，以及 2xx/3xx/4xx（401 vs 403）/5xx 状态码准确含义。"
     },
     {
       "id": "semantics",
@@ -60,7 +71,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "善用协议自带的内容协商、缓存与现代传输特性，往往不改一行算法就能让网站快一倍。"
     },
     {
       "id": "content-type",
@@ -69,7 +81,8 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "分清 application/json、application/x-www-form-urlencoded 与 multipart/form-data（文件上传）以及 gzip/br 压缩。"
     },
     {
       "id": "cache-headers",
@@ -78,7 +91,8 @@
       "position": {
         "x": 464,
         "y": 448
-      }
+      },
+      "summary": "吃透强缓存（Cache-Control: max-age/immutable）与协商缓存（ETag/If-None-Match 返回 304）的协作机制。"
     },
     {
       "id": "keepalive-h2",
@@ -87,7 +101,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "理解 HTTP/1.1 Keep-Alive、HTTP/2 二进制分帧与多路复用，以及 HTTP/3 基于 QUIC 解决 TCP 队头阻塞。"
     },
     {
       "id": "security-web",
@@ -96,7 +111,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "彻底理解浏览器安全模型与加密机制，以后看到 CORS 或 Cookie 丢失报错 10 秒定位根因。"
     },
     {
       "id": "https-tls",
@@ -105,7 +121,8 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "理解 TLS 握手如何用非对称加密安全协商会话密钥、CA 证书链防中间人攻击，以及对称加密传输正文。"
     },
     {
       "id": "cookie-auth",
@@ -114,7 +131,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "对比 Cookie（配置 HttpOnly/Secure/SameSite）与 Authorization: Bearer Token 的安全边界与跨站行为。"
     },
     {
       "id": "cors-csp",
@@ -123,7 +141,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "搞懂浏览器同源策略、简单请求 vs OPTIONS 预检请求（CORS 必须由服务端放行），以及 CSRF 与 CSP 防护。"
     },
     {
       "id": "realtime-api",
@@ -132,7 +151,8 @@
       "position": {
         "x": 192,
         "y": 884
-      }
+      },
+      "summary": "设计优雅的 HTTP API，并按业务场景选用合适的流式或双向通信方案。"
     },
     {
       "id": "rest-design",
@@ -141,7 +161,8 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "统一接口错误体、合理设计游标分页与幂等键，用 OpenAPI 规范降低团队前后端沟通成本。"
     },
     {
       "id": "sse-ws",
@@ -150,7 +171,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "单向实时流（如 AI 对话打字机、通知推送）优先用轻量的 SSE；高频双向通信（聊天室/协作）选 WebSocket。"
     },
     {
       "id": "debug-tools",
@@ -159,7 +181,8 @@
       "position": {
         "x": 568,
         "y": 1060
-      }
+      },
+      "summary": "用抓包和命令行工具亲眼看见真实报文，比猜一百遍都管用。"
     },
     {
       "id": "curl-httpie",
@@ -168,7 +191,15 @@
       "position": {
         "x": 296,
         "y": 1032
-      }
+      },
+      "summary": "熟练用 curl -v / -i / -X / -H / -d 快速复现和验证后端接口，方便把复现命令直接发给队友。",
+      "resources": [
+        {
+          "label": "httpbin 在线测试靶场",
+          "url": "https://httpbin.org/",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "devtools-proxy",
@@ -177,7 +208,8 @@
       "position": {
         "x": 296,
         "y": 1088
-      }
+      },
+      "summary": "熟练排查浏览器 Network 面板的 Timing 瀑布流、Payload、Response Headers 与跨域预检请求。"
     }
   ],
   "edges": [

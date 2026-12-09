@@ -24,7 +24,15 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "理解 TypeScript 作为 JS 静态类型超集的定位：它只在开发与编译期工作，运行时完全擦除。",
+      "resources": [
+        {
+          "label": "TypeScript 官方手册",
+          "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "primitives",
@@ -33,7 +41,8 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "信任 TS 的类型推断，不必到处写冗余标注；重点给函数参数、返回值和跨模块数据结构标清类型。"
     },
     {
       "id": "union-literal",
@@ -42,7 +51,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "用联合类型（|）、交叉类型（&）与字面量类型精确表达业务状态（如 'idle' | 'loading' | 'error'）。"
     },
     {
       "id": "interface-type",
@@ -51,7 +61,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "理解结构化类型系统（Duck Typing），掌握 interface 与 type 在对象建模、联合别名和扩展上的习惯分工。"
     },
     {
       "id": "narrowing",
@@ -60,7 +71,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "学会用类型收窄写出零 any、零强转、分支完备的安全业务代码。"
     },
     {
       "id": "type-guards",
@@ -69,7 +81,8 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "灵活运用 typeof、in、instanceof、可辨识联合与自定义类型谓词（x is User）精准收窄类型。"
     },
     {
       "id": "unknown-never",
@@ -78,7 +91,8 @@
       "position": {
         "x": 464,
         "y": 448
-      }
+      },
+      "summary": "面对未知数据永远用 unknown 替代 any；善用 never 在 switch 默认分支实现编译期穷尽检查。"
     },
     {
       "id": "strict-mode",
@@ -87,7 +101,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "新建项目务必开启 strict: true（尤其是 strictNullChecks），彻底杜绝线上 Cannot read properties of undefined。"
     },
     {
       "id": "generics",
@@ -96,7 +111,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "用泛型把类型本身变成参数，优雅封装可复用组件、API 响应包装和工具函数。"
     },
     {
       "id": "generic-fn",
@@ -105,7 +121,8 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "掌握泛型函数、泛型接口与 extends 约束，让输入类型与输出类型保持精准联动推断。"
     },
     {
       "id": "utility-types",
@@ -114,7 +131,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "熟练运用 Partial、Required、Readonly、Pick、Omit、Record、ReturnType 与 Awaited 避免重复定义类型。"
     },
     {
       "id": "keyof-typeof",
@@ -123,7 +141,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "利用 keyof 获取键名联合、typeof 从已有运行时值反推类型，让代码与类型保持单一事实来源。"
     },
     {
       "id": "advanced-types",
@@ -132,7 +151,8 @@
       "position": {
         "x": 192,
         "y": 912
-      }
+      },
+      "summary": "理解高阶类型机制以便读懂第三方库声明，同时克制在业务代码里写晦涩难懂的“类型体操”。"
     },
     {
       "id": "conditional",
@@ -141,7 +161,15 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "了解条件类型（T extends U ? X : Y）与 infer 推断，看懂库作者如何提取 Promise 或函数内部类型。",
+      "resources": [
+        {
+          "label": "Total TypeScript 教程",
+          "url": "https://www.totaltypescript.com/tutorials",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "mapped-template",
@@ -150,7 +178,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "了解映射类型与模板字面量类型（如 `on${Capitalize<Event>}`），在合适场景减少手工重复声明。"
     },
     {
       "id": "declaration",
@@ -159,7 +188,8 @@
       "position": {
         "x": 464,
         "y": 968
-      }
+      },
+      "summary": "能读懂 .d.ts 类型声明文件，必要时能用 declare module 为无类型旧包或环境变量补充声明。"
     },
     {
       "id": "engineering",
@@ -168,7 +198,8 @@
       "position": {
         "x": 568,
         "y": 1144
-      }
+      },
+      "summary": "把静态类型与运行时边界校验结合，落地到真实前端或全栈项目中。"
     },
     {
       "id": "tsconfig",
@@ -177,7 +208,8 @@
       "position": {
         "x": 296,
         "y": 1088
-      }
+      },
+      "summary": "读懂 moduleResolution、target、strict、noUncheckedIndexedAccess 与 paths 路径别名等关键配置。"
     },
     {
       "id": "zod-runtime",
@@ -186,7 +218,15 @@
       "position": {
         "x": 296,
         "y": 1144
-      }
+      },
+      "summary": "在表单、API 响应与环境变量边界用 Zod 做运行时校验，并用 z.infer 自动推导静态 TS 类型。",
+      "resources": [
+        {
+          "label": "Zod 官方文档",
+          "url": "https://zod.dev/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "ts-frameworks",
@@ -195,7 +235,9 @@
       "position": {
         "x": 296,
         "y": 1200
-      }
+      },
+      "summary": "在 Vue 3、React、Next.js 或 Node.js 后端项目中全链路落地类型安全实践。",
+      "link": "/directions/full-stack"
     }
   ],
   "edges": [

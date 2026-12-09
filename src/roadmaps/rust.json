@@ -24,7 +24,20 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "前期曲线比 Python/Go 陡，但编译器报错提示非常详细，配合 Cargo 工具链度过磨合期后会很顺手。",
+      "resources": [
+        {
+          "label": "The Rust Book 中文版",
+          "url": "https://kaisery.github.io/trpl-zh-cn/",
+          "type": "doc"
+        },
+        {
+          "label": "Rustlings 官方互动习题",
+          "url": "https://github.com/rust-lang/rustlings",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "cargo-rustup",
@@ -33,7 +46,8 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "用 rustup 管理工具链，用 Cargo 一站式完成依赖管理、构建、测试、文档生成与发布。"
     },
     {
       "id": "vars-pattern",
@@ -42,7 +56,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "适应默认不可变（mut 显式可变）与表达式风格，爱上强大的 enum 代数类型 + match 穷尽模式匹配。"
     },
     {
       "id": "option-result",
@@ -51,7 +66,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "Rust 没有 null 和异常：用 Option<T> 显式表达缺失，用 Result<T, E> 与 ? 操作符优雅传播错误。"
     },
     {
       "id": "ownership",
@@ -60,7 +76,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "所有权与借用检查器是 Rust 无需 GC 也能保证内存与并发安全的核心秘密。"
     },
     {
       "id": "move-copy",
@@ -69,7 +86,8 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "理解每个值同一时刻只有一个所有者、赋值默认 Move 转移；初期别怕多用 .clone() 先把逻辑跑通。"
     },
     {
       "id": "borrowing",
@@ -78,7 +96,8 @@
       "position": {
         "x": 464,
         "y": 448
-      }
+      },
+      "summary": "记住黄金规则：同一作用域下要么多个不可变借用 &T，要么唯一可变借用 &mut T——编译期消灭数据竞争。"
     },
     {
       "id": "lifetimes",
@@ -87,7 +106,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "生命周期标注不是延长变量寿命，而是帮助编译器证明“引用绝不会比它指向的数据活得更久”。"
     },
     {
       "id": "abstraction",
@@ -96,7 +116,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "用 Trait、零成本迭代器与智能指针写出既高抽象又不输 C/C++ 的运行性能。"
     },
     {
       "id": "traits",
@@ -105,7 +126,15 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "掌握 Trait 定义、静态分发（泛型约束）与动态分发（dyn Trait）、派生宏以及孤儿规则。",
+      "resources": [
+        {
+          "label": "Rust 语言圣经 (Course.rs)",
+          "url": "https://course.rs/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "iter-closure",
@@ -114,7 +143,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "熟练运用 map/filter/fold 等迭代器链与 Fn/FnMut/FnOnce 闭包，享受编译优化后的零成本抽象。"
     },
     {
       "id": "smart-ptrs",
@@ -123,7 +153,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "分清 Box（堆分配）、Rc/Arc（单/多线程引用计数）与 RefCell/Mutex（内部可变性）的适用场景。"
     },
     {
       "id": "concurrency-async",
@@ -132,7 +163,8 @@
       "position": {
         "x": 192,
         "y": 912
-      }
+      },
+      "summary": "体会“无畏并发（Fearless Concurrency）”——线程安全错误在编译期就被直接拦下。"
     },
     {
       "id": "send-sync",
@@ -141,7 +173,8 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "理解 Send（所有权可跨线程转移）与 Sync（引用可跨线程共享）如何将线程安全编进类型系统。"
     },
     {
       "id": "tokio-async",
@@ -150,7 +183,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "理解 Future 惰性轮询模型与 Tokio 异步运行时，需要高并发网络 I/O 时再引入 async/await。"
     },
     {
       "id": "unsafe-ffi",
@@ -159,7 +193,8 @@
       "position": {
         "x": 464,
         "y": 968
-      }
+      },
+      "summary": "了解 unsafe 的 5 种超能力与最小安全封装边界，以及如何通过 FFI 与 C/Python/Node 互操作。"
     },
     {
       "id": "rust-practice",
@@ -168,7 +203,8 @@
       "position": {
         "x": 568,
         "y": 1144
-      }
+      },
+      "summary": "用社区最成熟的黄金 Crate 组合，亲手做出快如闪电的真实工具或服务。"
     },
     {
       "id": "clippy-test",
@@ -177,7 +213,8 @@
       "position": {
         "x": 296,
         "y": 1088
-      }
+      },
+      "summary": "把 cargo clippy 当作随身 Rust 导师，善用内联单元测试、文档测试与 Workspace 多 Crate 管理。"
     },
     {
       "id": "serde-clap",
@@ -186,7 +223,8 @@
       "position": {
         "x": 296,
         "y": 1144
-      }
+      },
+      "summary": "日常最常用的三个基础库：serde 做序列化，clap 解析命令行参数，anyhow/thiserror 处理错误。"
     },
     {
       "id": "axum-sys",
@@ -195,7 +233,8 @@
       "position": {
         "x": 296,
         "y": 1200
-      }
+      },
+      "summary": "按兴趣落地：用 Axum 写高性能后端、用 Rust 编译 WebAssembly，或写系统/CLI 提效工具。"
     }
   ],
   "edges": [

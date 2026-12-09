@@ -24,7 +24,15 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "用容器把代码、运行时和依赖打包成一个不可变交付物，彻底终结“在我电脑上明明能跑”。",
+      "resources": [
+        {
+          "label": "Docker 官方入门文档",
+          "url": "https://docs.docker.com/get-started/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "image-container",
@@ -33,7 +41,8 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "分清只读镜像（分层复用）与可写容器实例，理解其底层依赖 Linux Namespace 隔离与 Cgroup 限额。"
     },
     {
       "id": "docker-cli",
@@ -42,7 +51,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "熟练掌握 docker run -p -e -v、ps -a、logs -f、exec -it sh、rm/rmi 与 system prune 清理空间。"
     },
     {
       "id": "hub-mirrors",
@@ -51,7 +61,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "理解镜像仓库、语义化版本标签（生产慎用 latest）以及拉取、打标与推送镜像的完整流程。"
     },
     {
       "id": "dockerfile",
@@ -60,7 +71,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "写出构建飞快、体积极小、安全合规的生产级 Dockerfile，而不是几 GB 的巨无霸镜像。"
     },
     {
       "id": "dockerfile-core",
@@ -69,7 +81,8 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "利用构建层缓存：先拷贝依赖清单安装依赖，再拷贝变动频繁的业务代码，避免每次改一行就全量重装。"
     },
     {
       "id": "multi-stage",
@@ -78,7 +91,8 @@
       "position": {
         "x": 464,
         "y": 448
-      }
+      },
+      "summary": "用多阶段构建（AS builder → 拷贝产物到精简运行时镜像）将镜像体积从 GB 级压缩到几十 MB。"
     },
     {
       "id": "non-root",
@@ -87,7 +101,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "写好 .dockerignore 排除 .git/node_modules/.env，并切换非 root USER 运行容器进程降低安全风险。"
     },
     {
       "id": "data-net",
@@ -96,7 +111,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "容器天生是临时的，务必正确处理数据持久化、容器间通信与环境配置隔离。"
     },
     {
       "id": "volumes",
@@ -105,7 +121,8 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "数据库等持久化数据必须挂载 Docker Volume；本地开发代码热更新使用 Bind Mount。"
     },
     {
       "id": "bridge-dns",
@@ -114,7 +131,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "自定义桥接网络内的容器可直接通过服务名互相解析访问（如 postgres:5432），别再硬编码 localhost 或内网 IP。"
     },
     {
       "id": "env-secrets",
@@ -123,7 +141,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "配置与密钥通过环境变量或 Secrets 注入，绝不写死进镜像层里。"
     },
     {
       "id": "compose",
@@ -132,7 +151,15 @@
       "position": {
         "x": 192,
         "y": 884
-      }
+      },
+      "summary": "用一个 docker-compose.yml 让新队友一分钟拉起“前端 + 后端 + 数据库 + Redis”全套环境。",
+      "resources": [
+        {
+          "label": "Docker 从入门到实践",
+          "url": "https://yeasy.gitbook.io/docker_practice",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "compose-yaml",
@@ -141,7 +168,8 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "熟练声明 services、networks、volumes、ports 与 env_file，实现多容器一键 up/down 编排。"
     },
     {
       "id": "healthcheck",
@@ -150,7 +178,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "给数据库与核心服务配置 healthcheck + depends_on condition: service_healthy，避免后端启动过快连库失败。"
     },
     {
       "id": "prod-next",
@@ -159,7 +188,8 @@
       "position": {
         "x": 568,
         "y": 1060
-      }
+      },
+      "summary": "把容器构建接入自动化流水线，并为大规模集群编排做好过渡准备。"
     },
     {
       "id": "ci-build",
@@ -168,7 +198,8 @@
       "position": {
         "x": 296,
         "y": 1032
-      }
+      },
+      "summary": "在 GitHub Actions 中自动构建多架构镜像、利用 Buildx 缓存并推送到 GHCR 等镜像仓库。"
     },
     {
       "id": "to-k8s",
@@ -177,7 +208,9 @@
       "position": {
         "x": 296,
         "y": 1088
-      }
+      },
+      "summary": "结合容器日志采集与资源限制稳定运行单机服务，有高可用集群需求时平滑迈向 Kubernetes。",
+      "link": "/directions/devops"
     }
   ],
   "edges": [

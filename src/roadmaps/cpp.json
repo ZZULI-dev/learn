@@ -24,7 +24,15 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "把现代 C++（C++17/20）当成一门全新语言来学，彻底抛弃满屏裸指针的古老“C with Classes”写法。",
+      "resources": [
+        {
+          "label": "LearnCpp 现代 C++ 免费教程",
+          "url": "https://www.learncpp.com/",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "ref-const",
@@ -33,7 +41,8 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "熟练运用左值引用、const 正确性、auto 推导与值语义，写清晰且零多余拷贝的函数签名。"
     },
     {
       "id": "raii-class",
@@ -42,7 +51,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "吃透 RAII 哲学——把内存、锁与文件句柄的释放绑定到对象析构上，从根源消灭资源泄漏。"
     },
     {
       "id": "move-semantics",
@@ -51,7 +61,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "理解左值/右值、std::move、移动构造/赋值与“零之法则（Rule of Zero）”，避免昂贵对象深拷贝。"
     },
     {
       "id": "memory-stl",
@@ -60,7 +71,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "善用标准库智能指针和容器算法，既安全又能直接拿到高度优化的零成本性能。"
     },
     {
       "id": "smart-ptr",
@@ -69,7 +81,8 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "默认优先值语义；动态分配首选 std::unique_ptr，共享所有权才用 shared_ptr + weak_ptr，几乎不再裸写 new/delete。"
     },
     {
       "id": "containers",
@@ -78,7 +91,15 @@
       "position": {
         "x": 464,
         "y": 448
-      }
+      },
+      "summary": "熟练运用 vector、string_view、array、unordered_map 与 map，理解为何连续内存的 vector 往往最快。",
+      "resources": [
+        {
+          "label": "cppreference 中文参考",
+          "url": "https://zh.cppreference.com/w/cpp",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "algorithms",
@@ -87,7 +108,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "善用 <algorithm>、Lambda 表达式与 C++20 Ranges 替代易出边界 Bug 的手写裸 for 循环。"
     },
     {
       "id": "templates",
@@ -96,7 +118,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "掌握实用级泛型抽象与编译期计算，但切忌沉迷晦涩难维护的模板元编程黑魔法。"
     },
     {
       "id": "template-core",
@@ -105,7 +128,8 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "掌握函数模板、类模板、可变参数模板与类型萃取基础，能看懂标准库与开源 C++ 代码。"
     },
     {
       "id": "concepts",
@@ -114,7 +138,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "用 C++20 Concepts 给模板参数加上清晰约束让报错可读，用 constexpr 将常量计算前移到编译期。"
     },
     {
       "id": "error-handling",
@@ -123,7 +148,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "理解异常安全保证，在高频或无异常场景中熟练使用 std::optional 与 C++23 std::expected。"
     },
     {
       "id": "concurrency-sys",
@@ -132,7 +158,8 @@
       "position": {
         "x": 192,
         "y": 912
-      }
+      },
+      "summary": "C++ 的优势在于可控的并发与贴近硬件的性能，做优化前记得先用工具测出真实热点。"
     },
     {
       "id": "std-thread",
@@ -141,7 +168,8 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "掌握 std::thread/jthread、std::scoped_lock、condition_variable 与 std::atomic 内存序基础。"
     },
     {
       "id": "cache-perf",
@@ -150,7 +178,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "理解 CPU 缓存行、伪共享（False Sharing）、数据局部性与分支预测对高性能系统的决定性影响。"
     },
     {
       "id": "profiling",
@@ -159,7 +188,15 @@
       "position": {
         "x": 464,
         "y": 968
-      }
+      },
+      "summary": "善用 AddressSanitizer / ThreadSanitizer 捉 Bug，用 perf + 火焰图与 Compiler Explorer 分析汇编与热点。",
+      "resources": [
+        {
+          "label": "Compiler Explorer (Godbolt)",
+          "url": "https://godbolt.org/",
+          "type": "tool"
+        }
+      ]
     },
     {
       "id": "tooling",
@@ -168,7 +205,8 @@
       "position": {
         "x": 568,
         "y": 1144
-      }
+      },
+      "summary": "用现代构建和包管理驯服 C++ 工程复杂度，告别手工拷库文件。"
     },
     {
       "id": "cmake-pkg",
@@ -177,7 +215,8 @@
       "position": {
         "x": 296,
         "y": 1088
-      }
+      },
+      "summary": "掌握 Target-based 现代 CMake 写法，配合 vcpkg 或 Conan 干净管理第三方依赖。"
     },
     {
       "id": "gtest",
@@ -186,7 +225,8 @@
       "position": {
         "x": 296,
         "y": 1144
-      }
+      },
+      "summary": "使用 GoogleTest / Catch2 编写单元测试，配置 clang-format 与 clang-tidy 守住代码质量。"
     },
     {
       "id": "cpp-tracks",
@@ -195,7 +235,9 @@
       "position": {
         "x": 296,
         "y": 1200
-      }
+      },
+      "summary": "结合兴趣切入数据库/基础软件、高性能网络、音视频、机器人/自动驾驶或 Unreal 游戏开发。",
+      "link": "/directions/game-developer"
     }
   ],
   "edges": [

@@ -24,7 +24,8 @@
       "position": {
         "x": 380,
         "y": 192
-      }
+      },
+      "summary": "理解 Web 页面从网络请求到浏览器像素渲染的全链路，是排查所有前端怪异问题的起点。"
     },
     {
       "id": "http",
@@ -33,7 +34,16 @@
       "position": {
         "x": 608,
         "y": 164
-      }
+      },
+      "summary": "掌握请求方法、状态码、缓存头、Cookie/Bearer 与 CORS 跨域机制，顺畅完成前后端联调。",
+      "link": "/core-skills/http",
+      "resources": [
+        {
+          "label": "MDN HTTP 指南",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "browser",
@@ -42,7 +52,8 @@
       "position": {
         "x": 608,
         "y": 220
-      }
+      },
+      "summary": "了解 DOM 树、CSSOM、重排（Reflow）与重绘（Repaint）、合成层以及浏览器的多进程模型。"
     },
     {
       "id": "html",
@@ -51,7 +62,9 @@
       "position": {
         "x": 192,
         "y": 396
-      }
+      },
+      "summary": "用正确语义组织页面骨架，不要把整个网站写成一万层无意义嵌套的 div。",
+      "link": "/core-skills/html-css"
     },
     {
       "id": "semantic-html",
@@ -60,7 +73,8 @@
       "position": {
         "x": 464,
         "y": 340
-      }
+      },
+      "summary": "合理使用 header/nav/main/article/button/a 等语义标签，兼顾代码可读性、SEO 与键盘导航。"
     },
     {
       "id": "forms",
@@ -69,7 +83,8 @@
       "position": {
         "x": 464,
         "y": 396
-      }
+      },
+      "summary": "掌握表单控件、label 关联、原生校验与受控提交，做好防重复点击与清晰错误提示。"
     },
     {
       "id": "accessibility",
@@ -78,7 +93,15 @@
       "position": {
         "x": 464,
         "y": 452
-      }
+      },
+      "summary": "关注焦点可见性、键盘可达性、ARIA 属性与色彩对比度，让应用对所有用户友好。",
+      "resources": [
+        {
+          "label": "web.dev Learn Accessibility",
+          "url": "https://web.dev/learn/accessibility",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "css",
@@ -87,7 +110,9 @@
       "position": {
         "x": 568,
         "y": 656
-      }
+      },
+      "summary": "掌握盒模型、层叠优先级与现代布局，能稳定还原设计稿并保证多终端不崩。",
+      "link": "/core-skills/html-css"
     },
     {
       "id": "layouts",
@@ -96,7 +121,20 @@
       "position": {
         "x": 296,
         "y": 572
-      }
+      },
+      "summary": "现代布局吃透 Flexbox（一维）与 CSS Grid（二维）即可优雅解决 95% 以上的页面排版。",
+      "resources": [
+        {
+          "label": "Flexbox Froggy",
+          "url": "https://flexboxfroggy.com/#zh-cn",
+          "type": "practice"
+        },
+        {
+          "label": "CSS Grid Garden",
+          "url": "https://cssgridgarden.com/#zh-cn",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "responsive",
@@ -105,7 +143,8 @@
       "position": {
         "x": 296,
         "y": 628
-      }
+      },
+      "summary": "熟练运用媒体查询、容器查询、流式单位与断点策略，兼顾手机、平板与宽屏桌面端。"
     },
     {
       "id": "tailwind",
@@ -116,7 +155,15 @@
         "y": 684
       },
       "choice": "recommended",
-      "choicePosition": "left"
+      "choicePosition": "left",
+      "summary": "现代前端与 AI 协作最主流的原子化样式方案，极大减少样式命名心智负担与死代码。",
+      "resources": [
+        {
+          "label": "Tailwind CSS 官方文档",
+          "url": "https://tailwindcss.com/docs",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "css-modules",
@@ -127,7 +174,8 @@
         "y": 740
       },
       "choice": "alternative",
-      "choicePosition": "left"
+      "choicePosition": "left",
+      "summary": "偏好传统独立样式表时，用 CSS Modules、Scoped CSS 或 SCSS 实现局部作用域隔离。"
     },
     {
       "id": "javascript",
@@ -136,7 +184,9 @@
       "position": {
         "x": 192,
         "y": 944
-      }
+      },
+      "summary": "深入理解 JS 核心语言机制与异步模型，这是从“会抄组件”迈向真正前端工程师的关键。",
+      "link": "/languages/javascript"
     },
     {
       "id": "dom-events",
@@ -145,7 +195,8 @@
       "position": {
         "x": 464,
         "y": 860
-      }
+      },
+      "summary": "吃透事件冒泡/捕获、事件委托，以及调用栈、微任务队列与宏任务队列的事件循环顺序。"
     },
     {
       "id": "async-network",
@@ -154,7 +205,8 @@
       "position": {
         "x": 464,
         "y": 916
-      }
+      },
+      "summary": "熟练运用 Promise、async/await、Fetch 与 AbortController 处理并发请求、超时和错误兜底。"
     },
     {
       "id": "modules",
@@ -163,7 +215,8 @@
       "position": {
         "x": 464,
         "y": 972
-      }
+      },
+      "summary": "掌握 ES Modules 静态导入导出、按需动态加载（Dynamic Import）与 Tree Shaking 原理。"
     },
     {
       "id": "debugging",
@@ -172,7 +225,8 @@
       "position": {
         "x": 464,
         "y": 1028
-      }
+      },
+      "summary": "善用浏览器 DevTools 的 Sources 断点、Network 抓包、Performance 火焰图与 Memory 面板。"
     },
     {
       "id": "framework",
@@ -181,7 +235,8 @@
       "position": {
         "x": 568,
         "y": 1204
-      }
+      },
+      "summary": "彻底吃透一个主流框架的组件抽象、响应式/渲染机制与生态，比两个都只懂皮毛强得多。"
     },
     {
       "id": "vue",
@@ -192,7 +247,15 @@
         "y": 1148
       },
       "choice": "recommended",
-      "choicePosition": "left"
+      "choicePosition": "left",
+      "summary": "中文文档极佳、心智直观，掌握 Composition API、Pinia 与 Vue Router 即可高效交付业务。",
+      "resources": [
+        {
+          "label": "Vue 3 官方中文文档",
+          "url": "https://cn.vuejs.org/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "react",
@@ -203,7 +266,15 @@
         "y": 1204
       },
       "choice": "alternative",
-      "choicePosition": "left"
+      "choicePosition": "left",
+      "summary": "生态最大、大厂与海外岗位占比高，重点理解单向数据流、Hooks 规则和组件重新渲染时机。",
+      "resources": [
+        {
+          "label": "React 官方中文文档",
+          "url": "https://zh-hans.react.dev/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "state-routing",
@@ -212,7 +283,8 @@
       "position": {
         "x": 296,
         "y": 1260
-      }
+      },
+      "summary": "区分服务端缓存状态（如 TanStack Query）与客户端 UI 状态，合理规划 SPA 路由与权限守卫。"
     },
     {
       "id": "engineering",
@@ -221,7 +293,8 @@
       "position": {
         "x": 192,
         "y": 1464
-      }
+      },
+      "summary": "类型安全、构建配置和自动化测试，决定项目是个人小玩具还是团队能长期维护的工程。"
     },
     {
       "id": "typescript",
@@ -230,7 +303,9 @@
       "position": {
         "x": 464,
         "y": 1380
-      }
+      },
+      "summary": "开启 strict 模式，用静态类型在编码期提前拦截拼写错误与空值异常，并提升重构信心。",
+      "link": "/languages/typescript"
     },
     {
       "id": "vite",
@@ -239,7 +314,15 @@
       "position": {
         "x": 464,
         "y": 1436
-      }
+      },
+      "summary": "理解基于原生 ESM 的极速热更新、环境配置、分包优化与插件生态。",
+      "resources": [
+        {
+          "label": "Vite 官方中文文档",
+          "url": "https://cn.vite.dev/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "vitest",
@@ -250,7 +333,15 @@
         "y": 1492
       },
       "choice": "recommended",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "与 Vite 无缝集成的现代单元测试框架，优先为工具函数、状态逻辑与核心组件写测试。",
+      "resources": [
+        {
+          "label": "Vitest 官方文档",
+          "url": "https://vitest.dev/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "playwright",
@@ -261,7 +352,15 @@
         "y": 1548
       },
       "choice": "alternative",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "跨浏览器端到端（E2E）测试工具，用来验证登录、提交表单等关键用户路径不被改坏。",
+      "resources": [
+        {
+          "label": "Playwright 官方文档",
+          "url": "https://playwright.dev/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "delivery",
@@ -270,7 +369,8 @@
       "position": {
         "x": 568,
         "y": 1724
-      }
+      },
+      "summary": "关注真实用户体验指标、渲染架构与自动化发布，把项目稳稳交到真实用户手里。"
     },
     {
       "id": "performance",
@@ -279,7 +379,15 @@
       "position": {
         "x": 296,
         "y": 1668
-      }
+      },
+      "summary": "围绕 LCP、CLS、INP 核心指标做图片压缩、懒加载、代码分割与缓存策略优化。",
+      "resources": [
+        {
+          "label": "web.dev Core Web Vitals",
+          "url": "https://web.dev/explore/learn-core-web-vitals",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "ssr-meta",
@@ -288,7 +396,9 @@
       "position": {
         "x": 296,
         "y": 1724
-      }
+      },
+      "summary": "了解 Nuxt / Next.js 的服务端渲染（SSR）、静态生成（SSG）与 SEO 优化，向全栈延伸。",
+      "link": "/directions/full-stack"
     },
     {
       "id": "deploy-ci",
@@ -297,7 +407,9 @@
       "position": {
         "x": 296,
         "y": 1780
-      }
+      },
+      "summary": "结合 GitHub Actions 与 Vercel / Cloudflare Pages / Docker 实现提交即自动检查和上线。",
+      "link": "/core-skills/git-github"
     }
   ],
   "edges": [

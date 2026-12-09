@@ -24,7 +24,20 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "Go 语法只有 25 个关键字，几天即可上手写代码，重点在于吃透内置数据结构底层细节。",
+      "resources": [
+        {
+          "label": "A Tour of Go 官方互动之旅",
+          "url": "https://go.dev/tour/",
+          "type": "practice"
+        },
+        {
+          "label": "Go by Example 速查",
+          "url": "https://gobyexample.com/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "types-slice",
@@ -33,7 +46,8 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "吃透 Slice 底层三元组（指针/长度/容量）与扩容共享陷阱、Map 非并发安全与随机遍历，以及指针 vs 值接收者。"
     },
     {
       "id": "error-defer",
@@ -42,7 +56,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "习惯显式处理 error（用 %w 包装错误链 + errors.Is/As 判定），熟练用 defer 按后进先出释放资源。"
     },
     {
       "id": "pkg-mod",
@@ -51,7 +66,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "掌握 Go Modules（go.mod/go.sum）、首字母大小写可见性规则以及 internal 包私有边界设计。"
     },
     {
       "id": "interfaces",
@@ -60,7 +76,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "体会 Go 的核心设计思路：用很小的隐式接口和结构体组合来解耦模块。"
     },
     {
       "id": "implicit-iface",
@@ -69,7 +86,15 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "“接收接口，返回结构体”——不用写 implements，小接口让单元测试 Mock 起来非常省事。",
+      "resources": [
+        {
+          "label": "Effective Go 官方指南",
+          "url": "https://go.dev/doc/effective_go",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "generics-go",
@@ -78,7 +103,8 @@
       "position": {
         "x": 464,
         "y": 448
-      }
+      },
+      "summary": "适度使用 Go 1.18+ 泛型与标准库 slices/maps 包消除重复容器代码，保持克制可读。"
     },
     {
       "id": "io-reader",
@@ -87,7 +113,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "精读标准库 io.Reader / io.Writer 与 http.Handler 接口，体会一个方法如何串联文件、网络、压缩与加密。"
     },
     {
       "id": "concurrency",
@@ -96,7 +123,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "Goroutine、Channel 和 Context 是 Go 最好用的特性，但切忌为了炫技滥用并发。"
     },
     {
       "id": "goroutine",
@@ -105,7 +133,15 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "理解轻量级协程与 GMP 调度模型；启动任何 Goroutine 前都要想清楚它怎么退出，防止泄漏。",
+      "resources": [
+        {
+          "label": "《Go 语言设计与实现》在线书",
+          "url": "https://draveness.me/golang/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "channel-select",
@@ -114,7 +150,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "掌握无缓冲/有缓冲 Channel、select 多路复用、Worker Pool 与超时控制，知道何时直接用 sync.Mutex 更简洁。"
     },
     {
       "id": "context-sync",
@@ -123,7 +160,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "贯穿整个调用链传递 context.Context 实现超时与取消，熟练运用 WaitGroup、errgroup、Once 与 atomic。"
     },
     {
       "id": "quality-perf",
@@ -132,7 +170,8 @@
       "position": {
         "x": 192,
         "y": 912
-      }
+      },
+      "summary": "Go 原生自带很顺手的测试、竞态检测和性能分析工具，写项目时尽量用起来。"
     },
     {
       "id": "go-test",
@@ -141,7 +180,8 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "养成写表驱动测试（Table-Driven Tests）、覆盖率统计与 go test -bench 基准性能对比的习惯。"
     },
     {
       "id": "race-pprof",
@@ -150,7 +190,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "CI 与本地测试始终加上 go test -race 抓数据竞争；学会用 pprof 生成 CPU/内存/协程火焰图定位瓶颈。"
     },
     {
       "id": "golangci",
@@ -159,7 +200,8 @@
       "position": {
         "x": 464,
         "y": 968
-      }
+      },
+      "summary": "享受 gofmt 终结代码风格争论，并配置 golangci-lint 在提交前拦住常见隐患。"
     },
     {
       "id": "go-backend",
@@ -168,7 +210,9 @@
       "position": {
         "x": 568,
         "y": 1144
-      }
+      },
+      "summary": "将 Go 落地到高并发 Web 后端、微服务或云原生工具开发中。",
+      "link": "/directions/backend"
     },
     {
       "id": "net-http",
@@ -177,7 +221,8 @@
       "position": {
         "x": 296,
         "y": 1088
-      }
+      },
+      "summary": "先写通标准库 net/http（含中间件与优雅停机），再按业务需要引入 Gin / Echo 与 log/slog 结构化日志。"
     },
     {
       "id": "sql-grpc",
@@ -186,7 +231,9 @@
       "position": {
         "x": 296,
         "y": 1144
-      }
+      },
+      "summary": "结合 PostgreSQL（sqlc/sqlx/GORM）、Redis 与 gRPC 构建高性能内部与对外服务。",
+      "link": "/core-skills/sql"
     },
     {
       "id": "cli-cloud",
@@ -195,7 +242,9 @@
       "position": {
         "x": 296,
         "y": 1200
-      }
+      },
+      "summary": "用 Cobra 写跨平台单文件 CLI，或结合 Docker/Kubernetes API 迈向云原生与 DevOps 基础设施。",
+      "link": "/directions/devops"
     }
   ],
   "edges": [

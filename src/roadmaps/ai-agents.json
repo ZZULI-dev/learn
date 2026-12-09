@@ -24,7 +24,8 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "剥开框架外壳，先搞懂智能体最基本的“观察-决策-调工具-看反馈”循环和上下文管理。"
     },
     {
       "id": "workflow-vs-agent",
@@ -33,7 +34,15 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "步骤能提前写死的直接写普通代码或固定工作流；只有路径动态开放的任务才交给自主 Agent。",
+      "resources": [
+        {
+          "label": "Anthropic: Building Effective Agents",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "react-loop",
@@ -42,7 +51,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "理解 ReAct 循环：模型根据当前上下文决定调用哪个工具，观察真实返回结果后迭代推进直到完成。"
     },
     {
       "id": "context-eng",
@@ -51,7 +61,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "Context Engineering 决定了 Agent 的智商上限：精准控制每轮喂给模型的系统指令、工具定义与状态摘要。"
     },
     {
       "id": "tools-mcp",
@@ -60,7 +71,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "工具设计质量直接决定 Agent 靠谱程度，把工具接口当作写给模型看的“产品 API”。"
     },
     {
       "id": "schema-design",
@@ -69,7 +81,8 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "给工具起清晰无歧义的名称、精炼参数 Schema，并在失败时返回“可读的修正建议”而非晦涩堆栈。"
     },
     {
       "id": "mcp-protocol",
@@ -80,7 +93,15 @@
         "y": 448
       },
       "choice": "recommended",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "掌握 Model Context Protocol（MCP）客户端与服务端开发，实现工具与数据源的标准化即插即用。",
+      "resources": [
+        {
+          "label": "MCP 官方文档",
+          "url": "https://modelcontextprotocol.io/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "sandbox-exec",
@@ -89,7 +110,9 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "涉及执行代码、操作终端或读写文件时，必须放进容器/微虚拟机沙箱中隔离网络与文件系统权限。",
+      "link": "/core-skills/docker"
     },
     {
       "id": "memory-state",
@@ -98,7 +121,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "长链路多轮执行很容易撑爆上下文或中途跑偏，必须做好状态持久化与记忆分层治理。"
     },
     {
       "id": "short-context",
@@ -107,7 +131,8 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "对冗长工具输出进行截断、落盘按需检索，并在阶段性任务完成后压缩历史消息保持高信噪比。"
     },
     {
       "id": "long-memory",
@@ -116,7 +141,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "区分会话内工作记忆与跨会话持久化记忆（用户偏好、项目规范、经验知识库），按需检索注入。"
     },
     {
       "id": "checkpoint",
@@ -125,7 +151,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "保存每一步状态快照支持失败断点续跑，并在发邮件、删数据等不可逆操作前强制人工审批（HITL）。"
     },
     {
       "id": "orchestration",
@@ -134,7 +161,8 @@
       "position": {
         "x": 192,
         "y": 912
-      }
+      },
+      "summary": "当单一上下文难以兼顾广度与深度时，通过任务规划与子智能体分工提升上限。"
     },
     {
       "id": "planning",
@@ -143,7 +171,8 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "引入显式计划清单、阶段自检与错误反思重试，防止 Agent 在复杂多步任务里走一步忘一步。"
     },
     {
       "id": "subagents",
@@ -152,7 +181,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "把高噪音任务（如全仓搜索、批量调研）委派给独立上下文的子智能体，只向主控返回精炼结论。"
     },
     {
       "id": "coding-agent",
@@ -161,7 +191,8 @@
       "position": {
         "x": 464,
         "y": 968
-      }
+      },
+      "summary": "拆解 Coding Agent 的常见流程（检索 → 精准修改 → 跑测试验证 → 按报错继续修），理解各环节怎么配合。"
     },
     {
       "id": "harness-eval",
@@ -170,7 +201,8 @@
       "position": {
         "x": 568,
         "y": 1144
-      }
+      },
+      "summary": "多步决策的误差会指数级放大，没有轨迹评测与熔断机制的 Agent 绝不能直接上线。"
     },
     {
       "id": "trajectory-eval",
@@ -179,7 +211,8 @@
       "position": {
         "x": 296,
         "y": 1088
-      }
+      },
+      "summary": "不仅评测最终答案对不对，还要评测完整工具调用轨迹、步数效率、成本以及真实环境端到端通过率。"
     },
     {
       "id": "failure-modes",
@@ -188,7 +221,8 @@
       "position": {
         "x": 296,
         "y": 1144
-      }
+      },
+      "summary": "针对死循环重复调工具、编造工具结果和上下文漂移，设置最大步数、预算上限与自动熔断策略。"
     },
     {
       "id": "security-policy",
@@ -197,7 +231,8 @@
       "position": {
         "x": 296,
         "y": 1200
-      }
+      },
+      "summary": "遵循最小权限原则，警惕来自网页/文档/邮件内容的间接提示注入（Indirect Prompt Injection）劫持工具。"
     },
     {
       "id": "production",
@@ -206,7 +241,8 @@
       "position": {
         "x": 192,
         "y": 1348
-      }
+      },
+      "summary": "先从零手写一个最小版本跑通，再挑一个具体场景加上沙箱和测试集做深。"
     },
     {
       "id": "cli-agent",
@@ -215,7 +251,15 @@
       "position": {
         "x": 464,
         "y": 1320
-      }
+      },
+      "summary": "不引重框架，用 200 行以内的原生 Python/TS 写出带文件与命令工具的 ReAct Agent，跑通一次原理就全明白了。",
+      "resources": [
+        {
+          "label": "Hugging Face Agents Course",
+          "url": "https://huggingface.co/learn/agents-course/",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "domain-agent",
@@ -224,7 +268,8 @@
       "position": {
         "x": 464,
         "y": 1376
-      }
+      },
+      "summary": "聚焦一个高频真实痛点（如 PR 审查、日志排障、数据报表分析），配备隔离沙箱与至少 30 条评测用例。"
     }
   ],
   "edges": [

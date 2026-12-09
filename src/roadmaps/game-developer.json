@@ -24,7 +24,8 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "先打通游戏编程核心语言、基础向量矩阵直觉和游戏主循环，再动手进引擎。"
     },
     {
       "id": "cpp-csharp",
@@ -33,7 +34,9 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "走 Unity/Godot 优先学 C#，走 Unreal 或引擎底层必须扎实掌握现代 C++。",
+      "link": "/languages/cpp"
     },
     {
       "id": "linear-algebra",
@@ -42,7 +45,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "重点掌握向量加减、点乘（视野/投影）、叉乘（法线/左右判定）、矩阵变换与四元数旋转。"
     },
     {
       "id": "game-loop",
@@ -51,7 +55,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "理解输入采集 → 固定步长物理更新 → 渲染输出循环，以及 deltaTime 如何解耦逻辑与帧率。"
     },
     {
       "id": "engine",
@@ -60,7 +65,8 @@
       "position": {
         "x": 192,
         "y": 476
-      }
+      },
+      "summary": "新手切忌从零造引擎，选一款成熟引擎快速做出完整可玩原型才是正道。"
     },
     {
       "id": "unity",
@@ -71,7 +77,15 @@
         "y": 392
       },
       "choice": "recommended",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "教程最全、2D/3D 通吃、国内中小厂与独立游戏生态成熟，非常适合作为入门主力引擎。",
+      "resources": [
+        {
+          "label": "Unity Learn 官方教程",
+          "url": "https://learn.unity.com/",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "godot",
@@ -82,7 +96,15 @@
         "y": 448
       },
       "choice": "recommended",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "轻量、开源、完全免费，节点树结构直观，学生做 2D 和独立游戏原型体验很好。",
+      "resources": [
+        {
+          "label": "Godot 官方中文文档",
+          "url": "https://docs.godotengine.org/zh-cn/stable/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "unreal",
@@ -93,7 +115,8 @@
         "y": 504
       },
       "choice": "alternative",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "次世代 3A 与高画质项目标杆，适合有 C++ 基础且电脑硬件配置较好的同学深入。"
     },
     {
       "id": "cocos",
@@ -104,7 +127,8 @@
         "y": 560
       },
       "choice": "alternative",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "基于 TypeScript/JS，在国内微信/抖音小游戏与轻量跨端 H5 游戏领域需求稳健。"
     },
     {
       "id": "gameplay",
@@ -113,7 +137,8 @@
       "position": {
         "x": 568,
         "y": 736
-      }
+      },
+      "summary": "把玩家能直接摸到、感受到的核心玩法循环做扎实，先好玩再谈画面。"
     },
     {
       "id": "input-physics",
@@ -122,7 +147,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "掌握角色移动手感调优（输入缓冲、土狼时间）、碰撞体/触发器、刚体物理与射线检测。"
     },
     {
       "id": "state-machine",
@@ -131,7 +157,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "用有限状态机（FSM）清晰管理待机、跑动、跳跃、攻击、受击与死亡状态，告别面条式 if-else。"
     },
     {
       "id": "ui-audio",
@@ -140,7 +167,8 @@
       "position": {
         "x": 296,
         "y": 792
-      }
+      },
+      "summary": "做好 HUD 界面自适应、动画状态混合、镜头震动与音效反馈，极大提升游戏“打击感”。"
     },
     {
       "id": "architecture",
@@ -149,7 +177,8 @@
       "position": {
         "x": 192,
         "y": 968
-      }
+      },
+      "summary": "当代码超过两千行时，靠清晰解耦和数据驱动让项目不至于越写越改不动。"
     },
     {
       "id": "ecs-patterns",
@@ -158,7 +187,15 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "掌握组件组合、事件总线、对象池（避免频繁创建销毁子弹引发 GC 卡顿）与 ECS 思想。",
+      "resources": [
+        {
+          "label": "《游戏编程模式》免费在线版",
+          "url": "https://gameprogrammingpatterns.com/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "save-config",
@@ -167,7 +204,8 @@
       "position": {
         "x": 464,
         "y": 968
-      }
+      },
+      "summary": "将角色/关卡数值抽离到 JSON/CSV 配置表，实现可靠的存档序列化与多语言本地化框架。"
     },
     {
       "id": "asset-pipeline",
@@ -176,7 +214,8 @@
       "position": {
         "x": 464,
         "y": 1024
-      }
+      },
+      "summary": "理解资源异步加载、场景切换管理、贴图压缩与基础内存泄漏排查。"
     },
     {
       "id": "graphics-net",
@@ -185,7 +224,8 @@
       "position": {
         "x": 568,
         "y": 1200
-      }
+      },
+      "summary": "进阶按兴趣择一专精：渲染图形、游戏 AI 或多人网络同步。"
     },
     {
       "id": "shaders",
@@ -194,7 +234,20 @@
       "position": {
         "x": 296,
         "y": 1144
-      }
+      },
+      "summary": "理解顶点/片元着色器、MVP 变换、光照模型与简单屏幕后处理特效。",
+      "resources": [
+        {
+          "label": "GAMES101 图形学入门",
+          "url": "https://sites.cs.ucsb.edu/~lingqi/teaching/games101.html",
+          "type": "course"
+        },
+        {
+          "label": "LearnOpenGL 中文站",
+          "url": "https://learnopengl-cn.github.io/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "ai-pathfinding",
@@ -203,7 +256,8 @@
       "position": {
         "x": 296,
         "y": 1200
-      }
+      },
+      "summary": "掌握 A* 寻路、导航网格（NavMesh）与行为树（Behavior Tree）驱动敌人智能行为。"
     },
     {
       "id": "multiplayer",
@@ -212,7 +266,8 @@
       "position": {
         "x": 296,
         "y": 1256
-      }
+      },
+      "summary": "了解权威服务器、状态同步 vs 帧同步、客户端预测与延迟插值等多人联机基础。"
     },
     {
       "id": "shipping",
@@ -221,7 +276,8 @@
       "position": {
         "x": 192,
         "y": 1432
-      }
+      },
+      "summary": "真正打包发布一款有头有尾的小游戏，是你简历里最有说服力的作品证明。"
     },
     {
       "id": "profiling",
@@ -230,7 +286,8 @@
       "position": {
         "x": 464,
         "y": 1376
-      }
+      },
+      "summary": "用引擎自带 Profiler 定位 CPU 逻辑耗时、GC 尖峰与 DrawCall 渲染合批瓶颈。"
     },
     {
       "id": "game-jam",
@@ -239,7 +296,8 @@
       "position": {
         "x": 464,
         "y": 1432
-      }
+      },
+      "summary": "参加 48 小时 Game Jam，用死线逼出完成度，学会取舍与团队配合。"
     },
     {
       "id": "steam-itch",
@@ -248,7 +306,8 @@
       "position": {
         "x": 464,
         "y": 1488
-      }
+      },
+      "summary": "完成跨平台打包、图标与简介包装，发布到 itch.io 或 Steam 收获真实玩家反馈。"
     }
   ],
   "edges": [

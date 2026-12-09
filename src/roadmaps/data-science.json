@@ -24,7 +24,8 @@
       "position": {
         "x": 380,
         "y": 216
-      }
+      },
+      "summary": "建立严谨的概率统计与实验直觉，避免被漂亮图表背后的伪相关和样本偏差误导。"
     },
     {
       "id": "prob-stats",
@@ -33,7 +34,15 @@
       "position": {
         "x": 608,
         "y": 160
-      }
+      },
+      "summary": "吃透常见分布、均值/中位数/分位数差异、置信区间、p 值与假设检验，警惕辛普森悖论。",
+      "resources": [
+        {
+          "label": "StatQuest 统计与机器学习",
+          "url": "https://statquest.org/",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "linear-calc",
@@ -42,7 +51,8 @@
       "position": {
         "x": 608,
         "y": 216
-      }
+      },
+      "summary": "掌握向量/矩阵乘法、特征值与梯度下降的几何直觉，看懂模型训练与降维背后的核心原理。"
     },
     {
       "id": "ab-testing",
@@ -51,7 +61,8 @@
       "position": {
         "x": 608,
         "y": 272
-      }
+      },
+      "summary": "互联网数据岗高频必考：样本量估算、随机分流一致性、显著性检验、新奇效应与多重检验陷阱。"
     },
     {
       "id": "data-tools",
@@ -60,7 +71,8 @@
       "position": {
         "x": 192,
         "y": 448
-      }
+      },
+      "summary": "真实项目 70% 时间在取数与清洗脏数据，SQL 与 Python 数据栈熟练度直接决定产出速度。"
     },
     {
       "id": "python-pandas",
@@ -69,7 +81,16 @@
       "position": {
         "x": 464,
         "y": 392
-      }
+      },
+      "summary": "精通 NumPy 向量化与 Pandas 透视/分组/时间序列操作，进阶了解高性能的 Polars 与 DuckDB。",
+      "link": "/languages/python",
+      "resources": [
+        {
+          "label": "《利用 Python 进行数据分析》在线版",
+          "url": "https://wesmckinney.com/book/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "sql-analytics",
@@ -78,7 +99,9 @@
       "position": {
         "x": 464,
         "y": 448
-      }
+      },
+      "summary": "熟练运用多表 JOIN、CTE 与窗口函数写出留存率、漏斗转化、复购与滑动窗口指标。",
+      "link": "/core-skills/sql"
     },
     {
       "id": "data-cleaning",
@@ -87,7 +110,8 @@
       "position": {
         "x": 464,
         "y": 504
-      }
+      },
+      "summary": "系统处理缺失值、异常值、重复记录、时区对齐与口径不一致，切忌脏数据直接喂模型。"
     },
     {
       "id": "eda-viz",
@@ -96,7 +120,8 @@
       "position": {
         "x": 568,
         "y": 680
-      }
+      },
+      "summary": "在建模之前先通过探索性分析摸清数据脾气，用克制清晰的图表讲出有行动价值的业务结论。"
     },
     {
       "id": "eda",
@@ -105,7 +130,8 @@
       "position": {
         "x": 296,
         "y": 624
-      }
+      },
+      "summary": "系统检查变量分布、长尾偏态、相关性与潜在数据泄露，提出可验证的业务假设。"
     },
     {
       "id": "viz-tools",
@@ -114,7 +140,8 @@
       "position": {
         "x": 296,
         "y": 680
-      }
+      },
+      "summary": "熟练使用 Matplotlib / Seaborn / Plotly（或 BI 看板），做到一张图只清晰传达一个核心观点。"
     },
     {
       "id": "storytelling",
@@ -123,7 +150,8 @@
       "position": {
         "x": 296,
         "y": 736
-      }
+      },
+      "summary": "搭建北极星指标与拆解体系（如 GMV = 流量 × 转化 × 客单价），把数据波动翻译成可执行建议。"
     },
     {
       "id": "ml-classic",
@@ -132,7 +160,8 @@
       "position": {
         "x": 192,
         "y": 912
-      }
+      },
+      "summary": "结构化表格数据的主力方法：先跑通无数据泄露的基线流程，再做特征工程和模型对比。"
     },
     {
       "id": "scikit-learn",
@@ -141,7 +170,15 @@
       "position": {
         "x": 464,
         "y": 856
-      }
+      },
+      "summary": "掌握 Pipeline、训练/验证/测试集严格划分，以及 AUC、Precision/Recall、F1、RMSE 等指标选择。",
+      "resources": [
+        {
+          "label": "Scikit-learn 官方用户指南",
+          "url": "https://scikit-learn.org/stable/user_guide.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "feature-eng",
@@ -150,7 +187,8 @@
       "position": {
         "x": 464,
         "y": 912
-      }
+      },
+      "summary": "数据和特征决定了机器学习的上限：掌握分箱、目标编码、时间窗口聚合与防穿越的交叉验证。"
     },
     {
       "id": "tree-models",
@@ -161,7 +199,8 @@
         "y": 968
       },
       "choice": "recommended",
-      "choicePosition": "right"
+      "choicePosition": "right",
+      "summary": "深入理解决策树、随机森林与 GBDT 家族（XGBoost / LightGBM / CatBoost）的原理与调参直觉。"
     },
     {
       "id": "deep-learning",
@@ -170,7 +209,8 @@
       "position": {
         "x": 568,
         "y": 1116
-      }
+      },
+      "summary": "面向图像、文本与多模态数据，通过 PyTorch 理解现代神经网络与预训练表征范式。"
     },
     {
       "id": "pytorch",
@@ -181,7 +221,15 @@
         "y": 1088
       },
       "choice": "recommended",
-      "choicePosition": "left"
+      "choicePosition": "left",
+      "summary": "亲手写通张量运算、Autograd 自动求导、Dataset/DataLoader 与标准训练/验证循环。",
+      "resources": [
+        {
+          "label": "动手学深度学习 (D2L 中文)",
+          "url": "https://zh.d2l.ai/",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "nlp-cv-basics",
@@ -190,7 +238,8 @@
       "position": {
         "x": 296,
         "y": 1144
-      }
+      },
+      "summary": "理解 Transformer、Embedding 表征与微调迁移学习，知道何时该用预训练模型而非从头训练。"
     },
     {
       "id": "project-ops",
@@ -199,7 +248,8 @@
       "position": {
         "x": 192,
         "y": 1292
-      }
+      },
+      "summary": "跳出教科书玩具数据集，在真实竞赛或可部署的小应用里完整走一遍分析与复盘。"
     },
     {
       "id": "kaggle",
@@ -208,7 +258,15 @@
       "position": {
         "x": 464,
         "y": 1264
-      }
+      },
+      "summary": "参加 Kaggle 或天池比赛，记录好特征构造、交叉验证方式和误差分析，比只看排名更有收获。",
+      "resources": [
+        {
+          "label": "Kaggle Learn 微课程",
+          "url": "https://www.kaggle.com/learn",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "ml-deploy",
@@ -217,7 +275,8 @@
       "position": {
         "x": 464,
         "y": 1320
-      }
+      },
+      "summary": "用 FastAPI / Streamlit 将模型或分析看板服务化上线，并关注数据分布漂移与指标监控。"
     }
   ],
   "edges": [
