@@ -59,9 +59,38 @@ export default defineConfig({
   vite: {
     plugins: [roadmapEditorPlugin()],
   },
-  head: [['link', { rel: 'icon', href: '/favicon.ico' }]],
+  head: [
+    ['link', { rel: 'icon', href: '/favicon.ico' }],
+    ['meta', { name: 'theme-color', content: '#52a19e' }],
+  ],
   themeConfig: {
     siteTitle: 'ZZULI<span>.dev</span>',
+    search: {
+      provider: 'local',
+      options: {
+        translations: {
+          button: {
+            buttonText: '搜索文档',
+            buttonAriaLabel: '搜索文档',
+          },
+          modal: {
+            displayDetails: '显示详情',
+            resetButtonTitle: '清除查询条件',
+            backButtonTitle: '关闭搜索',
+            noResultsText: '没有找到相关内容',
+            footer: {
+              selectText: '选择',
+              selectKeyAriaLabel: '回车确认',
+              navigateText: '切换',
+              navigateUpKeyAriaLabel: '向上移动',
+              navigateDownKeyAriaLabel: '向下移动',
+              closeText: '关闭',
+              closeKeyAriaLabel: 'Esc 键关闭',
+            },
+          },
+        },
+      },
+    },
     nav: [
       {
         text: '<span class="vpi-square-pen zz-nav-icon" aria-hidden="true"></span><span class="visually-hidden">工具</span>',
@@ -178,12 +207,17 @@ export default defineConfig({
       },
     ],
     outline: { label: '本页内容', level: [2, 3] },
+    returnToTopLabel: '回到顶部',
+    sidebarMenuLabel: '目录',
+    darkModeSwitchLabel: '外观',
+    lightModeSwitchTitle: '切换到浅色模式',
+    darkModeSwitchTitle: '切换到深色模式',
     lastUpdated: {
       text: '最后更新',
       formatOptions: { dateStyle: 'medium', timeStyle: 'short' },
     },
     editLink: {
-      pattern: 'https://github.com/zzuli-dev/learn/edit/main/:path',
+      pattern: 'https://github.com/zzuli-dev/learn/edit/main/src/:path',
       text: '在 GitHub 上编辑此页',
     },
     docFooter: { prev: '上一篇', next: '下一篇' },

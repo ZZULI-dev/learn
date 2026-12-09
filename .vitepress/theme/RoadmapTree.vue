@@ -27,6 +27,18 @@ const trackableIds = computed(() => new Set(trackableNodes.value.map((node) => n
 const completedCount = computed(
   () => trackableNodes.value.filter((node) => completedIds.value.has(node.id)).length,
 )
+const progressPercent = computed(() =>
+  trackableNodes.value.length === 0
+    ? 0
+    : Math.round((completedCount.value / trackableNodes.value.length) * 100),
+)
+const hasRecommendedChoice = computed(() =>
+  props.graph.nodes.some((node) => node.choice === 'recommended'),
+)
+const hasAlternativeChoice = computed(() =>
+  props.graph.nodes.some((node) => node.choice === 'alternative'),
+)
+const hasAnyChoice = computed(() => hasRecommendedChoice.value || hasAlternativeChoice.value)
 
 const mainNodes = computed(() => {
   const root = rootNode.value
@@ -175,6 +187,23 @@ function updateCanvasScale() {
   canvasScale.value = Math.min(1, width / props.graph.viewport.width)
 }
 
+function loadProgress() {
+  if (typeof window === 'undefined') return
+  try {
+    const saved = window.localStorage.getItem(storageName.value)
+    const ids = saved ? JSON.parse(saved) : []
+    if (Array.isArray(ids)) {
+      completedIds.value = new Set(
+        ids.filter((id): id is string => typeof id === 'string' && trackableIds.value.has(id)),
+      )
+      return
+    }
+  } catch {
+    // Ignore malformed or unavailable local storage.
+  }
+  completedIds.value = new Set()
+}
+
 function persistProgress(ids: Set<string>) {
   if (typeof window === 'undefined') return
   try {
@@ -185,18 +214,7 @@ function persistProgress(ids: Set<string>) {
 }
 
 onMounted(() => {
-  try {
-    const saved = window.localStorage.getItem(storageName.value)
-    const ids = saved ? JSON.parse(saved) : []
-    if (Array.isArray(ids)) {
-      completedIds.value = new Set(
-        ids.filter((id): id is string => typeof id === 'string' && trackableIds.value.has(id)),
-      )
-    }
-  } catch {
-    // Ignore malformed or unavailable local storage.
-  }
-
+  loadProgress()
   resizeObserver = new ResizeObserver(updateCanvasScale)
   if (canvasElement.value) resizeObserver.observe(canvasElement.value)
   updateCanvasScale()
@@ -204,22 +222,37 @@ onMounted(() => {
 
 onBeforeUnmount(() => resizeObserver?.disconnect())
 
+watch(storageName, loadProgress)
 watch(completedIds, persistProgress)
 </script>
 
 <template>
   <section class="roadmap-tree" :aria-label="`${graph.title}学习路线`">
     <header class="roadmap-tree__header">
-      <p class="roadmap-tree__progress" aria-live="polite">
-        已完成 <strong>{{ completedCount }}</strong> / {{ trackableNodes.length }}
-      </p>
+      <div class="roadmap-tree__status">
+        <p class="roadmap-tree__progress" aria-live="polite">
+          已完成 <strong>{{ completedCount }}</strong> / {{ trackableNodes.length }}
+          <span class="roadmap-tree__percent">{{ progressPercent }}%</span>
+        </p>
+        <div
+          class="roadmap-tree__bar"
+          role="progressbar"
+          :aria-valuenow="progressPercent"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          :aria-label="`${graph.title}完成进度 ${progressPercent}%`"
+        >
+          <span class="roadmap-tree__bar-fill" :style="{ width: `${progressPercent}%` }" />
+        </div>
+      </div>
+
       <div class="roadmap-tree__meta">
-        <ul class="roadmap-tree__legend" aria-label="路线标记说明">
-          <li class="roadmap-tree__legend--recommended">
+        <ul v-if="hasAnyChoice" class="roadmap-tree__legend" aria-label="路线标记说明">
+          <li v-if="hasRecommendedChoice" class="roadmap-tree__legend--recommended">
             <span class="roadmap-choice-marker" aria-hidden="true">✓</span>
             <span>推荐路线</span>
           </li>
-          <li class="roadmap-tree__legend--alternative">
+          <li v-if="hasAlternativeChoice" class="roadmap-tree__legend--alternative">
             <span class="roadmap-choice-marker" aria-hidden="true">✓</span>
             <span>替代选择</span>
           </li>
@@ -293,7 +326,7 @@ watch(completedIds, persistProgress)
               ✓
             </span>
             <span v-if="node.kind !== 'root'" class="roadmap-node__tooltip" aria-hidden="true">
-              {{ isCompleted(node.id) ? 'Cancel' : 'Done' }}
+              {{ isCompleted(node.id) ? '取消完成' : '标记完成' }}
             </span>
           </button>
         </template>

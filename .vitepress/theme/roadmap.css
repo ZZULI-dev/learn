@@ -19,8 +19,38 @@
 .roadmap-tree__header {
   justify-content: space-between;
   gap: 20px;
-  align-items: flex-start;
+  align-items: center;
   margin-bottom: 26px;
+}
+
+.roadmap-tree__status {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 170px;
+}
+
+.roadmap-tree__percent {
+  margin-left: 6px;
+  color: var(--vp-c-text-3);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.roadmap-tree__bar {
+  width: 170px;
+  height: 5px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--vp-c-bg-soft);
+}
+
+.roadmap-tree__bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--roadmap-line);
+  transition: width 0.25s ease;
 }
 
 .roadmap-tree__meta {
