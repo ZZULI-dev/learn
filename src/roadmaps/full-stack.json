@@ -1,14 +1,442 @@
 {
   "version": 1,
   "id": "full-stack",
-  "title": "Full Stack",
+  "title": "Full Stack 全栈",
   "storageKey": "full-stack",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1510
+  },
   "nodes": [
-    { "id": "root", "label": "Full Stack", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "Full Stack 全栈",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "web-basics",
+      "label": "Web 核心基石",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "html-css",
+      "label": "HTML / CSS / 响应式",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "ts-js",
+      "label": "JavaScript 与 TS",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "http-git",
+      "label": "HTTP 与 Git 协作",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "frontend-stack",
+      "label": "现代前端开发",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "react-next",
+      "label": "React + Next.js",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      },
+      "choice": "recommended",
+      "choicePosition": "right"
+    },
+    {
+      "id": "vue-nuxt",
+      "label": "Vue + Nuxt",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      },
+      "choice": "alternative",
+      "choicePosition": "right"
+    },
+    {
+      "id": "tailwind-ui",
+      "label": "Tailwind 与组件库",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "backend-api",
+      "label": "服务端与接口层",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "api-routes",
+      "label": "REST / tRPC / Server Actions",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "auth-session",
+      "label": "登录鉴权与权限",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "file-jobs",
+      "label": "文件上传与异步任务",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "data-layer",
+      "label": "数据库与 ORM",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "postgres",
+      "label": "PostgreSQL 建模",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      },
+      "choice": "recommended",
+      "choicePosition": "right"
+    },
+    {
+      "id": "orm",
+      "label": "Prisma / Drizzle ORM",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "redis-cache",
+      "label": "Redis 会话与缓存",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "deploy-ops",
+      "label": "部署与运维闭环",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1144
+      }
+    },
+    {
+      "id": "docker-compose",
+      "label": "Docker 与 Compose",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    },
+    {
+      "id": "vercel-vps",
+      "label": "Vercel / 云服务器部署",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    },
+    {
+      "id": "ci-cd",
+      "label": "GitHub Actions CI/CD",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1200
+      }
+    },
+    {
+      "id": "product-delivery",
+      "label": "独立产品交付",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 1376
+      }
+    },
+    {
+      "id": "seo-perf",
+      "label": "SEO 与性能优化",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1320
+      }
+    },
+    {
+      "id": "monitoring",
+      "label": "错误监控与日志",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1376
+      }
+    },
+    {
+      "id": "payments-mvp",
+      "label": "从 MVP 到真实上线",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1432
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-web-basics",
+      "source": "root",
+      "target": "web-basics",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-web-basics-html-css",
+      "source": "web-basics",
+      "target": "html-css",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-web-basics-ts-js",
+      "source": "web-basics",
+      "target": "ts-js",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-web-basics-http-git",
+      "source": "web-basics",
+      "target": "http-git",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-web-basics-frontend-stack",
+      "source": "web-basics",
+      "target": "frontend-stack",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-frontend-stack-react-next",
+      "source": "frontend-stack",
+      "target": "react-next",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-frontend-stack-vue-nuxt",
+      "source": "frontend-stack",
+      "target": "vue-nuxt",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-frontend-stack-tailwind-ui",
+      "source": "frontend-stack",
+      "target": "tailwind-ui",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-frontend-stack-backend-api",
+      "source": "frontend-stack",
+      "target": "backend-api",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-backend-api-api-routes",
+      "source": "backend-api",
+      "target": "api-routes",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-backend-api-auth-session",
+      "source": "backend-api",
+      "target": "auth-session",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-backend-api-file-jobs",
+      "source": "backend-api",
+      "target": "file-jobs",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-backend-api-data-layer",
+      "source": "backend-api",
+      "target": "data-layer",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-data-layer-postgres",
+      "source": "data-layer",
+      "target": "postgres",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-data-layer-orm",
+      "source": "data-layer",
+      "target": "orm",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-data-layer-redis-cache",
+      "source": "data-layer",
+      "target": "redis-cache",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-data-layer-deploy-ops",
+      "source": "data-layer",
+      "target": "deploy-ops",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-deploy-ops-docker-compose",
+      "source": "deploy-ops",
+      "target": "docker-compose",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-deploy-ops-vercel-vps",
+      "source": "deploy-ops",
+      "target": "vercel-vps",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-deploy-ops-ci-cd",
+      "source": "deploy-ops",
+      "target": "ci-cd",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-deploy-ops-product-delivery",
+      "source": "deploy-ops",
+      "target": "product-delivery",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1260
+    },
+    {
+      "id": "branch-product-delivery-seo-perf",
+      "source": "product-delivery",
+      "target": "seo-perf",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-product-delivery-monitoring",
+      "source": "product-delivery",
+      "target": "monitoring",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-product-delivery-payments-mvp",
+      "source": "product-delivery",
+      "target": "payments-mvp",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    }
   ]
 }

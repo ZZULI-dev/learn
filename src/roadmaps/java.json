@@ -1,14 +1,369 @@
 {
   "version": 1,
   "id": "java",
-  "title": "Java",
+  "title": "Java 语言",
   "storageKey": "java",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1280
+  },
   "nodes": [
-    { "id": "root", "label": "Java", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "Java 语言",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "java-core",
+      "label": "Java 核心语法",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "oop-basics",
+      "label": "封装、继承、多态与接口",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "generics-enum",
+      "label": "泛型、枚举、注解与 Record",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "exceptions",
+      "label": "异常体系与 try-with-resources",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "collections-fp",
+      "label": "集合框架与函数式",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "list-map-set",
+      "label": "ArrayList / HashMap 原理",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "stream-lambda",
+      "label": "Lambda 与 Stream API",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "io-nio",
+      "label": "文件 IO、NIO 与序列化",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "jvm-concurrency",
+      "label": "JVM 与并发编程",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "jvm-memory",
+      "label": "JVM 内存模型与 GC 原理",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "threads-locks",
+      "label": "线程、synchronized 与 Lock",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "juc",
+      "label": "线程池、CAS 与 JUC 工具",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "build-test",
+      "label": "构建工具与质量",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "maven-gradle",
+      "label": "Maven / Gradle 依赖管理",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "junit",
+      "label": "JUnit 5 与 Mockito 测试",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "logging-git",
+      "label": "SLF4J 日志与代码规范",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "spring-eco",
+      "label": "Spring 企业生态",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1144
+      }
+    },
+    {
+      "id": "spring-boot",
+      "label": "Spring Boot 3 核心开发",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      },
+      "choice": "recommended",
+      "choicePosition": "left"
+    },
+    {
+      "id": "mybatis-jpa",
+      "label": "MyBatis-Plus / Spring Data",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    },
+    {
+      "id": "redis-cloud",
+      "label": "Redis、MQ 与微服务进阶",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1200
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-java-core",
+      "source": "root",
+      "target": "java-core",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-java-core-oop-basics",
+      "source": "java-core",
+      "target": "oop-basics",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-java-core-generics-enum",
+      "source": "java-core",
+      "target": "generics-enum",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-java-core-exceptions",
+      "source": "java-core",
+      "target": "exceptions",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-java-core-collections-fp",
+      "source": "java-core",
+      "target": "collections-fp",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-collections-fp-list-map-set",
+      "source": "collections-fp",
+      "target": "list-map-set",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-collections-fp-stream-lambda",
+      "source": "collections-fp",
+      "target": "stream-lambda",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-collections-fp-io-nio",
+      "source": "collections-fp",
+      "target": "io-nio",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-collections-fp-jvm-concurrency",
+      "source": "collections-fp",
+      "target": "jvm-concurrency",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-jvm-concurrency-jvm-memory",
+      "source": "jvm-concurrency",
+      "target": "jvm-memory",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-jvm-concurrency-threads-locks",
+      "source": "jvm-concurrency",
+      "target": "threads-locks",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-jvm-concurrency-juc",
+      "source": "jvm-concurrency",
+      "target": "juc",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-jvm-concurrency-build-test",
+      "source": "jvm-concurrency",
+      "target": "build-test",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-build-test-maven-gradle",
+      "source": "build-test",
+      "target": "maven-gradle",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-build-test-junit",
+      "source": "build-test",
+      "target": "junit",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-build-test-logging-git",
+      "source": "build-test",
+      "target": "logging-git",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-build-test-spring-eco",
+      "source": "build-test",
+      "target": "spring-eco",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-spring-eco-spring-boot",
+      "source": "spring-eco",
+      "target": "spring-boot",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-spring-eco-mybatis-jpa",
+      "source": "spring-eco",
+      "target": "mybatis-jpa",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-spring-eco-redis-cloud",
+      "source": "spring-eco",
+      "target": "redis-cloud",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    }
   ]
 }

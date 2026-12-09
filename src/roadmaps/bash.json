@@ -1,14 +1,350 @@
 {
   "version": 1,
   "id": "bash",
-  "title": "Bash",
+  "title": "Bash 与 Shell 脚本",
   "storageKey": "bash",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1220
+  },
   "nodes": [
-    { "id": "root", "label": "Bash", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "Bash 与 Shell 脚本",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "shell-basics",
+      "label": "命令行交互基石",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "nav-glob",
+      "label": "通配符、补全与历史命令",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "io-pipes",
+      "label": "stdin/stdout/stderr 与管道",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "exit-codes",
+      "label": "退出码与 && / || 链式执行",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "script-core",
+      "label": "脚本编写基础",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "shebang-vars",
+      "label": "Shebang、变量与严格引号",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "control-flow",
+      "label": "if / case / for / while",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "functions-args",
+      "label": "函数、位置参数与 getopts",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "text-power",
+      "label": "文本处理三剑客",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "grep-rg",
+      "label": "grep / ripgrep 正则检索",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "sed-awk",
+      "label": "sed 流编辑与 awk 列处理",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "jq-xargs",
+      "label": "jq 处理 JSON 与 xargs 批处理",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "safety-debug",
+      "label": "健壮性与调试规范",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "strict-mode",
+      "label": "set -euo pipefail 防御模式",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "shellcheck",
+      "label": "ShellCheck 静态检查与 -x 调试",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "trap-cleanup",
+      "label": "trap 信号捕获与临时文件清理",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "automation",
+      "label": "工程自动化实战",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1116
+      }
+    },
+    {
+      "id": "dotfiles",
+      "label": "配置 .bashrc / .zshrc 提效",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    },
+    {
+      "id": "deploy-script",
+      "label": "编写构建、备份与部署脚本",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-shell-basics",
+      "source": "root",
+      "target": "shell-basics",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-shell-basics-nav-glob",
+      "source": "shell-basics",
+      "target": "nav-glob",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-shell-basics-io-pipes",
+      "source": "shell-basics",
+      "target": "io-pipes",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-shell-basics-exit-codes",
+      "source": "shell-basics",
+      "target": "exit-codes",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-shell-basics-script-core",
+      "source": "shell-basics",
+      "target": "script-core",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-script-core-shebang-vars",
+      "source": "script-core",
+      "target": "shebang-vars",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-script-core-control-flow",
+      "source": "script-core",
+      "target": "control-flow",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-script-core-functions-args",
+      "source": "script-core",
+      "target": "functions-args",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-script-core-text-power",
+      "source": "script-core",
+      "target": "text-power",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-text-power-grep-rg",
+      "source": "text-power",
+      "target": "grep-rg",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-text-power-sed-awk",
+      "source": "text-power",
+      "target": "sed-awk",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-text-power-jq-xargs",
+      "source": "text-power",
+      "target": "jq-xargs",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-text-power-safety-debug",
+      "source": "text-power",
+      "target": "safety-debug",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-safety-debug-strict-mode",
+      "source": "safety-debug",
+      "target": "strict-mode",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-safety-debug-shellcheck",
+      "source": "safety-debug",
+      "target": "shellcheck",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-safety-debug-trap-cleanup",
+      "source": "safety-debug",
+      "target": "trap-cleanup",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-safety-debug-automation",
+      "source": "safety-debug",
+      "target": "automation",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-automation-dotfiles",
+      "source": "automation",
+      "target": "dotfiles",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-automation-deploy-script",
+      "source": "automation",
+      "target": "deploy-script",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    }
   ]
 }

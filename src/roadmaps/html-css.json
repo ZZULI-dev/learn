@@ -3,12 +3,369 @@
   "id": "html-css",
   "title": "HTML & CSS",
   "storageKey": "html-css",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1280
+  },
   "nodes": [
-    { "id": "root", "label": "HTML & CSS", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "HTML & CSS",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "html-core",
+      "label": "语义化 HTML 结构",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "doc-tags",
+      "label": "文档结构、标题与语义标签",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "links-media",
+      "label": "链接、图片优化与多媒体",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "forms-a11y",
+      "label": "表单控件、校验与无障碍",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "css-core",
+      "label": "CSS 渲染与盒模型",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "cascade",
+      "label": "选择器优先级与层叠继承",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "box-model",
+      "label": "盒模型、border-box 与单位",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "vars-color",
+      "label": "CSS 变量与深浅色主题",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "modern-layout",
+      "label": "现代页面布局",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "flexbox",
+      "label": "Flexbox 一维弹性布局",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "css-grid",
+      "label": "CSS Grid 二维网格布局",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "position-stack",
+      "label": "定位、层叠上下文与溢出",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "responsive-motion",
+      "label": "响应式与交互细节",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "media-container",
+      "label": "媒体查询与容器查询",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "transition-anim",
+      "label": "Transition、动画与降级",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "typography",
+      "label": "中文排版、行高与留白节奏",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "architecture",
+      "label": "工程化样式方案",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1144
+      }
+    },
+    {
+      "id": "tailwind-css",
+      "label": "Tailwind CSS 原子化",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      },
+      "choice": "recommended",
+      "choicePosition": "left"
+    },
+    {
+      "id": "bem-modules",
+      "label": "BEM / CSS Modules",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      },
+      "choice": "alternative",
+      "choicePosition": "left"
+    },
+    {
+      "id": "clone-practice",
+      "label": "高还原度响应式页面实战",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1200
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-html-core",
+      "source": "root",
+      "target": "html-core",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-html-core-doc-tags",
+      "source": "html-core",
+      "target": "doc-tags",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-html-core-links-media",
+      "source": "html-core",
+      "target": "links-media",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-html-core-forms-a11y",
+      "source": "html-core",
+      "target": "forms-a11y",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-html-core-css-core",
+      "source": "html-core",
+      "target": "css-core",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-css-core-cascade",
+      "source": "css-core",
+      "target": "cascade",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-css-core-box-model",
+      "source": "css-core",
+      "target": "box-model",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-css-core-vars-color",
+      "source": "css-core",
+      "target": "vars-color",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-css-core-modern-layout",
+      "source": "css-core",
+      "target": "modern-layout",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-modern-layout-flexbox",
+      "source": "modern-layout",
+      "target": "flexbox",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-modern-layout-css-grid",
+      "source": "modern-layout",
+      "target": "css-grid",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-modern-layout-position-stack",
+      "source": "modern-layout",
+      "target": "position-stack",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-modern-layout-responsive-motion",
+      "source": "modern-layout",
+      "target": "responsive-motion",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-responsive-motion-media-container",
+      "source": "responsive-motion",
+      "target": "media-container",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-responsive-motion-transition-anim",
+      "source": "responsive-motion",
+      "target": "transition-anim",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-responsive-motion-typography",
+      "source": "responsive-motion",
+      "target": "typography",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-responsive-motion-architecture",
+      "source": "responsive-motion",
+      "target": "architecture",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-architecture-tailwind-css",
+      "source": "architecture",
+      "target": "tailwind-css",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-architecture-bem-modules",
+      "source": "architecture",
+      "target": "bem-modules",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-architecture-clone-practice",
+      "source": "architecture",
+      "target": "clone-practice",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    }
   ]
 }

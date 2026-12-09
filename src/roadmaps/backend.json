@@ -1,14 +1,480 @@
 {
   "version": 1,
   "id": "backend",
-  "title": "Backend",
+  "title": "Backend 开发",
   "storageKey": "backend",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1620
+  },
   "nodes": [
-    { "id": "root", "label": "Backend", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "Backend 开发",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "internet-os",
+      "label": "网络与系统基础",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "tcp-http",
+      "label": "TCP/IP 与 HTTP",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "linux-cli",
+      "label": "Linux 与命令行",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "git-flow",
+      "label": "Git 协作规范",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "language",
+      "label": "主服务端语言",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "go-lang",
+      "label": "Go (云原生/高并发)",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      },
+      "choice": "recommended",
+      "choicePosition": "right"
+    },
+    {
+      "id": "java-lang",
+      "label": "Java (企业/校招大盘)",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      },
+      "choice": "recommended",
+      "choicePosition": "right"
+    },
+    {
+      "id": "python-node",
+      "label": "Python / Node.js",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      },
+      "choice": "alternative",
+      "choicePosition": "right"
+    },
+    {
+      "id": "database",
+      "label": "数据存储与建模",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "postgresql",
+      "label": "PostgreSQL / MySQL",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      },
+      "choice": "recommended",
+      "choicePosition": "left"
+    },
+    {
+      "id": "index-tx",
+      "label": "索引、锁与事务",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "redis",
+      "label": "Redis 缓存与结构",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "api-design",
+      "label": "接口与服务开发",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 940
+      }
+    },
+    {
+      "id": "restful",
+      "label": "RESTful API 设计",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "auth",
+      "label": "JWT / OAuth2 / RBAC",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "rpc-grpc",
+      "label": "gRPC 与内部通信",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      },
+      "choice": "alternative",
+      "choicePosition": "right"
+    },
+    {
+      "id": "validation",
+      "label": "参数校验与错误处理",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1024
+      }
+    },
+    {
+      "id": "architecture",
+      "label": "高并发与中间件",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1200
+      }
+    },
+    {
+      "id": "mq",
+      "label": "Kafka / RabbitMQ",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    },
+    {
+      "id": "caching-strategy",
+      "label": "缓存穿透与一致性",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1200
+      }
+    },
+    {
+      "id": "concurrency",
+      "label": "并发控制与限流",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1256
+      }
+    },
+    {
+      "id": "ops-quality",
+      "label": "测试、部署与可观测",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 1460
+      }
+    },
+    {
+      "id": "testing",
+      "label": "单元与集成测试",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1376
+      }
+    },
+    {
+      "id": "docker",
+      "label": "Docker 容器化",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1432
+      }
+    },
+    {
+      "id": "observability",
+      "label": "日志、指标与链路追踪",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1488
+      }
+    },
+    {
+      "id": "security",
+      "label": "常见 Web 安全防护",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1544
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-internet-os",
+      "source": "root",
+      "target": "internet-os",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-internet-os-tcp-http",
+      "source": "internet-os",
+      "target": "tcp-http",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-internet-os-linux-cli",
+      "source": "internet-os",
+      "target": "linux-cli",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-internet-os-git-flow",
+      "source": "internet-os",
+      "target": "git-flow",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-internet-os-language",
+      "source": "internet-os",
+      "target": "language",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-language-go-lang",
+      "source": "language",
+      "target": "go-lang",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-language-java-lang",
+      "source": "language",
+      "target": "java-lang",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-language-python-node",
+      "source": "language",
+      "target": "python-node",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-language-database",
+      "source": "language",
+      "target": "database",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-database-postgresql",
+      "source": "database",
+      "target": "postgresql",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-database-index-tx",
+      "source": "database",
+      "target": "index-tx",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-database-redis",
+      "source": "database",
+      "target": "redis",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-database-api-design",
+      "source": "database",
+      "target": "api-design",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-api-design-restful",
+      "source": "api-design",
+      "target": "restful",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-api-design-auth",
+      "source": "api-design",
+      "target": "auth",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-api-design-rpc-grpc",
+      "source": "api-design",
+      "target": "rpc-grpc",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-api-design-validation",
+      "source": "api-design",
+      "target": "validation",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-api-design-architecture",
+      "source": "api-design",
+      "target": "architecture",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1084
+    },
+    {
+      "id": "branch-architecture-mq",
+      "source": "architecture",
+      "target": "mq",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-architecture-caching-strategy",
+      "source": "architecture",
+      "target": "caching-strategy",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-architecture-concurrency",
+      "source": "architecture",
+      "target": "concurrency",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-architecture-ops-quality",
+      "source": "architecture",
+      "target": "ops-quality",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1316
+    },
+    {
+      "id": "branch-ops-quality-testing",
+      "source": "ops-quality",
+      "target": "testing",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-ops-quality-docker",
+      "source": "ops-quality",
+      "target": "docker",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-ops-quality-observability",
+      "source": "ops-quality",
+      "target": "observability",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-ops-quality-security",
+      "source": "ops-quality",
+      "target": "security",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    }
   ]
 }

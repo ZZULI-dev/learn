@@ -1,14 +1,406 @@
 {
   "version": 1,
   "id": "data-science",
-  "title": "Data Science",
+  "title": "Data Science 数据科学",
   "storageKey": "data-science",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1400
+  },
   "nodes": [
-    { "id": "root", "label": "Data Science", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "Data Science 数据科学",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "math-stats",
+      "label": "数学与统计基础",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "prob-stats",
+      "label": "概率分布与假设检验",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "linear-calc",
+      "label": "线性代数与微积分直觉",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "ab-testing",
+      "label": "实验设计与 A/B Test",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "data-tools",
+      "label": "数据获取与处理",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "python-pandas",
+      "label": "NumPy / Pandas / Polars",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "sql-analytics",
+      "label": "SQL 窗口函数与聚合",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "data-cleaning",
+      "label": "缺失值、异常值与清洗",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "eda-viz",
+      "label": "探索分析与可视化",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "eda",
+      "label": "探索性数据分析 (EDA)",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "viz-tools",
+      "label": "Matplotlib / Plotly / BI",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "storytelling",
+      "label": "指标体系与业务叙事",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "ml-classic",
+      "label": "经典机器学习",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "scikit-learn",
+      "label": "Scikit-learn 建模流程",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "feature-eng",
+      "label": "特征工程与交叉验证",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "tree-models",
+      "label": "XGBoost / LightGBM",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      },
+      "choice": "recommended",
+      "choicePosition": "right"
+    },
+    {
+      "id": "deep-learning",
+      "label": "深度学习入门",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1116
+      }
+    },
+    {
+      "id": "pytorch",
+      "label": "PyTorch 张量与训练循环",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      },
+      "choice": "recommended",
+      "choicePosition": "left"
+    },
+    {
+      "id": "nlp-cv-basics",
+      "label": "表征学习与预训练模型",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    },
+    {
+      "id": "project-ops",
+      "label": "工程落地与竞赛",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 1292
+      }
+    },
+    {
+      "id": "kaggle",
+      "label": "Kaggle / 天池实战复盘",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1264
+      }
+    },
+    {
+      "id": "ml-deploy",
+      "label": "模型服务化与数据监控",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1320
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-math-stats",
+      "source": "root",
+      "target": "math-stats",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-math-stats-prob-stats",
+      "source": "math-stats",
+      "target": "prob-stats",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-math-stats-linear-calc",
+      "source": "math-stats",
+      "target": "linear-calc",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-math-stats-ab-testing",
+      "source": "math-stats",
+      "target": "ab-testing",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-math-stats-data-tools",
+      "source": "math-stats",
+      "target": "data-tools",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-data-tools-python-pandas",
+      "source": "data-tools",
+      "target": "python-pandas",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-data-tools-sql-analytics",
+      "source": "data-tools",
+      "target": "sql-analytics",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-data-tools-data-cleaning",
+      "source": "data-tools",
+      "target": "data-cleaning",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-data-tools-eda-viz",
+      "source": "data-tools",
+      "target": "eda-viz",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-eda-viz-eda",
+      "source": "eda-viz",
+      "target": "eda",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-eda-viz-viz-tools",
+      "source": "eda-viz",
+      "target": "viz-tools",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-eda-viz-storytelling",
+      "source": "eda-viz",
+      "target": "storytelling",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-eda-viz-ml-classic",
+      "source": "eda-viz",
+      "target": "ml-classic",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-ml-classic-scikit-learn",
+      "source": "ml-classic",
+      "target": "scikit-learn",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-ml-classic-feature-eng",
+      "source": "ml-classic",
+      "target": "feature-eng",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-ml-classic-tree-models",
+      "source": "ml-classic",
+      "target": "tree-models",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-ml-classic-deep-learning",
+      "source": "ml-classic",
+      "target": "deep-learning",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-deep-learning-pytorch",
+      "source": "deep-learning",
+      "target": "pytorch",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-deep-learning-nlp-cv-basics",
+      "source": "deep-learning",
+      "target": "nlp-cv-basics",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-deep-learning-project-ops",
+      "source": "deep-learning",
+      "target": "project-ops",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1204
+    },
+    {
+      "id": "branch-project-ops-kaggle",
+      "source": "project-ops",
+      "target": "kaggle",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-project-ops-ml-deploy",
+      "source": "project-ops",
+      "target": "ml-deploy",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    }
   ]
 }

@@ -3,12 +3,348 @@
   "id": "git-github",
   "title": "Git & GitHub",
   "storageKey": "git-github",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1220
+  },
   "nodes": [
-    { "id": "root", "label": "Git & GitHub", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "Git & GitHub",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "git-basics",
+      "label": "本地版本控制",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "init-commit",
+      "label": "工作区、暂存区与提交",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "log-diff",
+      "label": "git log / diff / status",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "gitignore",
+      "label": ".gitignore 与提交规范",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "branch-merge",
+      "label": "分支与历史管理",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "branch-switch",
+      "label": "分支创建、切换与合并",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "conflict",
+      "label": "解决合并冲突",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "rebase-stash",
+      "label": "Rebase 整理与 Stash 暂存",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "undo-rescue",
+      "label": "撤销与救火技巧",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 652
+      }
+    },
+    {
+      "id": "restore-reset",
+      "label": "restore / reset / revert",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "reflog-bisect",
+      "label": "reflog 找回与 bisect 定位",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "github-collab",
+      "label": "GitHub 协作流",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 856
+      }
+    },
+    {
+      "id": "ssh-remote",
+      "label": "SSH 密钥与远程仓库",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 800
+      }
+    },
+    {
+      "id": "pr-review",
+      "label": "Fork、Pull Request 与评审",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "issues-wiki",
+      "label": "Issues、Releases 与模板",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "automation",
+      "label": "自动化与进阶",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1088
+      }
+    },
+    {
+      "id": "gh-actions",
+      "label": "GitHub Actions CI/CD",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1032
+      }
+    },
+    {
+      "id": "gh-pages",
+      "label": "GitHub Pages 静态部署",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    },
+    {
+      "id": "open-source",
+      "label": "参与真实开源项目",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-git-basics",
+      "source": "root",
+      "target": "git-basics",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-git-basics-init-commit",
+      "source": "git-basics",
+      "target": "init-commit",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-git-basics-log-diff",
+      "source": "git-basics",
+      "target": "log-diff",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-git-basics-gitignore",
+      "source": "git-basics",
+      "target": "gitignore",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-git-basics-branch-merge",
+      "source": "git-basics",
+      "target": "branch-merge",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-branch-merge-branch-switch",
+      "source": "branch-merge",
+      "target": "branch-switch",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-branch-merge-conflict",
+      "source": "branch-merge",
+      "target": "conflict",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-branch-merge-rebase-stash",
+      "source": "branch-merge",
+      "target": "rebase-stash",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-branch-merge-undo-rescue",
+      "source": "branch-merge",
+      "target": "undo-rescue",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-undo-rescue-restore-reset",
+      "source": "undo-rescue",
+      "target": "restore-reset",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-undo-rescue-reflog-bisect",
+      "source": "undo-rescue",
+      "target": "reflog-bisect",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-undo-rescue-github-collab",
+      "source": "undo-rescue",
+      "target": "github-collab",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 740
+    },
+    {
+      "id": "branch-github-collab-ssh-remote",
+      "source": "github-collab",
+      "target": "ssh-remote",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-github-collab-pr-review",
+      "source": "github-collab",
+      "target": "pr-review",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-github-collab-issues-wiki",
+      "source": "github-collab",
+      "target": "issues-wiki",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-github-collab-automation",
+      "source": "github-collab",
+      "target": "automation",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 972
+    },
+    {
+      "id": "branch-automation-gh-actions",
+      "source": "automation",
+      "target": "gh-actions",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-automation-gh-pages",
+      "source": "automation",
+      "target": "gh-pages",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-automation-open-source",
+      "source": "automation",
+      "target": "open-source",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    }
   ]
 }

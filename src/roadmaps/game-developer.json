@@ -1,14 +1,461 @@
 {
   "version": 1,
   "id": "game-developer",
-  "title": "Game Developer",
+  "title": "Game Developer 游戏开发",
   "storageKey": "game-developer",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1570
+  },
   "nodes": [
-    { "id": "root", "label": "Game Developer", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "Game Developer 游戏开发",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "math-prog",
+      "label": "编程与游戏数学",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "cpp-csharp",
+      "label": "C# 或 C++ 基础",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "linear-algebra",
+      "label": "向量、矩阵与四元数",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "game-loop",
+      "label": "主循环与帧率控制",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "engine",
+      "label": "选择游戏引擎",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 476
+      }
+    },
+    {
+      "id": "unity",
+      "label": "Unity (C#)",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      },
+      "choice": "recommended",
+      "choicePosition": "right"
+    },
+    {
+      "id": "godot",
+      "label": "Godot (GDScript/C#)",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      },
+      "choice": "recommended",
+      "choicePosition": "right"
+    },
+    {
+      "id": "unreal",
+      "label": "Unreal Engine (C++)",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      },
+      "choice": "alternative",
+      "choicePosition": "right"
+    },
+    {
+      "id": "cocos",
+      "label": "Cocos (小游戏/H5)",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 560
+      },
+      "choice": "alternative",
+      "choicePosition": "right"
+    },
+    {
+      "id": "gameplay",
+      "label": "核心玩法系统",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 736
+      }
+    },
+    {
+      "id": "input-physics",
+      "label": "输入、碰撞与物理",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "state-machine",
+      "label": "状态机与角色控制",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "ui-audio",
+      "label": "UI、动画与音效",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 792
+      }
+    },
+    {
+      "id": "architecture",
+      "label": "游戏工程架构",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 968
+      }
+    },
+    {
+      "id": "ecs-patterns",
+      "label": "组件化与 ECS 思想",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "save-config",
+      "label": "存档、配置表与本地化",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "asset-pipeline",
+      "label": "资源加载与内存管理",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1024
+      }
+    },
+    {
+      "id": "graphics-net",
+      "label": "图形与进阶方向",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1200
+      }
+    },
+    {
+      "id": "shaders",
+      "label": "渲染管线与 Shader",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    },
+    {
+      "id": "ai-pathfinding",
+      "label": "寻路 (A*) 与行为树",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1200
+      }
+    },
+    {
+      "id": "multiplayer",
+      "label": "状态同步与网络联机",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1256
+      }
+    },
+    {
+      "id": "shipping",
+      "label": "打磨与发布上线",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 1432
+      }
+    },
+    {
+      "id": "profiling",
+      "label": "帧率与 DrawCall 优化",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1376
+      }
+    },
+    {
+      "id": "game-jam",
+      "label": "参加 Game Jam 实战",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1432
+      }
+    },
+    {
+      "id": "steam-itch",
+      "label": "打包发布 Steam / itch.io",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1488
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-math-prog",
+      "source": "root",
+      "target": "math-prog",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-math-prog-cpp-csharp",
+      "source": "math-prog",
+      "target": "cpp-csharp",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-math-prog-linear-algebra",
+      "source": "math-prog",
+      "target": "linear-algebra",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-math-prog-game-loop",
+      "source": "math-prog",
+      "target": "game-loop",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-math-prog-engine",
+      "source": "math-prog",
+      "target": "engine",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-engine-unity",
+      "source": "engine",
+      "target": "unity",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-engine-godot",
+      "source": "engine",
+      "target": "godot",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-engine-unreal",
+      "source": "engine",
+      "target": "unreal",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-engine-cocos",
+      "source": "engine",
+      "target": "cocos",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-engine-gameplay",
+      "source": "engine",
+      "target": "gameplay",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 620
+    },
+    {
+      "id": "branch-gameplay-input-physics",
+      "source": "gameplay",
+      "target": "input-physics",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-gameplay-state-machine",
+      "source": "gameplay",
+      "target": "state-machine",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-gameplay-ui-audio",
+      "source": "gameplay",
+      "target": "ui-audio",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-gameplay-architecture",
+      "source": "gameplay",
+      "target": "architecture",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 852
+    },
+    {
+      "id": "branch-architecture-ecs-patterns",
+      "source": "architecture",
+      "target": "ecs-patterns",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-architecture-save-config",
+      "source": "architecture",
+      "target": "save-config",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-architecture-asset-pipeline",
+      "source": "architecture",
+      "target": "asset-pipeline",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-architecture-graphics-net",
+      "source": "architecture",
+      "target": "graphics-net",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1084
+    },
+    {
+      "id": "branch-graphics-net-shaders",
+      "source": "graphics-net",
+      "target": "shaders",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-graphics-net-ai-pathfinding",
+      "source": "graphics-net",
+      "target": "ai-pathfinding",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-graphics-net-multiplayer",
+      "source": "graphics-net",
+      "target": "multiplayer",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-graphics-net-shipping",
+      "source": "graphics-net",
+      "target": "shipping",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1316
+    },
+    {
+      "id": "branch-shipping-profiling",
+      "source": "shipping",
+      "target": "profiling",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-shipping-game-jam",
+      "source": "shipping",
+      "target": "game-jam",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-shipping-steam-itch",
+      "source": "shipping",
+      "target": "steam-itch",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    }
   ]
 }

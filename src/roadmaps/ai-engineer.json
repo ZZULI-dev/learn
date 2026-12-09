@@ -1,14 +1,438 @@
 {
   "version": 1,
   "id": "ai-engineer",
-  "title": "AI Engineer",
+  "title": "AI Engineer 工程",
   "storageKey": "ai-engineer",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1510
+  },
   "nodes": [
-    { "id": "root", "label": "AI Engineer", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "AI Engineer 工程",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "foundations",
+      "label": "工程与模型基石",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "python-async",
+      "label": "Python 异步与类型工程",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "llm-basics",
+      "label": "Token、上下文与采样",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "api-sdk",
+      "label": "模型 API 与流式输出",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "prompt-struct",
+      "label": "提示工程与结构化",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "prompt-design",
+      "label": "系统提示与 Few-shot",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "structured-out",
+      "label": "JSON Schema 结构化输出",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "tool-calling",
+      "label": "Function Calling 机制",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "rag",
+      "label": "检索增强生成 (RAG)",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "embeddings",
+      "label": "切块策略与 Embedding",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "vector-hybrid",
+      "label": "向量 + BM25 混合检索",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "rerank",
+      "label": "重排 (Rerank) 与引用溯源",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "evals",
+      "label": "评测与可观测性",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "eval-dataset",
+      "label": "构建离线评测集",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "llm-judge",
+      "label": "规则断言与 LLM-as-Judge",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "tracing-cost",
+      "label": "链路追踪、延迟与成本",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "agent-workflow",
+      "label": "工作流与 Agent 集成",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1144
+      }
+    },
+    {
+      "id": "workflows",
+      "label": "路由、并行与反思编排",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    },
+    {
+      "id": "mcp-tools",
+      "label": "MCP 与外部工具接入",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    },
+    {
+      "id": "guardrails",
+      "label": "安全护栏与提示注入防护",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1200
+      }
+    },
+    {
+      "id": "finetune-deploy",
+      "label": "微调与推理部署",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 1376
+      }
+    },
+    {
+      "id": "lora-sft",
+      "label": "SFT / LoRA 微调边界",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1320
+      },
+      "choice": "alternative",
+      "choicePosition": "right"
+    },
+    {
+      "id": "vllm-ollama",
+      "label": "vLLM / Ollama 私有推理",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1376
+      }
+    },
+    {
+      "id": "prod-app",
+      "label": "上线真实 AI 产品",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1432
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-foundations",
+      "source": "root",
+      "target": "foundations",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-foundations-python-async",
+      "source": "foundations",
+      "target": "python-async",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-foundations-llm-basics",
+      "source": "foundations",
+      "target": "llm-basics",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-foundations-api-sdk",
+      "source": "foundations",
+      "target": "api-sdk",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-foundations-prompt-struct",
+      "source": "foundations",
+      "target": "prompt-struct",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-prompt-struct-prompt-design",
+      "source": "prompt-struct",
+      "target": "prompt-design",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-prompt-struct-structured-out",
+      "source": "prompt-struct",
+      "target": "structured-out",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-prompt-struct-tool-calling",
+      "source": "prompt-struct",
+      "target": "tool-calling",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-prompt-struct-rag",
+      "source": "prompt-struct",
+      "target": "rag",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-rag-embeddings",
+      "source": "rag",
+      "target": "embeddings",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-rag-vector-hybrid",
+      "source": "rag",
+      "target": "vector-hybrid",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-rag-rerank",
+      "source": "rag",
+      "target": "rerank",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-rag-evals",
+      "source": "rag",
+      "target": "evals",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-evals-eval-dataset",
+      "source": "evals",
+      "target": "eval-dataset",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-evals-llm-judge",
+      "source": "evals",
+      "target": "llm-judge",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-evals-tracing-cost",
+      "source": "evals",
+      "target": "tracing-cost",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-evals-agent-workflow",
+      "source": "evals",
+      "target": "agent-workflow",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-agent-workflow-workflows",
+      "source": "agent-workflow",
+      "target": "workflows",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-agent-workflow-mcp-tools",
+      "source": "agent-workflow",
+      "target": "mcp-tools",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-agent-workflow-guardrails",
+      "source": "agent-workflow",
+      "target": "guardrails",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-agent-workflow-finetune-deploy",
+      "source": "agent-workflow",
+      "target": "finetune-deploy",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1260
+    },
+    {
+      "id": "branch-finetune-deploy-lora-sft",
+      "source": "finetune-deploy",
+      "target": "lora-sft",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-finetune-deploy-vllm-ollama",
+      "source": "finetune-deploy",
+      "target": "vllm-ollama",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-finetune-deploy-prod-app",
+      "source": "finetune-deploy",
+      "target": "prod-app",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    }
   ]
 }

@@ -3,70 +3,549 @@
   "id": "frontend",
   "title": "Frontend 开发",
   "storageKey": "frontend",
-  "viewport": { "width": 760, "height": 1410 },
+  "viewport": {
+    "width": 760,
+    "height": 1860
+  },
   "nodes": [
-    { "id": "frontend", "label": "Frontend 开发", "kind": "root", "position": { "x": 380, "y": 48 } },
-    { "id": "web", "label": "Web 与浏览器", "kind": "main", "position": { "x": 380, "y": 148 } },
-    { "id": "http", "label": "HTTP", "kind": "branch", "position": { "x": 570, "y": 112 } },
-    { "id": "browser", "label": "浏览器基础", "kind": "branch", "position": { "x": 570, "y": 164 } },
-    { "id": "html", "label": "HTML", "kind": "main", "position": { "x": 196, "y": 296 } },
-    { "id": "semantic-html", "label": "语义化", "kind": "branch", "position": { "x": 430, "y": 235 } },
-    { "id": "forms", "label": "表单与校验", "kind": "branch", "position": { "x": 430, "y": 292 } },
-    { "id": "accessibility", "label": "可访问性", "kind": "branch", "position": { "x": 430, "y": 349 } },
-    { "id": "css", "label": "CSS", "kind": "main", "position": { "x": 196, "y": 460 } },
-    { "id": "layouts", "label": "布局", "kind": "branch", "position": { "x": 430, "y": 405 } },
-    { "id": "responsive", "label": "响应式设计", "kind": "branch", "position": { "x": 430, "y": 460 } },
-    { "id": "css-architecture", "label": "CSS 架构", "kind": "branch", "position": { "x": 430, "y": 515 } },
-    { "id": "javascript", "label": "JavaScript", "kind": "main", "position": { "x": 560, "y": 632 } },
-    { "id": "dom-events", "label": "DOM 与事件", "kind": "branch", "position": { "x": 315, "y": 562 } },
-    { "id": "async-network", "label": "异步请求", "kind": "branch", "position": { "x": 315, "y": 618 } },
-    { "id": "modules", "label": "模块化", "kind": "branch", "position": { "x": 315, "y": 674 } },
-    { "id": "debugging", "label": "调试工具", "kind": "branch", "position": { "x": 315, "y": 730 } },
-    { "id": "framework", "label": "选择框架", "kind": "main", "position": { "x": 560, "y": 830 } },
-    { "id": "vue", "label": "Vue", "kind": "branch", "choice": "recommended", "position": { "x": 325, "y": 794 } },
-    { "id": "react", "label": "React", "kind": "branch", "choice": "alternative", "position": { "x": 325, "y": 850 } },
-    { "id": "engineering", "label": "工程化", "kind": "main", "position": { "x": 196, "y": 1000 } },
-    { "id": "git", "label": "Git 与 GitHub", "kind": "branch", "position": { "x": 445, "y": 925 } },
-    { "id": "typescript", "label": "TypeScript", "kind": "branch", "position": { "x": 445, "y": 981 } },
-    { "id": "vite", "label": "Vite", "kind": "branch", "position": { "x": 445, "y": 1037 } },
-    { "id": "vitest", "label": "Vitest", "kind": "branch", "choice": "recommended", "position": { "x": 445, "y": 1093 } },
-    { "id": "jest", "label": "Jest", "kind": "branch", "choice": "alternative", "position": { "x": 445, "y": 1149 } },
-    { "id": "delivery", "label": "项目交付", "kind": "main", "position": { "x": 196, "y": 1210 } },
-    { "id": "project-practice", "label": "项目实践", "kind": "branch", "position": { "x": 445, "y": 1168 } },
-    { "id": "deploy", "label": "部署上线", "kind": "branch", "position": { "x": 445, "y": 1224 } },
-    { "id": "ci", "label": "CI/CD", "kind": "branch", "position": { "x": 445, "y": 1280 } },
-    { "id": "open-source", "label": "开源参与", "kind": "branch", "position": { "x": 445, "y": 1336 } }
+    {
+      "id": "root",
+      "label": "Frontend 开发",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "web",
+      "label": "Web 与浏览器",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 192
+      }
+    },
+    {
+      "id": "http",
+      "label": "HTTP 与 DNS",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 164
+      }
+    },
+    {
+      "id": "browser",
+      "label": "浏览器渲染原理",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 220
+      }
+    },
+    {
+      "id": "html",
+      "label": "HTML",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 396
+      }
+    },
+    {
+      "id": "semantic-html",
+      "label": "语义化标签",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 340
+      }
+    },
+    {
+      "id": "forms",
+      "label": "表单与校验",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 396
+      }
+    },
+    {
+      "id": "accessibility",
+      "label": "可访问性 (a11y)",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 452
+      }
+    },
+    {
+      "id": "css",
+      "label": "CSS",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 656
+      }
+    },
+    {
+      "id": "layouts",
+      "label": "Flex 与 Grid 布局",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 572
+      }
+    },
+    {
+      "id": "responsive",
+      "label": "响应式设计",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 628
+      }
+    },
+    {
+      "id": "tailwind",
+      "label": "Tailwind CSS",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 684
+      },
+      "choice": "recommended",
+      "choicePosition": "left"
+    },
+    {
+      "id": "css-modules",
+      "label": "CSS Modules / SCSS",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 740
+      },
+      "choice": "alternative",
+      "choicePosition": "left"
+    },
+    {
+      "id": "javascript",
+      "label": "JavaScript",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 944
+      }
+    },
+    {
+      "id": "dom-events",
+      "label": "DOM 与事件循环",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 860
+      }
+    },
+    {
+      "id": "async-network",
+      "label": "Promise 与 Fetch",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 916
+      }
+    },
+    {
+      "id": "modules",
+      "label": "ES Modules 模块化",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 972
+      }
+    },
+    {
+      "id": "debugging",
+      "label": "DevTools 调试",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1028
+      }
+    },
+    {
+      "id": "framework",
+      "label": "前端框架",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1204
+      }
+    },
+    {
+      "id": "vue",
+      "label": "Vue 3 生态",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1148
+      },
+      "choice": "recommended",
+      "choicePosition": "left"
+    },
+    {
+      "id": "react",
+      "label": "React 生态",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1204
+      },
+      "choice": "alternative",
+      "choicePosition": "left"
+    },
+    {
+      "id": "state-routing",
+      "label": "路由与状态管理",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1260
+      }
+    },
+    {
+      "id": "engineering",
+      "label": "工程化与质量",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 1464
+      }
+    },
+    {
+      "id": "typescript",
+      "label": "TypeScript",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1380
+      }
+    },
+    {
+      "id": "vite",
+      "label": "Vite 构建工具",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1436
+      }
+    },
+    {
+      "id": "vitest",
+      "label": "Vitest 单元测试",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1492
+      },
+      "choice": "recommended",
+      "choicePosition": "right"
+    },
+    {
+      "id": "playwright",
+      "label": "Playwright E2E",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1548
+      },
+      "choice": "alternative",
+      "choicePosition": "right"
+    },
+    {
+      "id": "delivery",
+      "label": "性能与项目交付",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1724
+      }
+    },
+    {
+      "id": "performance",
+      "label": "Core Web Vitals",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1668
+      }
+    },
+    {
+      "id": "ssr-meta",
+      "label": "Nuxt / Next.js 进阶",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1724
+      }
+    },
+    {
+      "id": "deploy-ci",
+      "label": "CI/CD 与上线部署",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1780
+      }
+    }
   ],
   "edges": [
-    { "id": "main-frontend-web", "source": "frontend", "target": "web", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" },
-    { "id": "main-web-html", "source": "web", "target": "html", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" },
-    { "id": "main-html-css", "source": "html", "target": "css", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" },
-    { "id": "main-css-javascript", "source": "css", "target": "javascript", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top", "bend": 550 },
-    { "id": "main-javascript-framework", "source": "javascript", "target": "framework", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" },
-    { "id": "main-framework-engineering", "source": "framework", "target": "engineering", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top", "bend": 885 },
-    { "id": "main-engineering-delivery", "source": "engineering", "target": "delivery", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" },
-    { "id": "branch-web-http", "source": "web", "target": "http", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" },
-    { "id": "branch-web-browser", "source": "web", "target": "browser", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" },
-    { "id": "branch-html-semantic", "source": "html", "target": "semantic-html", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" },
-    { "id": "branch-html-forms", "source": "html", "target": "forms", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" },
-    { "id": "branch-html-accessibility", "source": "html", "target": "accessibility", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" },
-    { "id": "branch-css-layouts", "source": "css", "target": "layouts", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" },
-    { "id": "branch-css-responsive", "source": "css", "target": "responsive", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" },
-    { "id": "branch-css-architecture", "source": "css", "target": "css-architecture", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" },
-    { "id": "branch-javascript-dom", "source": "javascript", "target": "dom-events", "kind": "branch", "sourceHandle": "left", "targetHandle": "right" },
-    { "id": "branch-javascript-async", "source": "javascript", "target": "async-network", "kind": "branch", "sourceHandle": "left", "targetHandle": "right" },
-    { "id": "branch-javascript-modules", "source": "javascript", "target": "modules", "kind": "branch", "sourceHandle": "left", "targetHandle": "right" },
-    { "id": "branch-javascript-debugging", "source": "javascript", "target": "debugging", "kind": "branch", "sourceHandle": "left", "targetHandle": "right" },
-    { "id": "branch-framework-vue", "source": "framework", "target": "vue", "kind": "branch", "sourceHandle": "left", "targetHandle": "right" },
-    { "id": "branch-framework-react", "source": "framework", "target": "react", "kind": "branch", "sourceHandle": "left", "targetHandle": "right" },
-    { "id": "branch-engineering-git", "source": "engineering", "target": "git", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" },
-    { "id": "branch-engineering-typescript", "source": "engineering", "target": "typescript", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" },
-    { "id": "branch-engineering-vite", "source": "engineering", "target": "vite", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" },
-    { "id": "branch-engineering-vitest", "source": "engineering", "target": "vitest", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" },
-    { "id": "branch-engineering-jest", "source": "engineering", "target": "jest", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" },
-    { "id": "branch-delivery-practice", "source": "delivery", "target": "project-practice", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" },
-    { "id": "branch-delivery-deploy", "source": "delivery", "target": "deploy", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" },
-    { "id": "branch-delivery-ci", "source": "delivery", "target": "ci", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" },
-    { "id": "branch-delivery-open-source", "source": "delivery", "target": "open-source", "kind": "branch", "sourceHandle": "right", "targetHandle": "left" }
+    {
+      "id": "main-root-web",
+      "source": "root",
+      "target": "web",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-web-http",
+      "source": "web",
+      "target": "http",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-web-browser",
+      "source": "web",
+      "target": "browser",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-web-html",
+      "source": "web",
+      "target": "html",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 280
+    },
+    {
+      "id": "branch-html-semantic-html",
+      "source": "html",
+      "target": "semantic-html",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-html-forms",
+      "source": "html",
+      "target": "forms",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-html-accessibility",
+      "source": "html",
+      "target": "accessibility",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-html-css",
+      "source": "html",
+      "target": "css",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 512
+    },
+    {
+      "id": "branch-css-layouts",
+      "source": "css",
+      "target": "layouts",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-css-responsive",
+      "source": "css",
+      "target": "responsive",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-css-tailwind",
+      "source": "css",
+      "target": "tailwind",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-css-css-modules",
+      "source": "css",
+      "target": "css-modules",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-css-javascript",
+      "source": "css",
+      "target": "javascript",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 800
+    },
+    {
+      "id": "branch-javascript-dom-events",
+      "source": "javascript",
+      "target": "dom-events",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-javascript-async-network",
+      "source": "javascript",
+      "target": "async-network",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-javascript-modules",
+      "source": "javascript",
+      "target": "modules",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-javascript-debugging",
+      "source": "javascript",
+      "target": "debugging",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-javascript-framework",
+      "source": "javascript",
+      "target": "framework",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1088
+    },
+    {
+      "id": "branch-framework-vue",
+      "source": "framework",
+      "target": "vue",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-framework-react",
+      "source": "framework",
+      "target": "react",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-framework-state-routing",
+      "source": "framework",
+      "target": "state-routing",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-framework-engineering",
+      "source": "framework",
+      "target": "engineering",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1320
+    },
+    {
+      "id": "branch-engineering-typescript",
+      "source": "engineering",
+      "target": "typescript",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-engineering-vite",
+      "source": "engineering",
+      "target": "vite",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-engineering-vitest",
+      "source": "engineering",
+      "target": "vitest",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-engineering-playwright",
+      "source": "engineering",
+      "target": "playwright",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-engineering-delivery",
+      "source": "engineering",
+      "target": "delivery",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1608
+    },
+    {
+      "id": "branch-delivery-performance",
+      "source": "delivery",
+      "target": "performance",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-delivery-ssr-meta",
+      "source": "delivery",
+      "target": "ssr-meta",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-delivery-deploy-ci",
+      "source": "delivery",
+      "target": "deploy-ci",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    }
   ]
 }

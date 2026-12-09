@@ -1,14 +1,367 @@
 {
   "version": 1,
   "id": "cpp",
-  "title": "C++",
+  "title": "C++ 语言",
   "storageKey": "cpp",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1280
+  },
   "nodes": [
-    { "id": "root", "label": "C++", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "C++ 语言",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "cpp-modern",
+      "label": "现代 C++ 核心",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "ref-const",
+      "label": "引用、const 与值语义",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "raii-class",
+      "label": "类、构造/析构与 RAII",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "move-semantics",
+      "label": "移动语义与右值引用",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "memory-stl",
+      "label": "智能指针与 STL",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "smart-ptr",
+      "label": "unique_ptr / shared_ptr",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "containers",
+      "label": "vector / map / unordered_map",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "algorithms",
+      "label": "迭代器、Lambda 与 Ranges",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "templates",
+      "label": "泛型与模板编程",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "template-core",
+      "label": "函数/类模板与特化",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "concepts",
+      "label": "C++20 Concepts 与 constexpr",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "error-handling",
+      "label": "异常、optional 与 expected",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "concurrency-sys",
+      "label": "并发与性能优化",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "std-thread",
+      "label": "thread、mutex 与原子操作",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "cache-perf",
+      "label": "内存布局、缓存局部性",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "profiling",
+      "label": "Perf / Sanitizer 排错调优",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "tooling",
+      "label": "工程构建与方向",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1144
+      }
+    },
+    {
+      "id": "cmake-pkg",
+      "label": "现代 CMake 与 vcpkg/Conan",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    },
+    {
+      "id": "gtest",
+      "label": "GoogleTest 与 Clang-Tidy",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    },
+    {
+      "id": "cpp-tracks",
+      "label": "基础软件、音视频或游戏",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1200
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-cpp-modern",
+      "source": "root",
+      "target": "cpp-modern",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-cpp-modern-ref-const",
+      "source": "cpp-modern",
+      "target": "ref-const",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-cpp-modern-raii-class",
+      "source": "cpp-modern",
+      "target": "raii-class",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-cpp-modern-move-semantics",
+      "source": "cpp-modern",
+      "target": "move-semantics",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-cpp-modern-memory-stl",
+      "source": "cpp-modern",
+      "target": "memory-stl",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-memory-stl-smart-ptr",
+      "source": "memory-stl",
+      "target": "smart-ptr",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-memory-stl-containers",
+      "source": "memory-stl",
+      "target": "containers",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-memory-stl-algorithms",
+      "source": "memory-stl",
+      "target": "algorithms",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-memory-stl-templates",
+      "source": "memory-stl",
+      "target": "templates",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-templates-template-core",
+      "source": "templates",
+      "target": "template-core",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-templates-concepts",
+      "source": "templates",
+      "target": "concepts",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-templates-error-handling",
+      "source": "templates",
+      "target": "error-handling",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-templates-concurrency-sys",
+      "source": "templates",
+      "target": "concurrency-sys",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-concurrency-sys-std-thread",
+      "source": "concurrency-sys",
+      "target": "std-thread",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-concurrency-sys-cache-perf",
+      "source": "concurrency-sys",
+      "target": "cache-perf",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-concurrency-sys-profiling",
+      "source": "concurrency-sys",
+      "target": "profiling",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-concurrency-sys-tooling",
+      "source": "concurrency-sys",
+      "target": "tooling",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-tooling-cmake-pkg",
+      "source": "tooling",
+      "target": "cmake-pkg",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-tooling-gtest",
+      "source": "tooling",
+      "target": "gtest",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-tooling-cpp-tracks",
+      "source": "tooling",
+      "target": "cpp-tracks",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    }
   ]
 }

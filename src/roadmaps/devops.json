@@ -1,14 +1,444 @@
 {
   "version": 1,
   "id": "devops",
-  "title": "DevOps",
+  "title": "DevOps 开发运维",
   "storageKey": "devops",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1510
+  },
   "nodes": [
-    { "id": "root", "label": "DevOps", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "DevOps 开发运维",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "os-net",
+      "label": "Linux 与网络基石",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "linux-admin",
+      "label": "进程、权限与 systemd",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "networking",
+      "label": "DNS、TCP/IP 与防火墙",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "bash-python",
+      "label": "Bash / Python 脚本",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "vcs-ci",
+      "label": "版本控制与 CI/CD",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "git-branching",
+      "label": "Git 分支与发布流",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "github-actions",
+      "label": "GitHub Actions",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      },
+      "choice": "recommended",
+      "choicePosition": "right"
+    },
+    {
+      "id": "gitlab-jenkins",
+      "label": "GitLab CI / Jenkins",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      },
+      "choice": "alternative",
+      "choicePosition": "right"
+    },
+    {
+      "id": "containers",
+      "label": "容器与镜像工程",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "docker-core",
+      "label": "Dockerfile 与多阶段构建",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "compose",
+      "label": "Docker Compose 编排",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "registry",
+      "label": "镜像安全与仓库管理",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "orchestration",
+      "label": "Kubernetes 与云原生",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "k8s-core",
+      "label": "Pod / Deploy / Service",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "ingress-helm",
+      "label": "Ingress 与 Helm 管理",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "cloud-basics",
+      "label": "对象存储、VPC 与 IAM",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "iac",
+      "label": "基础设施即代码",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1144
+      }
+    },
+    {
+      "id": "terraform",
+      "label": "Terraform 资源编排",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      },
+      "choice": "recommended",
+      "choicePosition": "left"
+    },
+    {
+      "id": "ansible",
+      "label": "Ansible 配置管理",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      },
+      "choice": "alternative",
+      "choicePosition": "left"
+    },
+    {
+      "id": "gitops",
+      "label": "ArgoCD GitOps 实践",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1200
+      }
+    },
+    {
+      "id": "observability",
+      "label": "可观测性与 SRE",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 1376
+      }
+    },
+    {
+      "id": "prometheus",
+      "label": "Prometheus + Grafana",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1320
+      }
+    },
+    {
+      "id": "logging",
+      "label": "Loki / ELK 日志体系",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1376
+      }
+    },
+    {
+      "id": "sre-incident",
+      "label": "告警、压测与故障复盘",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1432
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-os-net",
+      "source": "root",
+      "target": "os-net",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-os-net-linux-admin",
+      "source": "os-net",
+      "target": "linux-admin",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-os-net-networking",
+      "source": "os-net",
+      "target": "networking",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-os-net-bash-python",
+      "source": "os-net",
+      "target": "bash-python",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-os-net-vcs-ci",
+      "source": "os-net",
+      "target": "vcs-ci",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-vcs-ci-git-branching",
+      "source": "vcs-ci",
+      "target": "git-branching",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-vcs-ci-github-actions",
+      "source": "vcs-ci",
+      "target": "github-actions",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-vcs-ci-gitlab-jenkins",
+      "source": "vcs-ci",
+      "target": "gitlab-jenkins",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-vcs-ci-containers",
+      "source": "vcs-ci",
+      "target": "containers",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-containers-docker-core",
+      "source": "containers",
+      "target": "docker-core",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-containers-compose",
+      "source": "containers",
+      "target": "compose",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-containers-registry",
+      "source": "containers",
+      "target": "registry",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-containers-orchestration",
+      "source": "containers",
+      "target": "orchestration",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-orchestration-k8s-core",
+      "source": "orchestration",
+      "target": "k8s-core",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-orchestration-ingress-helm",
+      "source": "orchestration",
+      "target": "ingress-helm",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-orchestration-cloud-basics",
+      "source": "orchestration",
+      "target": "cloud-basics",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-orchestration-iac",
+      "source": "orchestration",
+      "target": "iac",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-iac-terraform",
+      "source": "iac",
+      "target": "terraform",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-iac-ansible",
+      "source": "iac",
+      "target": "ansible",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-iac-gitops",
+      "source": "iac",
+      "target": "gitops",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-iac-observability",
+      "source": "iac",
+      "target": "observability",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1260
+    },
+    {
+      "id": "branch-observability-prometheus",
+      "source": "observability",
+      "target": "prometheus",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-observability-logging",
+      "source": "observability",
+      "target": "logging",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-observability-sre-incident",
+      "source": "observability",
+      "target": "sre-incident",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    }
   ]
 }

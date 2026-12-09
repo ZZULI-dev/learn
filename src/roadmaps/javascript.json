@@ -1,14 +1,350 @@
 {
   "version": 1,
   "id": "javascript",
-  "title": "JavaScript",
+  "title": "JavaScript 语言",
   "storageKey": "javascript",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1220
+  },
   "nodes": [
-    { "id": "root", "label": "JavaScript", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "JavaScript 语言",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "basics",
+      "label": "语言基础与值类型",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "types-scope",
+      "label": "原始类型、引用与作用域",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "functions",
+      "label": "函数、箭头函数与 this",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "destructure",
+      "label": "解构、展开与数组方法",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "runtime",
+      "label": "核心运行机制",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "closure-proto",
+      "label": "闭包与原型链",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "event-loop",
+      "label": "事件循环与微任务队列",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "async-await",
+      "label": "Promise 与 async/await",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "browser-dom",
+      "label": "浏览器与 Web API",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "dom-events",
+      "label": "DOM 操作与事件冒泡",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "fetch-storage",
+      "label": "Fetch、Storage 与 CORS",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "devtools",
+      "label": "断点调试与性能分析",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "modern-js",
+      "label": "现代 JS 与模块化",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "esm",
+      "label": "ES Modules 导入导出",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "runtime-env",
+      "label": "Node.js / Bun 运行时",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "npm-pnpm",
+      "label": "pnpm / Bun 包管理",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "next-level",
+      "label": "质量保障与进阶",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1116
+      }
+    },
+    {
+      "id": "lint-test",
+      "label": "ESLint、Biome 与 Vitest",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    },
+    {
+      "id": "to-typescript",
+      "label": "平滑过渡到 TypeScript",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-basics",
+      "source": "root",
+      "target": "basics",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-basics-types-scope",
+      "source": "basics",
+      "target": "types-scope",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-basics-functions",
+      "source": "basics",
+      "target": "functions",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-basics-destructure",
+      "source": "basics",
+      "target": "destructure",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-basics-runtime",
+      "source": "basics",
+      "target": "runtime",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-runtime-closure-proto",
+      "source": "runtime",
+      "target": "closure-proto",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-runtime-event-loop",
+      "source": "runtime",
+      "target": "event-loop",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-runtime-async-await",
+      "source": "runtime",
+      "target": "async-await",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-runtime-browser-dom",
+      "source": "runtime",
+      "target": "browser-dom",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-browser-dom-dom-events",
+      "source": "browser-dom",
+      "target": "dom-events",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-browser-dom-fetch-storage",
+      "source": "browser-dom",
+      "target": "fetch-storage",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-browser-dom-devtools",
+      "source": "browser-dom",
+      "target": "devtools",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-browser-dom-modern-js",
+      "source": "browser-dom",
+      "target": "modern-js",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-modern-js-esm",
+      "source": "modern-js",
+      "target": "esm",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-modern-js-runtime-env",
+      "source": "modern-js",
+      "target": "runtime-env",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-modern-js-npm-pnpm",
+      "source": "modern-js",
+      "target": "npm-pnpm",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-modern-js-next-level",
+      "source": "modern-js",
+      "target": "next-level",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-next-level-lint-test",
+      "source": "next-level",
+      "target": "lint-test",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-next-level-to-typescript",
+      "source": "next-level",
+      "target": "to-typescript",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    }
   ]
 }

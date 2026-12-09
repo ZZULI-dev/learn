@@ -1,14 +1,333 @@
 {
   "version": 1,
   "id": "http",
-  "title": "HTTP",
+  "title": "HTTP 协议",
   "storageKey": "http",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1170
+  },
   "nodes": [
-    { "id": "root", "label": "HTTP", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "HTTP 协议",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "http-anatomy",
+      "label": "报文结构与生命周期",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "url-dns-tcp",
+      "label": "URL 解析、DNS 与 TCP 握手",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "req-res",
+      "label": "请求行、Header 与 Body",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "methods-status",
+      "label": "方法语义与状态码分类",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "semantics",
+      "label": "内容协商与连接管理",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "content-type",
+      "label": "JSON、FormData 与编解码",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "cache-headers",
+      "label": "强缓存、协商缓存与 ETag",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "keepalive-h2",
+      "label": "HTTP/1.1、HTTP/2 与 HTTP/3",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "security-web",
+      "label": "安全与浏览器机制",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "https-tls",
+      "label": "HTTPS 与 TLS 加密握手",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "cookie-auth",
+      "label": "Cookie、Session 与 Bearer",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "cors-csp",
+      "label": "同源策略、CORS 与 CSRF",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "realtime-api",
+      "label": "API 设计与实时通信",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 884
+      }
+    },
+    {
+      "id": "rest-design",
+      "label": "幂等性、分页与错误规范",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "sse-ws",
+      "label": "SSE 流式推送与 WebSocket",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "debug-tools",
+      "label": "抓包与联调实战",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1060
+      }
+    },
+    {
+      "id": "curl-httpie",
+      "label": "curl 命令行调试请求",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1032
+      }
+    },
+    {
+      "id": "devtools-proxy",
+      "label": "Network 面板与抓包排错",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-http-anatomy",
+      "source": "root",
+      "target": "http-anatomy",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-http-anatomy-url-dns-tcp",
+      "source": "http-anatomy",
+      "target": "url-dns-tcp",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-http-anatomy-req-res",
+      "source": "http-anatomy",
+      "target": "req-res",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-http-anatomy-methods-status",
+      "source": "http-anatomy",
+      "target": "methods-status",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-http-anatomy-semantics",
+      "source": "http-anatomy",
+      "target": "semantics",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-semantics-content-type",
+      "source": "semantics",
+      "target": "content-type",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-semantics-cache-headers",
+      "source": "semantics",
+      "target": "cache-headers",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-semantics-keepalive-h2",
+      "source": "semantics",
+      "target": "keepalive-h2",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-semantics-security-web",
+      "source": "semantics",
+      "target": "security-web",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-security-web-https-tls",
+      "source": "security-web",
+      "target": "https-tls",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-security-web-cookie-auth",
+      "source": "security-web",
+      "target": "cookie-auth",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-security-web-cors-csp",
+      "source": "security-web",
+      "target": "cors-csp",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-security-web-realtime-api",
+      "source": "security-web",
+      "target": "realtime-api",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-realtime-api-rest-design",
+      "source": "realtime-api",
+      "target": "rest-design",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-realtime-api-sse-ws",
+      "source": "realtime-api",
+      "target": "sse-ws",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-realtime-api-debug-tools",
+      "source": "realtime-api",
+      "target": "debug-tools",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 972
+    },
+    {
+      "id": "branch-debug-tools-curl-httpie",
+      "source": "debug-tools",
+      "target": "curl-httpie",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-debug-tools-devtools-proxy",
+      "source": "debug-tools",
+      "target": "devtools-proxy",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    }
   ]
 }

@@ -1,14 +1,367 @@
 {
   "version": 1,
   "id": "go",
-  "title": "Go",
+  "title": "Go 语言",
   "storageKey": "go",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1280
+  },
   "nodes": [
-    { "id": "root", "label": "Go", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "Go 语言",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "go-basics",
+      "label": "简洁语法起步",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "types-slice",
+      "label": "Slice、Map 与 Struct 底层",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "error-defer",
+      "label": "多返回值、error 与 defer",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "pkg-mod",
+      "label": "Go Modules 与包组织",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "interfaces",
+      "label": "接口与组合哲学",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "implicit-iface",
+      "label": "隐式接口与组合优于继承",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "generics-go",
+      "label": "Go 泛型与标准库设计",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "io-reader",
+      "label": "io.Reader / Writer 抽象",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "concurrency",
+      "label": "Go 并发模型",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "goroutine",
+      "label": "Goroutine 与 GMP 调度",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "channel-select",
+      "label": "Channel、Select 与常见模式",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "context-sync",
+      "label": "Context 取消与 sync 原语",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "quality-perf",
+      "label": "测试与性能分析",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "go-test",
+      "label": "表驱动测试与 Benchmark",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "race-pprof",
+      "label": "-race 竞态检测与 pprof",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "golangci",
+      "label": "gofmt 与 golangci-lint",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "go-backend",
+      "label": "服务端与云原生实战",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1144
+      }
+    },
+    {
+      "id": "net-http",
+      "label": "net/http 与 Gin / Echo",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    },
+    {
+      "id": "sql-grpc",
+      "label": "SQLX / GORM 与 gRPC",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    },
+    {
+      "id": "cli-cloud",
+      "label": "Docker/K8s 工具与微服务",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1200
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-go-basics",
+      "source": "root",
+      "target": "go-basics",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-go-basics-types-slice",
+      "source": "go-basics",
+      "target": "types-slice",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-go-basics-error-defer",
+      "source": "go-basics",
+      "target": "error-defer",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-go-basics-pkg-mod",
+      "source": "go-basics",
+      "target": "pkg-mod",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-go-basics-interfaces",
+      "source": "go-basics",
+      "target": "interfaces",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-interfaces-implicit-iface",
+      "source": "interfaces",
+      "target": "implicit-iface",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-interfaces-generics-go",
+      "source": "interfaces",
+      "target": "generics-go",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-interfaces-io-reader",
+      "source": "interfaces",
+      "target": "io-reader",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-interfaces-concurrency",
+      "source": "interfaces",
+      "target": "concurrency",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-concurrency-goroutine",
+      "source": "concurrency",
+      "target": "goroutine",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-concurrency-channel-select",
+      "source": "concurrency",
+      "target": "channel-select",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-concurrency-context-sync",
+      "source": "concurrency",
+      "target": "context-sync",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-concurrency-quality-perf",
+      "source": "concurrency",
+      "target": "quality-perf",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-quality-perf-go-test",
+      "source": "quality-perf",
+      "target": "go-test",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-quality-perf-race-pprof",
+      "source": "quality-perf",
+      "target": "race-pprof",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-quality-perf-golangci",
+      "source": "quality-perf",
+      "target": "golangci",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-quality-perf-go-backend",
+      "source": "quality-perf",
+      "target": "go-backend",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-go-backend-net-http",
+      "source": "go-backend",
+      "target": "net-http",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-go-backend-sql-grpc",
+      "source": "go-backend",
+      "target": "sql-grpc",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-go-backend-cli-cloud",
+      "source": "go-backend",
+      "target": "cli-cloud",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    }
   ]
 }

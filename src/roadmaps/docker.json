@@ -1,14 +1,333 @@
 {
   "version": 1,
   "id": "docker",
-  "title": "Docker",
+  "title": "Docker 容器化",
   "storageKey": "docker",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1170
+  },
   "nodes": [
-    { "id": "root", "label": "Docker", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "Docker 容器化",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "concepts",
+      "label": "核心概念与架构",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "image-container",
+      "label": "镜像、容器与分层文件系统",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "docker-cli",
+      "label": "run / exec / logs / ps 常用命令",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "hub-mirrors",
+      "label": "镜像仓库与标签管理",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "dockerfile",
+      "label": "构建高质量镜像",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "dockerfile-core",
+      "label": "Dockerfile 指令与缓存机制",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "multi-stage",
+      "label": "多阶段构建减小镜像体积",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "non-root",
+      "label": ".dockerignore 与非 root 用户",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "data-net",
+      "label": "持久化与网络通信",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "volumes",
+      "label": "Volume 卷与 Bind Mount",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "bridge-dns",
+      "label": "自定义网桥与容器内 DNS",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "env-secrets",
+      "label": "环境变量与配置分离",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "compose",
+      "label": "多容器编排实战",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 884
+      }
+    },
+    {
+      "id": "compose-yaml",
+      "label": "Docker Compose 编排前后端+DB",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "healthcheck",
+      "label": "健康检查、依赖启动与重启",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "prod-next",
+      "label": "上线与进阶延伸",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1060
+      }
+    },
+    {
+      "id": "ci-build",
+      "label": "CI 自动构建并推送镜像",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1032
+      }
+    },
+    {
+      "id": "to-k8s",
+      "label": "监控日志与迈向 Kubernetes",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-concepts",
+      "source": "root",
+      "target": "concepts",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-concepts-image-container",
+      "source": "concepts",
+      "target": "image-container",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-concepts-docker-cli",
+      "source": "concepts",
+      "target": "docker-cli",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-concepts-hub-mirrors",
+      "source": "concepts",
+      "target": "hub-mirrors",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-concepts-dockerfile",
+      "source": "concepts",
+      "target": "dockerfile",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-dockerfile-dockerfile-core",
+      "source": "dockerfile",
+      "target": "dockerfile-core",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-dockerfile-multi-stage",
+      "source": "dockerfile",
+      "target": "multi-stage",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-dockerfile-non-root",
+      "source": "dockerfile",
+      "target": "non-root",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-dockerfile-data-net",
+      "source": "dockerfile",
+      "target": "data-net",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-data-net-volumes",
+      "source": "data-net",
+      "target": "volumes",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-data-net-bridge-dns",
+      "source": "data-net",
+      "target": "bridge-dns",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-data-net-env-secrets",
+      "source": "data-net",
+      "target": "env-secrets",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-data-net-compose",
+      "source": "data-net",
+      "target": "compose",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-compose-compose-yaml",
+      "source": "compose",
+      "target": "compose-yaml",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-compose-healthcheck",
+      "source": "compose",
+      "target": "healthcheck",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-compose-prod-next",
+      "source": "compose",
+      "target": "prod-next",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 972
+    },
+    {
+      "id": "branch-prod-next-ci-build",
+      "source": "prod-next",
+      "target": "ci-build",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-prod-next-to-k8s",
+      "source": "prod-next",
+      "target": "to-k8s",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    }
   ]
 }

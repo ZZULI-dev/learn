@@ -1,14 +1,350 @@
 {
   "version": 1,
   "id": "c",
-  "title": "C",
+  "title": "C 语言",
   "storageKey": "c",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1220
+  },
   "nodes": [
-    { "id": "root", "label": "C", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "C 语言",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "c-basics",
+      "label": "语法与编译过程",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "types-ops",
+      "label": "数据类型、位运算与控制流",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "compile-link",
+      "label": "预处理、编译、汇编与链接",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "functions-scope",
+      "label": "函数栈帧与存储期",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "pointers-mem",
+      "label": "指针与内存模型",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "pointer-array",
+      "label": "指针运算、数组与字符串",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "malloc-free",
+      "label": "堆/栈、malloc 与内存泄漏",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "struct-union",
+      "label": "结构体对齐、联合体与函数指针",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "files-modular",
+      "label": "模块化与系统接口",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "header-files",
+      "label": "头文件、多文件与静态库",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "stdio-file",
+      "label": "文件读写与缓冲 I/O",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "posix-api",
+      "label": "POSIX 系统调用初探",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "toolchain",
+      "label": "编译、构建与调试",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "gcc-clang",
+      "label": "GCC / Clang 警告选项",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "gdb-asan",
+      "label": "GDB 调试与 AddressSanitizer",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "make-cmake",
+      "label": "Makefile 与 CMake 基础",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "c-practice",
+      "label": "底层实践方向",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1116
+      }
+    },
+    {
+      "id": "data-struct",
+      "label": "手写链表、哈希表与分配器",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    },
+    {
+      "id": "sys-embedded",
+      "label": "通向操作系统或嵌入式",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-c-basics",
+      "source": "root",
+      "target": "c-basics",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-c-basics-types-ops",
+      "source": "c-basics",
+      "target": "types-ops",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-c-basics-compile-link",
+      "source": "c-basics",
+      "target": "compile-link",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-c-basics-functions-scope",
+      "source": "c-basics",
+      "target": "functions-scope",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-c-basics-pointers-mem",
+      "source": "c-basics",
+      "target": "pointers-mem",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-pointers-mem-pointer-array",
+      "source": "pointers-mem",
+      "target": "pointer-array",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-pointers-mem-malloc-free",
+      "source": "pointers-mem",
+      "target": "malloc-free",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-pointers-mem-struct-union",
+      "source": "pointers-mem",
+      "target": "struct-union",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-pointers-mem-files-modular",
+      "source": "pointers-mem",
+      "target": "files-modular",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-files-modular-header-files",
+      "source": "files-modular",
+      "target": "header-files",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-files-modular-stdio-file",
+      "source": "files-modular",
+      "target": "stdio-file",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-files-modular-posix-api",
+      "source": "files-modular",
+      "target": "posix-api",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-files-modular-toolchain",
+      "source": "files-modular",
+      "target": "toolchain",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-toolchain-gcc-clang",
+      "source": "toolchain",
+      "target": "gcc-clang",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-toolchain-gdb-asan",
+      "source": "toolchain",
+      "target": "gdb-asan",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-toolchain-make-cmake",
+      "source": "toolchain",
+      "target": "make-cmake",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-toolchain-c-practice",
+      "source": "toolchain",
+      "target": "c-practice",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-c-practice-data-struct",
+      "source": "c-practice",
+      "target": "data-struct",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-c-practice-sys-embedded",
+      "source": "c-practice",
+      "target": "sys-embedded",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    }
   ]
 }

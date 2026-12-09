@@ -1,14 +1,350 @@
 {
   "version": 1,
   "id": "sql",
-  "title": "SQL",
+  "title": "SQL 与关系数据库",
   "storageKey": "sql",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1220
+  },
   "nodes": [
-    { "id": "root", "label": "SQL", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "SQL 与关系数据库",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "query-basics",
+      "label": "核心查询语法",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "select-where",
+      "label": "SELECT / WHERE / ORDER BY",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "agg-group",
+      "label": "GROUP BY / HAVING 聚合",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "null-types",
+      "label": "NULL 三值逻辑与数据类型",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "joins-cte",
+      "label": "多表关联与复杂查询",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "joins",
+      "label": "INNER / LEFT / SELF JOIN",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "subquery-cte",
+      "label": "子查询与 CTE (WITH)",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "window-fn",
+      "label": "窗口函数 (ROW_NUMBER/OVER)",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "schema-dml",
+      "label": "建表与数据建模",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "constraints",
+      "label": "主键、外键、唯一与检查约束",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "normalization",
+      "label": "范式设计与适度反范式",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "dml-upsert",
+      "label": "INSERT / UPDATE / UPSERT",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "tx-index",
+      "label": "事务、锁与索引原理",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "acid-isolation",
+      "label": "ACID 与事务隔离级别",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "btree-index",
+      "label": "B+ 树索引与最左前缀",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "explain-plan",
+      "label": "EXPLAIN 执行计划分析",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "db-practice",
+      "label": "工程落地与安全",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1116
+      }
+    },
+    {
+      "id": "migrations",
+      "label": "Schema 迁移与备份恢复",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    },
+    {
+      "id": "sql-injection",
+      "label": "参数化查询防 SQL 注入",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-query-basics",
+      "source": "root",
+      "target": "query-basics",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-query-basics-select-where",
+      "source": "query-basics",
+      "target": "select-where",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-query-basics-agg-group",
+      "source": "query-basics",
+      "target": "agg-group",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-query-basics-null-types",
+      "source": "query-basics",
+      "target": "null-types",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-query-basics-joins-cte",
+      "source": "query-basics",
+      "target": "joins-cte",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-joins-cte-joins",
+      "source": "joins-cte",
+      "target": "joins",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-joins-cte-subquery-cte",
+      "source": "joins-cte",
+      "target": "subquery-cte",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-joins-cte-window-fn",
+      "source": "joins-cte",
+      "target": "window-fn",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-joins-cte-schema-dml",
+      "source": "joins-cte",
+      "target": "schema-dml",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-schema-dml-constraints",
+      "source": "schema-dml",
+      "target": "constraints",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-schema-dml-normalization",
+      "source": "schema-dml",
+      "target": "normalization",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-schema-dml-dml-upsert",
+      "source": "schema-dml",
+      "target": "dml-upsert",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-schema-dml-tx-index",
+      "source": "schema-dml",
+      "target": "tx-index",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-tx-index-acid-isolation",
+      "source": "tx-index",
+      "target": "acid-isolation",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-tx-index-btree-index",
+      "source": "tx-index",
+      "target": "btree-index",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-tx-index-explain-plan",
+      "source": "tx-index",
+      "target": "explain-plan",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-tx-index-db-practice",
+      "source": "tx-index",
+      "target": "db-practice",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-db-practice-migrations",
+      "source": "db-practice",
+      "target": "migrations",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-db-practice-sql-injection",
+      "source": "db-practice",
+      "target": "sql-injection",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    }
   ]
 }

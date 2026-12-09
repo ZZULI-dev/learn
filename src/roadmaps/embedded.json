@@ -1,14 +1,446 @@
 {
   "version": 1,
   "id": "embedded",
-  "title": "Embedded",
+  "title": "Embedded 嵌入式开发",
   "storageKey": "embedded",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1510
+  },
   "nodes": [
-    { "id": "root", "label": "Embedded", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "Embedded 嵌入式开发",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "c-hardware",
+      "label": "C 语言与硬件基础",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "c-pointers",
+      "label": "指针、位运算与内存布局",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "circuit-basics",
+      "label": "模电/数电与原理图",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "tools-hw",
+      "label": "万用表与逻辑分析仪",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "mcu-baremetal",
+      "label": "单片机裸机开发",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "stm32",
+      "label": "STM32 (ARM Cortex-M)",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      },
+      "choice": "recommended",
+      "choicePosition": "right"
+    },
+    {
+      "id": "esp32",
+      "label": "ESP32 (Wi-Fi/BLE)",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      },
+      "choice": "recommended",
+      "choicePosition": "right"
+    },
+    {
+      "id": "gpio-irq",
+      "label": "GPIO、定时器与中断",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "protocols",
+      "label": "总线与通信协议",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "uart-i2c-spi",
+      "label": "UART / I2C / SPI",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "adc-pwm-dma",
+      "label": "ADC、PWM 与 DMA",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "can-modbus",
+      "label": "CAN / Modbus 工业协议",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      },
+      "choice": "alternative",
+      "choicePosition": "left"
+    },
+    {
+      "id": "rtos",
+      "label": "实时操作系统 RTOS",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "freertos",
+      "label": "FreeRTOS 任务与调度",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      },
+      "choice": "recommended",
+      "choicePosition": "right"
+    },
+    {
+      "id": "rt-thread",
+      "label": "RT-Thread 生态",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      },
+      "choice": "alternative",
+      "choicePosition": "right"
+    },
+    {
+      "id": "sync-ipc",
+      "label": "信号量、队列与互斥锁",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "embedded-linux",
+      "label": "嵌入式 Linux 进阶",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1144
+      }
+    },
+    {
+      "id": "cross-compile",
+      "label": "交叉编译与工具链",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    },
+    {
+      "id": "uboot-kernel",
+      "label": "U-Boot、内核与设备树",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    },
+    {
+      "id": "linux-driver",
+      "label": "字符设备与外设驱动",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1200
+      }
+    },
+    {
+      "id": "product",
+      "label": "工程化与产品落地",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 1376
+      }
+    },
+    {
+      "id": "ota-boot",
+      "label": "Bootloader 与 OTA 升级",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1320
+      }
+    },
+    {
+      "id": "low-power",
+      "label": "低功耗与看门狗",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1376
+      }
+    },
+    {
+      "id": "iot-project",
+      "label": "完整软硬协同项目",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1432
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-c-hardware",
+      "source": "root",
+      "target": "c-hardware",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-c-hardware-c-pointers",
+      "source": "c-hardware",
+      "target": "c-pointers",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-c-hardware-circuit-basics",
+      "source": "c-hardware",
+      "target": "circuit-basics",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-c-hardware-tools-hw",
+      "source": "c-hardware",
+      "target": "tools-hw",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-c-hardware-mcu-baremetal",
+      "source": "c-hardware",
+      "target": "mcu-baremetal",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-mcu-baremetal-stm32",
+      "source": "mcu-baremetal",
+      "target": "stm32",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-mcu-baremetal-esp32",
+      "source": "mcu-baremetal",
+      "target": "esp32",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-mcu-baremetal-gpio-irq",
+      "source": "mcu-baremetal",
+      "target": "gpio-irq",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-mcu-baremetal-protocols",
+      "source": "mcu-baremetal",
+      "target": "protocols",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-protocols-uart-i2c-spi",
+      "source": "protocols",
+      "target": "uart-i2c-spi",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-protocols-adc-pwm-dma",
+      "source": "protocols",
+      "target": "adc-pwm-dma",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-protocols-can-modbus",
+      "source": "protocols",
+      "target": "can-modbus",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-protocols-rtos",
+      "source": "protocols",
+      "target": "rtos",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-rtos-freertos",
+      "source": "rtos",
+      "target": "freertos",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-rtos-rt-thread",
+      "source": "rtos",
+      "target": "rt-thread",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-rtos-sync-ipc",
+      "source": "rtos",
+      "target": "sync-ipc",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-rtos-embedded-linux",
+      "source": "rtos",
+      "target": "embedded-linux",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-embedded-linux-cross-compile",
+      "source": "embedded-linux",
+      "target": "cross-compile",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-embedded-linux-uboot-kernel",
+      "source": "embedded-linux",
+      "target": "uboot-kernel",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-embedded-linux-linux-driver",
+      "source": "embedded-linux",
+      "target": "linux-driver",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-embedded-linux-product",
+      "source": "embedded-linux",
+      "target": "product",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1260
+    },
+    {
+      "id": "branch-product-ota-boot",
+      "source": "product",
+      "target": "ota-boot",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-product-low-power",
+      "source": "product",
+      "target": "low-power",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-product-iot-project",
+      "source": "product",
+      "target": "iot-project",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    }
   ]
 }

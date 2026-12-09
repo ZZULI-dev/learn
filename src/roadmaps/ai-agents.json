@@ -1,14 +1,421 @@
 {
   "version": 1,
   "id": "ai-agents",
-  "title": "AI Agents",
+  "title": "AI Agents 智能体",
   "storageKey": "ai-agents",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1450
+  },
   "nodes": [
-    { "id": "root", "label": "AI Agents", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "AI Agents 智能体",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "agent-mental",
+      "label": "智能体核心范式",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "workflow-vs-agent",
+      "label": "Workflow 与 Agent 边界",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "react-loop",
+      "label": "ReAct 思考-行动循环",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "context-eng",
+      "label": "Context Engineering 上下文",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "tools-mcp",
+      "label": "工具调用与协议",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "schema-design",
+      "label": "高质量 Tool Schema 设计",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "mcp-protocol",
+      "label": "MCP (Model Context Protocol)",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      },
+      "choice": "recommended",
+      "choicePosition": "right"
+    },
+    {
+      "id": "sandbox-exec",
+      "label": "代码沙箱与权限隔离",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "memory-state",
+      "label": "记忆与状态管理",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "short-context",
+      "label": "上下文压缩与摘要",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "long-memory",
+      "label": "持久化记忆与检索",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "checkpoint",
+      "label": "断点恢复与人工审批 (HITL)",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "orchestration",
+      "label": "规划与多智能体",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "planning",
+      "label": "任务拆解与反思重试",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "subagents",
+      "label": "Subagent 分工与协作",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "coding-agent",
+      "label": "Coding Agent 架构剖析",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "harness-eval",
+      "label": "评测与可靠性工程",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1144
+      }
+    },
+    {
+      "id": "trajectory-eval",
+      "label": "轨迹评测与基准测试",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    },
+    {
+      "id": "failure-modes",
+      "label": "死循环、幻觉与熔断",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    },
+    {
+      "id": "security-policy",
+      "label": "最小权限与防提示注入",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1200
+      }
+    },
+    {
+      "id": "production",
+      "label": "落地实战项目",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 1348
+      }
+    },
+    {
+      "id": "cli-agent",
+      "label": "手写最小 ReAct Agent",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1320
+      }
+    },
+    {
+      "id": "domain-agent",
+      "label": "垂直领域生产力 Agent",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1376
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-agent-mental",
+      "source": "root",
+      "target": "agent-mental",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-agent-mental-workflow-vs-agent",
+      "source": "agent-mental",
+      "target": "workflow-vs-agent",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-agent-mental-react-loop",
+      "source": "agent-mental",
+      "target": "react-loop",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-agent-mental-context-eng",
+      "source": "agent-mental",
+      "target": "context-eng",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-agent-mental-tools-mcp",
+      "source": "agent-mental",
+      "target": "tools-mcp",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-tools-mcp-schema-design",
+      "source": "tools-mcp",
+      "target": "schema-design",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-tools-mcp-mcp-protocol",
+      "source": "tools-mcp",
+      "target": "mcp-protocol",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-tools-mcp-sandbox-exec",
+      "source": "tools-mcp",
+      "target": "sandbox-exec",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-tools-mcp-memory-state",
+      "source": "tools-mcp",
+      "target": "memory-state",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-memory-state-short-context",
+      "source": "memory-state",
+      "target": "short-context",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-memory-state-long-memory",
+      "source": "memory-state",
+      "target": "long-memory",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-memory-state-checkpoint",
+      "source": "memory-state",
+      "target": "checkpoint",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-memory-state-orchestration",
+      "source": "memory-state",
+      "target": "orchestration",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-orchestration-planning",
+      "source": "orchestration",
+      "target": "planning",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-orchestration-subagents",
+      "source": "orchestration",
+      "target": "subagents",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-orchestration-coding-agent",
+      "source": "orchestration",
+      "target": "coding-agent",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-orchestration-harness-eval",
+      "source": "orchestration",
+      "target": "harness-eval",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-harness-eval-trajectory-eval",
+      "source": "harness-eval",
+      "target": "trajectory-eval",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-harness-eval-failure-modes",
+      "source": "harness-eval",
+      "target": "failure-modes",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-harness-eval-security-policy",
+      "source": "harness-eval",
+      "target": "security-policy",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-harness-eval-production",
+      "source": "harness-eval",
+      "target": "production",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1260
+    },
+    {
+      "id": "branch-production-cli-agent",
+      "source": "production",
+      "target": "cli-agent",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-production-domain-agent",
+      "source": "production",
+      "target": "domain-agent",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    }
   ]
 }

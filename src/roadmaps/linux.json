@@ -1,14 +1,333 @@
 {
   "version": 1,
   "id": "linux",
-  "title": "Linux",
+  "title": "Linux 操作系统",
   "storageKey": "linux",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1170
+  },
   "nodes": [
-    { "id": "root", "label": "Linux", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "Linux 操作系统",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "shell-nav",
+      "label": "文件系统与日常操作",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "fhs-tree",
+      "label": "目录结构 (/etc /var /proc)",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "file-ops",
+      "label": "ls / find / grep / tar",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "vim-nano",
+      "label": "Vim 基础编辑与快捷键",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "perm-proc",
+      "label": "权限、用户与进程",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "chmod-chown",
+      "label": "用户、组、chmod 与 sudo",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "process-mgmt",
+      "label": "ps / top / kill / 信号",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "systemd",
+      "label": "systemd 服务与 journalctl",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "net-pkg",
+      "label": "网络、包管理与磁盘",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "ssh-scp",
+      "label": "SSH 免密、端口转发与 rsync",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "net-tools",
+      "label": "ss / curl / dig / 防火墙",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "pkg-disk",
+      "label": "apt/dnf 包管理与 df/du",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "scripting-env",
+      "label": "管道、环境与自动化",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 884
+      }
+    },
+    {
+      "id": "pipes-redir",
+      "label": "重定向、管道与文本三剑客",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "env-cron",
+      "label": "环境变量、PATH 与 Cron",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "server-ops",
+      "label": "服务器与排障实践",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1060
+      }
+    },
+    {
+      "id": "logs-debug",
+      "label": "系统日志与资源瓶颈排查",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1032
+      }
+    },
+    {
+      "id": "docker-wsl",
+      "label": "WSL2 / 云服务器实战部署",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-shell-nav",
+      "source": "root",
+      "target": "shell-nav",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-shell-nav-fhs-tree",
+      "source": "shell-nav",
+      "target": "fhs-tree",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-shell-nav-file-ops",
+      "source": "shell-nav",
+      "target": "file-ops",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-shell-nav-vim-nano",
+      "source": "shell-nav",
+      "target": "vim-nano",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-shell-nav-perm-proc",
+      "source": "shell-nav",
+      "target": "perm-proc",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-perm-proc-chmod-chown",
+      "source": "perm-proc",
+      "target": "chmod-chown",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-perm-proc-process-mgmt",
+      "source": "perm-proc",
+      "target": "process-mgmt",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-perm-proc-systemd",
+      "source": "perm-proc",
+      "target": "systemd",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-perm-proc-net-pkg",
+      "source": "perm-proc",
+      "target": "net-pkg",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-net-pkg-ssh-scp",
+      "source": "net-pkg",
+      "target": "ssh-scp",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-net-pkg-net-tools",
+      "source": "net-pkg",
+      "target": "net-tools",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-net-pkg-pkg-disk",
+      "source": "net-pkg",
+      "target": "pkg-disk",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-net-pkg-scripting-env",
+      "source": "net-pkg",
+      "target": "scripting-env",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-scripting-env-pipes-redir",
+      "source": "scripting-env",
+      "target": "pipes-redir",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-scripting-env-env-cron",
+      "source": "scripting-env",
+      "target": "env-cron",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-scripting-env-server-ops",
+      "source": "scripting-env",
+      "target": "server-ops",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 972
+    },
+    {
+      "id": "branch-server-ops-logs-debug",
+      "source": "server-ops",
+      "target": "logs-debug",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-server-ops-docker-wsl",
+      "source": "server-ops",
+      "target": "docker-wsl",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    }
   ]
 }

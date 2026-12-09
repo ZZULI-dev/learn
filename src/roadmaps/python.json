@@ -1,14 +1,375 @@
 {
   "version": 1,
   "id": "python",
-  "title": "Python",
+  "title": "Python 语言",
   "storageKey": "python",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1280
+  },
   "nodes": [
-    { "id": "root", "label": "Python", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "Python 语言",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "syntax",
+      "label": "语法与核心模型",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "types-control",
+      "label": "变量、控制流与函数",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "collections",
+      "label": "列表、字典、集合与推导式",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "oop-exceptions",
+      "label": "类、异常与上下文管理",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "pythonic",
+      "label": "地道特性与进阶",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "iter-gen",
+      "label": "迭代器、生成器与装饰器",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "typing",
+      "label": "Type Hints 类型标注",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "dataclasses",
+      "label": "Dataclass 与 Pydantic",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "toolchain",
+      "label": "现代工程工具链",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "uv-venv",
+      "label": "uv / venv 环境与依赖",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      },
+      "choice": "recommended",
+      "choicePosition": "left"
+    },
+    {
+      "id": "ruff-mypy",
+      "label": "Ruff 格式化与类型检查",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "pytest",
+      "label": "Pytest 自动化测试",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "stdlib-io",
+      "label": "标准库与并发",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "pathlib-json",
+      "label": "pathlib、JSON 与正则",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "asyncio",
+      "label": "asyncio 异步并发",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "multiprocess",
+      "label": "多线程、多进程与 GIL",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "ecosystem",
+      "label": "选择应用生态",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1144
+      }
+    },
+    {
+      "id": "fastapi",
+      "label": "FastAPI / Django 后端",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      },
+      "choice": "recommended",
+      "choicePosition": "left"
+    },
+    {
+      "id": "data-ai",
+      "label": "NumPy / Pandas / PyTorch",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      },
+      "choice": "recommended",
+      "choicePosition": "left"
+    },
+    {
+      "id": "cli-auto",
+      "label": "Typer 命令行与自动化",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1200
+      },
+      "choice": "alternative",
+      "choicePosition": "left"
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-syntax",
+      "source": "root",
+      "target": "syntax",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-syntax-types-control",
+      "source": "syntax",
+      "target": "types-control",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-syntax-collections",
+      "source": "syntax",
+      "target": "collections",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-syntax-oop-exceptions",
+      "source": "syntax",
+      "target": "oop-exceptions",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-syntax-pythonic",
+      "source": "syntax",
+      "target": "pythonic",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-pythonic-iter-gen",
+      "source": "pythonic",
+      "target": "iter-gen",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-pythonic-typing",
+      "source": "pythonic",
+      "target": "typing",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-pythonic-dataclasses",
+      "source": "pythonic",
+      "target": "dataclasses",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-pythonic-toolchain",
+      "source": "pythonic",
+      "target": "toolchain",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-toolchain-uv-venv",
+      "source": "toolchain",
+      "target": "uv-venv",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-toolchain-ruff-mypy",
+      "source": "toolchain",
+      "target": "ruff-mypy",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-toolchain-pytest",
+      "source": "toolchain",
+      "target": "pytest",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-toolchain-stdlib-io",
+      "source": "toolchain",
+      "target": "stdlib-io",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-stdlib-io-pathlib-json",
+      "source": "stdlib-io",
+      "target": "pathlib-json",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-stdlib-io-asyncio",
+      "source": "stdlib-io",
+      "target": "asyncio",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-stdlib-io-multiprocess",
+      "source": "stdlib-io",
+      "target": "multiprocess",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-stdlib-io-ecosystem",
+      "source": "stdlib-io",
+      "target": "ecosystem",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-ecosystem-fastapi",
+      "source": "ecosystem",
+      "target": "fastapi",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-ecosystem-data-ai",
+      "source": "ecosystem",
+      "target": "data-ai",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-ecosystem-cli-auto",
+      "source": "ecosystem",
+      "target": "cli-auto",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    }
   ]
 }

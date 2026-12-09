@@ -1,14 +1,367 @@
 {
   "version": 1,
   "id": "rust",
-  "title": "Rust",
+  "title": "Rust 语言",
   "storageKey": "rust",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1280
+  },
   "nodes": [
-    { "id": "root", "label": "Rust", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "Rust 语言",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "rust-basics",
+      "label": "基础语法与工具",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "cargo-rustup",
+      "label": "Cargo、Rustup 与 Crate",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "vars-pattern",
+      "label": "不可变默认、Enum 与 match",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "option-result",
+      "label": "Option、Result 与 ? 传播",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "ownership",
+      "label": "所有权与借用核心",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "move-copy",
+      "label": "所有权转移、Clone 与 Copy",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "borrowing",
+      "label": "不可变/可变借用规则",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "lifetimes",
+      "label": "生命周期标注与省略规则",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "abstraction",
+      "label": "Trait 与泛型抽象",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "traits",
+      "label": "Trait、派生宏与孤儿规则",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "iter-closure",
+      "label": "零成本迭代器与闭包",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "smart-ptrs",
+      "label": "Box / Rc / Arc / RefCell",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "concurrency-async",
+      "label": "并发与异步生态",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "send-sync",
+      "label": "Send / Sync 线程安全保证",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "tokio-async",
+      "label": "async/await 与 Tokio 运行时",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "unsafe-ffi",
+      "label": "Unsafe 边界与 C FFI",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "rust-practice",
+      "label": "工程化与实战方向",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1144
+      }
+    },
+    {
+      "id": "clippy-test",
+      "label": "Clippy、文档测试与 Workspace",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    },
+    {
+      "id": "serde-clap",
+      "label": "Serde 序列化与 Clap CLI",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    },
+    {
+      "id": "axum-sys",
+      "label": "Axum 后端、Wasm 或系统工具",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1200
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-rust-basics",
+      "source": "root",
+      "target": "rust-basics",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-rust-basics-cargo-rustup",
+      "source": "rust-basics",
+      "target": "cargo-rustup",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-rust-basics-vars-pattern",
+      "source": "rust-basics",
+      "target": "vars-pattern",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-rust-basics-option-result",
+      "source": "rust-basics",
+      "target": "option-result",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-rust-basics-ownership",
+      "source": "rust-basics",
+      "target": "ownership",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-ownership-move-copy",
+      "source": "ownership",
+      "target": "move-copy",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-ownership-borrowing",
+      "source": "ownership",
+      "target": "borrowing",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-ownership-lifetimes",
+      "source": "ownership",
+      "target": "lifetimes",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-ownership-abstraction",
+      "source": "ownership",
+      "target": "abstraction",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-abstraction-traits",
+      "source": "abstraction",
+      "target": "traits",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-abstraction-iter-closure",
+      "source": "abstraction",
+      "target": "iter-closure",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-abstraction-smart-ptrs",
+      "source": "abstraction",
+      "target": "smart-ptrs",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-abstraction-concurrency-async",
+      "source": "abstraction",
+      "target": "concurrency-async",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-concurrency-async-send-sync",
+      "source": "concurrency-async",
+      "target": "send-sync",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-concurrency-async-tokio-async",
+      "source": "concurrency-async",
+      "target": "tokio-async",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-concurrency-async-unsafe-ffi",
+      "source": "concurrency-async",
+      "target": "unsafe-ffi",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-concurrency-async-rust-practice",
+      "source": "concurrency-async",
+      "target": "rust-practice",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-rust-practice-clippy-test",
+      "source": "rust-practice",
+      "target": "clippy-test",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-rust-practice-serde-clap",
+      "source": "rust-practice",
+      "target": "serde-clap",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-rust-practice-axum-sys",
+      "source": "rust-practice",
+      "target": "axum-sys",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    }
   ]
 }

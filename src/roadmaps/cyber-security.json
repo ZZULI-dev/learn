@@ -1,14 +1,442 @@
 {
   "version": 1,
   "id": "cyber-security",
-  "title": "Cyber Security",
+  "title": "Cyber Security 网络安全",
   "storageKey": "cyber-security",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1510
+  },
   "nodes": [
-    { "id": "root", "label": "Cyber Security", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "Cyber Security 网络安全",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "fundamentals",
+      "label": "计算机与网络地基",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "tcp-http",
+      "label": "TCP/IP、HTTP 与 DNS",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "linux-win",
+      "label": "Linux 与 Windows 机制",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "python-c",
+      "label": "Python 脚本与 C 基础",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "security-basics",
+      "label": "安全通识与合规",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "crypto-basics",
+      "label": "对称/非对称加密与哈希",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "auth-pki",
+      "label": "TLS、证书与身份认证",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "legal-ethics",
+      "label": "法律边界与授权测试",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "web-security",
+      "label": "Web 安全攻防",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "owasp-top10",
+      "label": "SQLi / XSS / CSRF / SSRF",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "burp-suite",
+      "label": "Burp Suite 抓包与审计",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "code-audit",
+      "label": "代码审计与逻辑漏洞",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "binary-track",
+      "label": "二进制与逆向方向",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "assembly",
+      "label": "x86-64 / ARM 汇编",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      },
+      "choice": "alternative",
+      "choicePosition": "right"
+    },
+    {
+      "id": "reverse-eng",
+      "label": "IDA / Ghidra 逆向分析",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      },
+      "choice": "alternative",
+      "choicePosition": "right"
+    },
+    {
+      "id": "pwn-exploit",
+      "label": "栈溢出与内存漏洞利用",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      },
+      "choice": "alternative",
+      "choicePosition": "right"
+    },
+    {
+      "id": "defense-ops",
+      "label": "蓝队防御与运维",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1144
+      }
+    },
+    {
+      "id": "siem-logs",
+      "label": "日志审计与入侵排查",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    },
+    {
+      "id": "waf-ids",
+      "label": "流量分析 (Wireshark)",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    },
+    {
+      "id": "hardening",
+      "label": "系统加固与应急响应",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1200
+      }
+    },
+    {
+      "id": "practice",
+      "label": "靶场与 CTF 实战",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 1376
+      }
+    },
+    {
+      "id": "ctf-labs",
+      "label": "CTF / PortSwigger 靶场",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1320
+      }
+    },
+    {
+      "id": "writeups",
+      "label": "复现 CVE 与写 Writeup",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1376
+      }
+    },
+    {
+      "id": "src-bounty",
+      "label": "合法 SRC 漏洞众测",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 1432
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-fundamentals",
+      "source": "root",
+      "target": "fundamentals",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-fundamentals-tcp-http",
+      "source": "fundamentals",
+      "target": "tcp-http",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-fundamentals-linux-win",
+      "source": "fundamentals",
+      "target": "linux-win",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-fundamentals-python-c",
+      "source": "fundamentals",
+      "target": "python-c",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-fundamentals-security-basics",
+      "source": "fundamentals",
+      "target": "security-basics",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-security-basics-crypto-basics",
+      "source": "security-basics",
+      "target": "crypto-basics",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-security-basics-auth-pki",
+      "source": "security-basics",
+      "target": "auth-pki",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-security-basics-legal-ethics",
+      "source": "security-basics",
+      "target": "legal-ethics",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-security-basics-web-security",
+      "source": "security-basics",
+      "target": "web-security",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-web-security-owasp-top10",
+      "source": "web-security",
+      "target": "owasp-top10",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-web-security-burp-suite",
+      "source": "web-security",
+      "target": "burp-suite",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-web-security-code-audit",
+      "source": "web-security",
+      "target": "code-audit",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-web-security-binary-track",
+      "source": "web-security",
+      "target": "binary-track",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-binary-track-assembly",
+      "source": "binary-track",
+      "target": "assembly",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-binary-track-reverse-eng",
+      "source": "binary-track",
+      "target": "reverse-eng",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-binary-track-pwn-exploit",
+      "source": "binary-track",
+      "target": "pwn-exploit",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-binary-track-defense-ops",
+      "source": "binary-track",
+      "target": "defense-ops",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-defense-ops-siem-logs",
+      "source": "defense-ops",
+      "target": "siem-logs",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-defense-ops-waf-ids",
+      "source": "defense-ops",
+      "target": "waf-ids",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-defense-ops-hardening",
+      "source": "defense-ops",
+      "target": "hardening",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-defense-ops-practice",
+      "source": "defense-ops",
+      "target": "practice",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1260
+    },
+    {
+      "id": "branch-practice-ctf-labs",
+      "source": "practice",
+      "target": "ctf-labs",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-practice-writeups",
+      "source": "practice",
+      "target": "writeups",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-practice-src-bounty",
+      "source": "practice",
+      "target": "src-bounty",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    }
   ]
 }

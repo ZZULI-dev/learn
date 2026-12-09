@@ -1,14 +1,367 @@
 {
   "version": 1,
   "id": "typescript",
-  "title": "TypeScript",
+  "title": "TypeScript 语言",
   "storageKey": "typescript",
-  "viewport": { "width": 760, "height": 560 },
+  "viewport": {
+    "width": 760,
+    "height": 1280
+  },
   "nodes": [
-    { "id": "root", "label": "TypeScript", "kind": "root", "position": { "x": 300, "y": 48 } },
-    { "id": "start", "label": "待规划", "kind": "main", "position": { "x": 300, "y": 160 } }
+    {
+      "id": "root",
+      "label": "TypeScript 语言",
+      "kind": "root",
+      "position": {
+        "x": 380,
+        "y": 48
+      }
+    },
+    {
+      "id": "ts-basics",
+      "label": "类型系统起步",
+      "kind": "main",
+      "position": {
+        "x": 380,
+        "y": 216
+      }
+    },
+    {
+      "id": "primitives",
+      "label": "基础类型与类型推断",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 160
+      }
+    },
+    {
+      "id": "union-literal",
+      "label": "联合、交叉与字面量",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 216
+      }
+    },
+    {
+      "id": "interface-type",
+      "label": "interface 与 type 对比",
+      "kind": "branch",
+      "position": {
+        "x": 608,
+        "y": 272
+      }
+    },
+    {
+      "id": "narrowing",
+      "label": "类型收窄与安全",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 448
+      }
+    },
+    {
+      "id": "type-guards",
+      "label": "typeof / in / 谓词守卫",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 392
+      }
+    },
+    {
+      "id": "unknown-never",
+      "label": "unknown、never 与穷尽检查",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 448
+      }
+    },
+    {
+      "id": "strict-mode",
+      "label": "开启 strict 严格模式",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 504
+      }
+    },
+    {
+      "id": "generics",
+      "label": "泛型与复用抽象",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 680
+      }
+    },
+    {
+      "id": "generic-fn",
+      "label": "泛型函数与约束 (extends)",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 624
+      }
+    },
+    {
+      "id": "utility-types",
+      "label": "Partial / Pick / Omit / Record",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 680
+      }
+    },
+    {
+      "id": "keyof-typeof",
+      "label": "keyof 与索引访问类型",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 736
+      }
+    },
+    {
+      "id": "advanced-types",
+      "label": "进阶类型体操边界",
+      "kind": "main",
+      "position": {
+        "x": 192,
+        "y": 912
+      }
+    },
+    {
+      "id": "conditional",
+      "label": "条件类型与 infer",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 856
+      }
+    },
+    {
+      "id": "mapped-template",
+      "label": "映射类型与模板字面量",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 912
+      }
+    },
+    {
+      "id": "declaration",
+      "label": "d.ts 声明文件与模块扩展",
+      "kind": "branch",
+      "position": {
+        "x": 464,
+        "y": 968
+      }
+    },
+    {
+      "id": "engineering",
+      "label": "工程配置与实战",
+      "kind": "main",
+      "position": {
+        "x": 568,
+        "y": 1144
+      }
+    },
+    {
+      "id": "tsconfig",
+      "label": "tsconfig.json 核心配置",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1088
+      }
+    },
+    {
+      "id": "zod-runtime",
+      "label": "Zod 运行时校验结合",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1144
+      }
+    },
+    {
+      "id": "ts-frameworks",
+      "label": "Vue / React / Node 实战",
+      "kind": "branch",
+      "position": {
+        "x": 296,
+        "y": 1200
+      }
+    }
   ],
   "edges": [
-    { "id": "main-1", "source": "root", "target": "start", "kind": "main", "sourceHandle": "bottom", "targetHandle": "top" }
+    {
+      "id": "main-root-ts-basics",
+      "source": "root",
+      "target": "ts-basics",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top"
+    },
+    {
+      "id": "branch-ts-basics-primitives",
+      "source": "ts-basics",
+      "target": "primitives",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-ts-basics-union-literal",
+      "source": "ts-basics",
+      "target": "union-literal",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-ts-basics-interface-type",
+      "source": "ts-basics",
+      "target": "interface-type",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-ts-basics-narrowing",
+      "source": "ts-basics",
+      "target": "narrowing",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 332
+    },
+    {
+      "id": "branch-narrowing-type-guards",
+      "source": "narrowing",
+      "target": "type-guards",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-narrowing-unknown-never",
+      "source": "narrowing",
+      "target": "unknown-never",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-narrowing-strict-mode",
+      "source": "narrowing",
+      "target": "strict-mode",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-narrowing-generics",
+      "source": "narrowing",
+      "target": "generics",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 564
+    },
+    {
+      "id": "branch-generics-generic-fn",
+      "source": "generics",
+      "target": "generic-fn",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-generics-utility-types",
+      "source": "generics",
+      "target": "utility-types",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-generics-keyof-typeof",
+      "source": "generics",
+      "target": "keyof-typeof",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "main-generics-advanced-types",
+      "source": "generics",
+      "target": "advanced-types",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 796
+    },
+    {
+      "id": "branch-advanced-types-conditional",
+      "source": "advanced-types",
+      "target": "conditional",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-advanced-types-mapped-template",
+      "source": "advanced-types",
+      "target": "mapped-template",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "branch-advanced-types-declaration",
+      "source": "advanced-types",
+      "target": "declaration",
+      "kind": "branch",
+      "sourceHandle": "right",
+      "targetHandle": "left"
+    },
+    {
+      "id": "main-advanced-types-engineering",
+      "source": "advanced-types",
+      "target": "engineering",
+      "kind": "main",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "bend": 1028
+    },
+    {
+      "id": "branch-engineering-tsconfig",
+      "source": "engineering",
+      "target": "tsconfig",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-engineering-zod-runtime",
+      "source": "engineering",
+      "target": "zod-runtime",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    },
+    {
+      "id": "branch-engineering-ts-frameworks",
+      "source": "engineering",
+      "target": "ts-frameworks",
+      "kind": "branch",
+      "sourceHandle": "left",
+      "targetHandle": "right"
+    }
   ]
 }
