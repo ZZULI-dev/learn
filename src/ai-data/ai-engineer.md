@@ -1,63 +1,45 @@
 # AI Engineer
 
-AI Engineer（AI 应用工程师）是最近两年增长最迅猛的工程方向之一。与需要深厚数学功底和海量算力从头训练基础模型的“大模型算法研究员”不同，AI Engineer 的核心任务是：**把基础大模型可靠、低延迟、低成本地工程化，构建出真正能解决业务问题的 AI 产品与系统**。
+AI Engineer（AI 应用工程师）和需要发论文、从头训练基础模型的算法研究员不同，日常工作是把现成大模型变成**稳定、可控、成本和延迟都能接受**的软件系统，比如检索问答、结构化抽取、自动化工作流和对话产品。
 
-> 现实提醒：只会调一下 OpenAI/Gemini API 做个聊天框“套壳 Demo”已经毫无门槛。真正稀缺的 AI Engineer，拼的是**扎实的软件工程能力 + 检索与上下文工程 + 严谨的评测（Eval）体系 + 生产级成本与安全控制**。
+对本科生来说，这比卷纯算法研究岗现实得多。但前提也很明确：只会调一个模型接口做聊天框已经没有壁垒了，真正值钱的是软件工程功底、检索调优、量化评测和生产排障能力。
 
 ## 学习路线
 
 <RoadmapView id="ai-engineer" />
 
-## 分阶段学习建议
+## 从调 API 到工程落地
 
-### 1. 软件工程地基 + 模型机制直觉
+**先把模型特性和原生调用写稳**
+有基本的 [Python](/languages/python)（或 [TypeScript](/languages/typescript)）异步后端能力就够起步。先弄懂 Token、上下文长度、温度参数、SSE 流式输出和首字延迟（TTFT）对体验的影响，直接用原生 SDK 封装带超时、重试和 Token 统计的调用层，先别急着套一层又一层厚重框架。
 
-先具备扎实的 [Python](/languages/python)（或 [TypeScript](/languages/typescript)）异步与 Web 后端基础，再建立对 LLM 的准确心智模型：
-- 理解 Tokenization、上下文窗口、温度（Temperature）、流式输出（SSE）、KV Cache 与首字延迟（TTFT）对产品体验的影响；
-- 学会不依赖厚重黑盒框架，直接用原生 SDK 写出带重试、超时、流式响应和 Token 计费统计的健壮调用层。
+**结构化输出与工具调用**
+想把大模型塞进正经业务流程里，输出不能是自由发挥的大段散文。用 JSON Schema / Pydantic / Zod 约束模型返回严格结构化数据，再搞懂 Function Calling：模型决定要查什么 → 你的后端执行真实查询 → 把结果回传给模型整理回复。
 
-### 2. 结构化输出与工具调用
+**认真做好 RAG（检索增强）**
+把文档机械切块丢进向量库，效果往往很差。真要让知识库问答能用，重点多半花在检索而不是生成上：解析 PDF 时保留表格和标题层级、做好切块策略、用**向量 + BM25 混合检索**补齐专有名词召回、加一层 Rerank 精排，最后强制输出原文引用，查不到就明确拒答。
 
-把大模型从“聊天机器人”变成“软件系统的可靠组件”，关键在于约束输出：
-- 掌握高质量系统提示词设计（角色、边界、约束、Few-shot 示例与思维链）；
-- 使用 **JSON Schema / Pydantic / Zod** 实现强类型的 **Structured Outputs（结构化输出）**；
-- 吃透 **Tool Calling（Function Calling）** 的协议交互：模型输出结构化调用意图 → 你的代码执行外部查询/写操作 → 将结果回传模型生成最终答复。
+**评测（Evals）比玄学改 Prompt 管用得多**
+靠自己聊两句“感觉还行”去改 Prompt，经常改好一个 Case 又把另外三个改坏。早点攒一份 50~100 条覆盖常见需求和刁钻边界的测试集：能用程序断言的（JSON 格式、检索召回率、工具是否选对）就写规则测试，开放问答再配合校准过的 LLM-as-a-Judge 跑分，同时接上链路追踪看清每次请求的上下文、延迟和开销。
 
-### 3. 生产级 RAG（检索增强生成）
-
-RAG 绝不只是“把 PDF 切块丢进向量库”那么简单。想做好 RAG，必须搞懂整条检索链路：
-- 文档解析（处理表格、标题层级与代码块）与合理的切块（Chunking）策略；
-- **混合检索（向量语义检索 + BM25 关键词检索）** + **Rerank（重排模型）**，大幅提升召回精准度；
-- 为生成结果加上可点击的**原文引用溯源**，并在知识库无相关内容时明确拒答以抑制幻觉。
-
-### 4. 评测（Evals）与可观测性（最拉开差距的一步）
-
-很多新手做 AI 项目全靠“肉眼聊两句感觉还行”，一改 Prompt 就按倒葫芦起了瓢：
-- 尽早建立包含真实场景与边界 Case 的**离线评测集（Golden Dataset）**；
-- 结合确定性断言（JSON 格式、关键词、召回率 Recall@K）与 **LLM-as-a-Judge** 自动化跑分；
-- 接入链路追踪（如 Langfuse / Phoenix / OpenTelemetry），看清每次调用的完整上下文、延迟分布与 Token 消耗。
-
-### 5. 工作流编排、微调边界与私有部署
-
-- 优先用清晰的代码工作流（路由、并行、反思验证）解决问题，必要时再引入自主 Agent（详见 [AI Agents ↗](/ai-data/ai-agents)）；
-- 理解 **Prompt / RAG vs 微调（SFT / LoRA）** 的取舍：补充新知识优先用 RAG，改变固定输出风格、压缩提示词成本或领域专用小模型再考虑微调；
-- 了解本地与私有化推理工具（**Ollama**、**vLLM**）与基础安全护栏（防 Prompt 注入、敏感信息脱敏）。
+**工作流、微调和私有部署**
+能用确定性代码工作流（路由、并行、反思校验）解决的，就别硬上复杂的自主 Agent（需要动态规划时再看 [AI Agents ↗](/ai-data/ai-agents)）。补充新知识优先靠 RAG；只有要固定风格、压缩提示词成本或训练垂直小模型时，才值得考虑 SFT / LoRA 微调。本地试开源模型用 Ollama，生产部署再去了解 vLLM。
 
 <LumNote>
 
-不要一开始就迷信复杂的编排框架。先用最朴素的 Python/TS 代码把 API 调用、检索、评测和日志写通，你会对大模型系统的每一处瓶颈了如指掌。
+刚开始学 AI 应用开发，尽量先用朴素的原生 SDK 和普通代码把检索、评测、流式返回写通。原理摸清了，以后看任何新框架都能几小时上手。
 
 </LumNote>
 
-## 项目实战阶梯
+## 练手方向
 
-1. **入门级：结构化数据提取 / 智能总结工具** — 输入杂乱的网页、论文或简历，输出严格符合 Schema 的结构化卡片，带流式前端与 Token 统计。
-2. **进阶级：可评测的高精度知识库问答（RAG）** — 对校内文档或开源技术文档构建混合检索 + Rerank + 引用溯源的问答系统，并附带至少 50 条测试题的评测对比报告（优化前 vs 优化后）。
-3. **简历级：端到端线上 AI 应用** — 具备用户体系、流式交互、工具调用、链路追踪与自动化 Eval 流水线，能清楚讲出你如何把响应延迟压低、把准确率拉高、把单次成本降下来。
+- 做一个结构化信息抽取工具：丢进去杂乱的网页、简历或论文，流式输出严格符合 Schema 的卡片，并统计耗时和 Token 消耗；
+- 给开源技术文档或校园资料搭一套可评测的 RAG 问答系统，重点不是界面多炫，而是拿一份 50 题评测集对比“纯向量切块”和“混合检索 + Rerank”的准确率差异；
+- 做成一个真正可访问的线上应用，补齐鉴权、限流、日志追踪和失败兜底。
 
-## 精选资源
+## 参考资料
 
-- [Anthropic Engineering Blog & Prompt Engineering Guide](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) — 极具工程含金量的实践指南
-- [OpenAI Cookbook](https://cookbook.openai.com/) — 覆盖结构化输出、RAG、Eval 的实用代码示例
-- [Chip Huyen《AI Engineering》](/resources/books) — 系统梳理现代 AI 应用工程全貌的口碑好书
-- [Hugging Face Course](https://huggingface.co/learn) — 免费且高质量的开源模型与微调实战课程
+- [Anthropic Prompt Engineering Guide](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview)
+- [OpenAI Cookbook](https://cookbook.openai.com/)：结构化输出、RAG 与评测的实用代码示例
+- [Hugging Face Learn](https://huggingface.co/learn)：开源模型、微调与生态免费课程
+- 书籍可看 [书籍推荐](/resources/books) 里的 Chip Huyen《AI Engineering》

@@ -1,51 +1,43 @@
 # Java
 
-Java 是企业级后端与国内互联网校招最庞大的主力语言，凭借成熟的 **JVM 生态、Spring Boot 框架体系、极强的向后兼容性与高可维护性**，长期支撑着电商、金融、政务与各类大型业务系统。
+Java 在国内企业级后端和校招里岗位基数最大，靠的是成熟的 JVM、Spring Boot 生态和不错的长期可维护性。
 
-> 现实视角：学 Java 的优势是**招聘岗位基数最大、学习资料最全、工程规范成熟**；缺点同样直观——**求职人数最多，校招极其看重 JVM、JUC 并发、MySQL/Redis 底层原理以及扎实的项目深度**。直接从 **JDK 17 / JDK 21（LTS）** 开始学习，不要停留在十年前的旧写法。
+相对的，学 Java 的人也最多，国内面试很喜欢往底层挖——集合源码、JVM 内存与 GC、JUC 并发、MySQL 索引和锁几乎是标配。现在入门直接装 **JDK 17 或 JDK 21（LTS）**，别再顺着十年前的老视频学 JSP、Servlet XML 配置或 SSH 了。
 
 ## 学习路线
 
 <RoadmapView id="java" />
 
-## 分阶段学习建议
+## 分块推进建议
 
-### 1. Java 核心语法与现代特性
+**Java 核心与现代写法**
+面向对象（封装、继承、多态、接口）、泛型、枚举、注解和异常体系是地基，顺手把 JDK 17/21 的 `record`、`switch` 模式匹配、文本块、`Optional` 和 `try-with-resources` 用起来，代码会清爽很多。
 
-- 扎实掌握面向对象（封装、继承、多态、接口与抽象类）、泛型、枚举、注解与异常体系；
-- 熟悉现代 Java（JDK 17 / 21）带来的生产力特性：`record` 数据类、`switch` 模式匹配、文本块、`Optional`、`try-with-resources` 以及虚拟线程（Virtual Threads）。
+**集合与 Stream**
+`ArrayList`、`LinkedList`、`HashMap`、`ConcurrentHashMap` 和 `PriorityQueue` 不光要会调 API，最好把扩容逻辑、哈希冲突处理和线程安全机制看明白。日常集合转换多用 Lambda 和 Stream API。
 
-### 2. 集合框架与函数式编程（面试高频）
+**JVM 与并发**
+这块别光背面试题，结合工具亲手看一遍印象深得多：
+- 搞懂类加载、堆/栈/元空间布局和常见 GC（G1 / ZGC）的大致思路，学会用 `jstack`、`jmap`、VisualVM 或 Arthas 看线程栈和内存占用；
+- 吃透 Java 内存模型（JMM）、`volatile`、`synchronized`、`ReentrantLock`、CAS，以及 `ThreadPoolExecutor` 的核心参数和拒绝策略——业务里别随意 `new Thread()`，也别直接用无界队列线程池。
 
-- 不仅要会用 `ArrayList`、`LinkedList`、`HashMap`、`ConcurrentHashMap`、`PriorityQueue`，更要读懂它们的底层数据结构、扩容机制与线程安全性；
-- 熟练运用 **Lambda 表达式与 Stream API** 编写简洁的数据转换管道，并理解 Java I/O、NIO 与 JSON 序列化。
-
-### 3. JVM 与并发编程（Java 后端分水岭）
-
-这一阶段决定你是“只会写增删改查”还是“懂 Java 底层”：
-- **JVM**：理解类加载过程、运行时数据区（堆、栈、方法区）、常见垃圾回收器（G1 / ZGC）思路，以及如何用 `jstack`、`jmap`、VisualVM / Arthas 排查 OOM 与 CPU 飙高；
-- **并发与 JUC**：理解 Java 内存模型（JMM）、`volatile`、`synchronized`、`ReentrantLock`、CAS 原子类、`ThreadPoolExecutor` 核心参数与拒絶策略，**切忌在业务里随意 `new Thread()` 或无界队列线程池**。
-
-### 4. 构建、测试与 Spring 生态
-
-- 掌握 **Maven**（或 Gradle）依赖管理与多模块构建，使用 **JUnit 5 + Mockito** 编写单元与切片测试；
-- 深入学习 **Spring Boot 3**：理解 IoC（控制反转）与 AOP（面向切面）核心原理、统一异常处理、参数校验（Bean Validation）、事务传播行为（`@Transactional` 失效的常见坑）；
-- 数据访问掌握 **MyBatis-Plus** 或 Spring Data JPA，再结合 [SQL](/core-skills/sql)、Redis 与消息队列完成完整后端服务。
+**构建、测试与 Spring Boot 3**
+用 Maven（或 Gradle）管理依赖，用 JUnit 5 + Mockito 写单元测试，日志统一走 SLF4J 别用 `System.out.println`。框架直接上手 **Spring Boot 3**，理解 IoC、AOP、统一异常处理、Bean Validation 参数校验和 `@Transactional` 失效的常见原因；数据层选 MyBatis-Plus 或 Spring Data JPA，再把 [SQL](/core-skills/sql) 和 Redis 接起来。
 
 <LumNote>
 
-不要花两个月啃老旧的 JSP、Servlet XML 配置、Struts 或 SSH 框架！直接学 **JDK 21 + Spring Boot 3 + MyBatis-Plus + PostgreSQL/MySQL + Redis**，把省下来的时间用来啃透并发、数据库和写出一个真正上线的项目。
+准备 Java 面试时，八股资料适合拿来查漏补缺，但千万别变成纯背诵。每个概念尽量写几十行复现代码或进源码看两眼，被面试官顺着追问两层才不会卡壳。
 
 </LumNote>
 
-## 实践练习建议
+## 练手方向
 
-1. **入门级：标准 Spring Boot REST API** — 实现校园二手/社团活动管理系统后端，包含 JWT 认证、统一响应与异常拦截、分页查询、OpenAPI 文档与 JUnit 5 测试。
-2. **进阶级：高并发场景实战** — 加入优惠券/活动名额抢购模块，使用 Redis + Lua 脚本或分布式锁防超卖、异步队列削峰，并用 JMeter / wrk 做压测与性能调优记录。
+- 用 Spring Boot 3 + PostgreSQL/MySQL 写一个校园活动或二手交易后端，配齐 JWT 认证、参数校验、全局异常处理、OpenAPI 文档和 JUnit 5 测试；
+- 在此基础上加一个有并发争抢的场景（比如名额抢报或领券），用 Redis + Lua 或数据库锁防超卖，再跑一次压测看接口耗时变化。
 
-## 精选资源
+## 参考资料
 
-- [Dev.java（Oracle 官方现代 Java 教程）](https://dev.java/learn/)
+- [Dev.java 官方现代 Java 教程](https://dev.java/learn/)
 - [Spring Boot 官方文档](https://docs.spring.io/spring-boot/)
-- [JavaGuide（面试与基础速查）](https://javaguide.cn/) — 配合原理学习与查漏补缺，切忌只死背不写代码
-- [《深入理解 Java 虚拟机》](/resources/books) / [《Effective Java》](/resources/books)
+- [JavaGuide](https://javaguide.cn/)：适合查概念与复习，配合写代码和看书一起用
+- 进阶书单见 [书籍推荐](/resources/books)（《Effective Java》《深入理解 Java 虚拟机》）

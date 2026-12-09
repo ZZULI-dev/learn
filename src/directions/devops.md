@@ -1,54 +1,42 @@
 # DevOps
 
-DevOps（开发运维）关注的是软件从“本地能跑”到“线上高可用、可自动发布、出故障能秒级定位并恢复”的全生命周期工程。它不是“只会重启服务器的网管”，而是把运维工作彻底代码化、自动化的软件工程方向。
+DevOps 管的是代码写完之后的事：怎么自动测试、打包构建、安全发布到线上、监控运行状态，以及半夜出故障怎么尽快定位和回滚。它不是只会重启服务器的网管工作，核心是把重复运维操作全写成代码和自动化流水线。
 
-> 现实提醒：纯 DevOps / SRE 校招岗位数量明显少于开发岗，且对排障经验要求较高。但**哪怕你未来做后端或全栈，掌握 DevOps 路线的前 60%（Linux + Docker + CI/CD + 监控）也会让你在团队里极其稀缺**。
+纯运维或 SRE 的校招坑位比常规开发少不少，很多团队也更愿意招有开发经验的人转岗。不过就算你以后做后端或全栈，把这条路线里 Linux、Docker、CI/CD 和基础监控掌握了，干活和面试都会加分很多。
 
 ## 学习路线
 
 <RoadmapView id="devops" />
 
-## 分阶段学习建议
+## 推进顺序
 
-### 1. Linux、网络与脚本自动化
+**1. Linux、网络与脚本**
+所有云原生工具底层跑的都是 [Linux](/core-skills/linux)。先把权限、进程、`systemd`、日志查看，以及端口和网络排查（`ss`、`dig`、`curl`、防火墙）练熟。日常小自动化用 [Bash](/core-skills/bash)，逻辑一复杂就换 [Python](/languages/python) 或 [Go](/languages/go)。
 
-DevOps 的一切都建立在系统功底之上：
-- 深入掌握 [Linux](/core-skills/linux) 文件系统、用户权限、进程信号、`systemd` 服务管理以及网络排查（`ss`、`dig`、`curl`、`tcpdump`、防火墙规则）；
-- 熟练编写健壮的 [Bash](/core-skills/bash) 脚本处理日常自动化，遇到复杂逻辑则切换到 [Python](/languages/python) 或 [Go](/languages/go)。
+**2. CI/CD 流水线**
+先从 **GitHub Actions** 入手，给自己的项目配上自动跑 Lint、单元测试、构建镜像和发布，把手工登录服务器 `git pull` 的习惯改掉。进公司后遇到 GitLab CI 或 Jenkins，概念基本相通。
 
-### 2. Git 协作与 CI/CD 流水线
+**3. Docker 与 Kubernetes**
+先把 [Docker](/core-skills/docker) 写顺（多阶段构建、减小镜像体积、非 root 运行、Docker Compose 编排）。确实需要多副本滚动更新、自动恢复时，再看 **Kubernetes** 的 Pod、Deployment、Service、Ingress 和 Helm。学生练 K8s 不用花大钱买云集群，本机跑 `kind` 或 `k3s` 就够折腾。
 
-- 熟悉分支发布模型（Trunk-Based / GitHub Flow）与语义化版本；
-- 熟练使用 **GitHub Actions**（或 GitLab CI）搭建持续集成流水线：每次提交自动跑 Lint、单元测试、构建产物、安全扫描并部署到测试/生产环境。
-
-### 3. 容器化与 Kubernetes 编排
-
-- 先把 [Docker](/core-skills/docker) 吃透：镜像分层、多阶段构建、最小基础镜像、非 root 安全运行、卷持久化与 Docker Compose 本地编排；
-- 再循序渐进学习 **Kubernetes（K8s）**：理解 Pod、Deployment、Service、Ingress、ConfigMap/Secret、资源配额与滚动更新，本地可用 `kind` 或 `k3s` 搭建实验集群。
-
-### 4. 基础设施即代码（IaC）与可观测性
-
-- 拒绝纯手工在云控制台点按钮：学习用 **Terraform** 声明式管理云资源，了解 Ansible 配置管理与 ArgoCD 的 GitOps 理念；
-- 建立可观测性三大支柱意识：
-  - **Metrics（指标）**：Prometheus 采集 + Grafana 仪表盘；
-  - **Logs（日志）**：结构化日志采集（Loki / ELK）；
-  - **Traces（链路追踪）**：OpenTelemetry 定位跨服务慢请求。
+**4. 基础设施即代码与监控**
+云上资源多了之后，手工在网页控制台点配置很容易漏、也难回溯。了解一下用 **Terraform** 声明式管理云资源，以及 **Prometheus + Grafana**（指标）、**Loki**（日志）这套常见观测组合。
 
 <LumNote>
 
-学生练 DevOps 不需要买昂贵的云集群。一台 100 元/年的学生机，或者本机跑几个 Docker 容器 + `k3s`，就足够复现 90% 的真实发布与排障场景。
+练运维不需要多贵的设备。一台几十块钱的学生云服务器，或者本机装虚拟机加 Docker，就足够你完整练完部署、HTTPS、监控告警和模拟故障排查。
 
 </LumNote>
 
-## 项目实战阶梯
+## 练手任务
 
-1. **入门级：全自动发布流水线** — 给自己的前后端项目写好生产级多阶段 Dockerfile + Compose + Nginx/Caddy HTTPS，并配置 GitHub Actions 实现 push 即自动测试和零停机部署。
-2. **进阶级：自建监控与告警栈** — 在测试服务器上部署 Prometheus + Grafana + Node Exporter + Loki，模拟 CPU 打满、内存泄漏或服务宕机，配置告警通知并写一份故障演练报告。
-3. **简历级：微型云原生平台实战** — 用 `k3s` + Helm + Terraform/ArgoCD 编排多服务应用，实现灰度发布、自动扩缩容（HPA）与完整链路追踪。
+- 给自己写过的前后端项目配一套完整生产环境：多阶段 Dockerfile + Compose + Nginx/Caddy 自动 HTTPS + GitHub Actions 自动测试部署；
+- 在测试机上装一套 Prometheus + Grafana + Node Exporter，故意制造一次磁盘占满或 CPU 跑满，测试告警能不能发出来，再写一份排查记录；
+- 用 `k3s` + Helm 部署一个包含 Web 服务和数据库的多容器应用，试一次滚动更新和回滚。
 
-## 精选资源
+## 参考资料
 
-- [Kubernetes 官方中文文档](https://kubernetes.io/zh-cn/docs/home/)
 - [Docker 官方文档](https://docs.docker.com/)
-- [Google SRE Book（免费在线阅读）](https://sre.google/sre-book/table-of-contents/) — 理解现代可靠性工程的必读经典
+- [Kubernetes 中文文档](https://kubernetes.io/zh-cn/docs/home/)
 - [GitHub Actions 文档](https://docs.github.com/zh/actions)
+- [Google SRE Book（免费在线）](https://sre.google/sre-book/table-of-contents/)：讲清可靠性和运维工程思路的好书

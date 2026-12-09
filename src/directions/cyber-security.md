@@ -1,50 +1,40 @@
 # Cyber Security
 
-网络安全（Cyber Security）研究的是如何在真实对抗环境下发现漏洞、加固系统、阻断攻击并快速应急响应。它横跨 Web、系统、网络、密码学与逆向工程，是一个永远在攻防演进中迭代的领域。
+网络安全关注的是怎么在对抗环境下找出系统漏洞、加固服务、发现入侵并及时处置，涵盖 Web 安全、二进制逆向、蓝队防御与安全运维等多个分支。
 
-> 法律与合规红线：**严禁对任何未获得明确书面授权的网站、校园系统、服务器或设备进行扫描、渗透或攻击！** 所有安全练习必须严格限定在本地搭建的靶场、公开授权的 CTF 平台或合法 SRC 众测范围内。守住底线，才能在这个行业走得远。
+> 先说红线：**绝对不要对任何没有书面授权的网站、校园网系统、服务器或设备做扫描和渗透测试。** 所有练习只在本地靶场、CTF 平台或公开授权的合法 SRC 范围内进行。
 
 ## 学习路线
 
 <RoadmapView id="cyber-security" />
 
-## 分阶段学习建议
+## 先懂开发和系统，再谈安全
 
-### 1. 先当好“懂开发与系统的人”
+不懂正常系统怎么搭起来的，很难真正看明白漏洞出在哪。起步前先把这几块打牢：
 
-安全从来不是空中楼阁，**不懂正常系统怎么建，就不可能真正看懂它哪里会漏**：
-- 扎实掌握 [HTTP](/core-skills/http)、TCP/IP、DNS 与 TLS 加密原理；
-- 熟练操作 [Linux](/core-skills/linux)（权限、进程、网络、日志）并理解常见 Web 后端与 [SQL](/core-skills/sql) 是怎么写出来的；
-- 掌握 [Python](/languages/python) 编写自动化脚本与 PoC，打算走二进制方向则必须精通 [C](/languages/c) 与基础汇编。
+- [HTTP](/core-skills/http)、TCP/IP、DNS 和 TLS 加密的基本流程；
+- [Linux](/core-skills/linux) 的权限、进程、服务和日志排查，以及常见 Web 后端和 [SQL](/core-skills/sql) 是怎么写的；
+- [Python](/languages/python) 用来写自动化测试和 PoC 脚本；如果打算走二进制方向，还要啃透 [C](/languages/c) 和基础汇编。
 
-### 2. 选定一条主攻细分赛道
+## 挑一条细分方向深入
 
-网络安全非常庞大，切忌什么都浅尝辄止：
-- **Web 安全 / 应用安全（最适合入门与就业）**：系统理解 OWASP Top 10（SQL 注入、XSS、CSRF、SSRF、越权 IDOR、文件上传、反序列化与认证缺陷），熟练使用 **Burp Suite** 分析流量，进阶学习 Java/PHP/Go/Node.js 代码审计；
-- **二进制安全 / 逆向 / PWN（极客向、门槛高）**：掌握 x86-64/ARM 汇编、ELF/PE 文件结构、IDA Pro / Ghidra 逆向分析、GDB 调试与栈溢出/堆利用原理；
-- **蓝队 / 安全运维 / 应急响应（企业刚需大）**：掌握 Wireshark 流量取证、系统日志审计、入侵痕迹排查、WAF/EDR 规则编写与云安全配置加固。
+安全领域太宽，一开始别什么都想学全：
 
-### 3. 在合法靶场与 CTF 中形成肌肉记忆
+- **Web / 应用安全（最适合入门与就业）**：吃透常见漏洞——SQL 注入、XSS、CSRF、SSRF、越权（IDOR）、文件上传、反序列化和认证缺陷。熟练用 Burp Suite 抓包分析，再进阶看常见后端语言的代码审计；
+- **二进制安全 / 逆向 / PWN**：偏底层、门槛高，涉及 x86-64/ARM 汇编、ELF/PE 结构、Ghidra/IDA 逆向分析和内存漏洞利用；
+- **蓝队防御与安全运维**：企业刚需很稳，日常接触 Wireshark 流量分析、系统日志取证、入侵痕迹排查、安全基线加固和应急响应。
 
-只背漏洞定义没有任何用处，必须亲手复现与修复：
-- 从 **PortSwigger Web Security Academy** 开始，把每种 Web 漏洞的成因、利用与**修复方案**亲手打通一遍；
-- 跟着学校安全社团或线上 CTF 比赛练手，每次解完题或看懂大佬解法后，一定要自己复现并写一份 **Writeup（复盘笔记）**。
+面试时，面试官往往不只问“这个漏洞怎么打”，还会接着问“底层原因是什么、开发代码该怎么改才能彻底修掉”。攻和防都想明白，路才走得宽。
 
-<LumNote>
+## 怎么练手
 
-安全面试里，面试官不只问“这个漏洞怎么打”，更看重你能不能说清**底层原理是什么、业务代码该怎么改才能彻底根治**。会攻也会防，才是合格的安全工程师。
+- **通刷免费官方靶场**：从 [PortSwigger Web Security Academy](https://portswigger.net/web-security) 起步，把每类漏洞的原理、复现步骤和修复写法记成笔记；
+- **参加 CTF 与本地 CVE 复现**：跟着社团或线上比赛练手，也可以用 [Docker](/core-skills/docker) 搭 Vulhub 本地环境，复现几个经典历史漏洞并跟到源码层，写清楚复盘（Writeup）；
+- **进阶实战**：水平成熟后可以去合规 SRC 平台提交有效漏洞，或者写一个解决具体痛点的开源检测小工具。
 
-</LumNote>
+## 参考资料
 
-## 实践进阶阶梯
-
-1. **入门级：系统通关官方免费靶场** — 完成 PortSwigger Web Security Academy 的 Apprentice 与 Practitioner 实验，并为每类漏洞整理原理 + 复现 + 修复笔记。
-2. **进阶级：CTF 竞赛与经典 CVE 复现** — 用 [Docker](/core-skills/docker) 本地搭建 Vulhub 环境，复现 5~10 个经典历史漏洞，调试到源码级看清触发链路。
-3. **简历级：代码审计 / 合法 SRC / 安全工具开发** — 审计开源项目的历史安全补丁并输出高质量分析报告，或在合规 SRC 平台提交有效漏洞，亦或用 Python/Go 写一个解决具体痛点的自动化安全检测小工具。
-
-## 精选资源
-
-- [PortSwigger Web Security Academy](https://portswigger.net/web-security) — 全球公认最棒的免费 Web 安全交互靶场
-- [CTF Wiki](https://ctf-wiki.org/) — 中文 CTF 知识体系百科（Web / Reverse / Pwn / Crypto / Misc）
-- [pwn.college](https://pwn.college/) — 亚利桑那州立大学出品的系统与二进制安全神级免费平台
-- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) — 开发者与安全工程师必备的防御速查手册
+- [PortSwigger Web Security Academy](https://portswigger.net/web-security)：免费、交互体验很好的 Web 安全靶场
+- [CTF Wiki](https://ctf-wiki.org/)：覆盖 Web、Reverse、Pwn、Crypto、Misc 的中文资料库
+- [pwn.college](https://pwn.college/)：系统与二进制安全免费练习平台
+- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/)：写代码和修漏洞时非常实用的防御速查表

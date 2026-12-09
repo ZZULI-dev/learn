@@ -1,55 +1,43 @@
 # SQL
 
-SQL（Structured Query Language）是操作关系型数据库的通用语言，诞生近半个世纪依然无可替代。无论你做后端、全栈、数据分析还是 AI 应用，**只要业务有持久化数据，扎实掌握 SQL 都会带来极高的长期回报**。
+SQL 用了快五十年，至今还是操作关系型数据库的通用语言。不管以后做后端、全栈还是数据分析，只要业务要持久化存数据，SQL 都会反复用到。
 
-> 数据库选型建议：初学者学习标准 SQL，最推荐从 **PostgreSQL**（现代功能最全、严格规范）或 **SQLite**（零配置单文件，随时可练）入手；如果目标是国内 Java 传统后端校招，再补齐 **MySQL（InnoDB）** 的索引与锁细节即可。
+新手练标准 SQL 推荐直接从 **PostgreSQL**（规范且功能全）或 **SQLite**（单文件零配置，随开随练）入手；如果目标是国内 Java 后端校招，再补一下 MySQL（InnoDB）的索引和锁细节就行。
 
 ## 学习路线
 
 <RoadmapView id="sql" />
 
-## 分阶段学习建议
+## 写查询前先记住执行顺序
 
-### 1. 查询执行顺序与基础语法
+很多人写聚合查询报错，是因为以为 SQL 按从上到下的书写顺序执行。实际逻辑顺序是：
 
-新手写错聚合查询，多半是因为误以为 SQL 是按书写顺序执行的。牢记它的**逻辑执行顺序**：
-`FROM / JOIN` → `WHERE` → `GROUP BY` → `HAVING` → `SELECT` → `DISTINCT` → `ORDER BY` → `LIMIT`。
-- 理解 `WHERE`（分组前过滤行）与 `HAVING`（分组后过滤组）的区别；
-- 警惕 **`NULL` 的三值逻辑**：`col = NULL` 永远不是 true，判断空值必须用 `IS NULL` / `IS NOT NULL`，并且 `COUNT(*)` 与 `COUNT(col)` 对 `NULL` 的统计行为不同。
+`FROM / JOIN` → `WHERE` → `GROUP BY` → `HAVING` → `SELECT` → `DISTINCT` → `ORDER BY` → `LIMIT`
 
-### 2. 多表关联、CTE 与窗口函数
+理解了这条顺序，就能分清 `WHERE`（分组前过滤行）和 `HAVING`（分组后过滤组），也能理解为什么 `SELECT` 里起的别名不能直接拿去 `WHERE` 里用。
 
-- 彻底分清 `INNER JOIN`、`LEFT JOIN`（以及容易出错的“过滤条件写在 `ON` 还是 `WHERE` 里”）；
-- 用 **CTE（`WITH ... AS (...)`）** 拆解复杂嵌套子查询，让 SQL 像分段代码一样清晰易读；
-- 掌握**窗口函数（Window Functions）**（`ROW_NUMBER()`、`RANK()`、`SUM() OVER (PARTITION BY ... ORDER BY ...)`），轻松写出“每组 Top N”、“累计求和”、“环比同比”等高频业务查询。
+## 几个容易踩的坑
 
-### 3. 数据建模与表约束
+- **`NULL` 不是普通值**：`col = NULL` 永远不会为真，判空必须写 `IS NULL` / `IS NOT NULL`；`COUNT(*)` 会算空行，`COUNT(col)` 会忽略 `NULL`；
+- **`LEFT JOIN` 的过滤位置**：条件写在 `ON` 里是关联前过滤右表，写在 `WHERE` 里可能会把原本保留的 `NULL` 左表行一并筛掉；
+- **金额别用浮点型**：存钱一律用定点数 `DECIMAL / NUMERIC`（或者以“分”为单位存整数），不要用 `FLOAT / DOUBLE`；
+- **善用 CTE 和窗口函数**：嵌套三层子查询很难读，改成 `WITH ... AS (...)` 清爽很多；`ROW_NUMBER()`、`RANK()`、`LAG()`/`LEAD()` 这些窗口函数写“每组前 N 名”和“留存/环比”非常顺手。
 
-好的表设计能帮业务代码挡掉一半 Bug：
-- 善用数据库自带的强约束：**主键（Primary Key）、外键（Foreign Key）、`NOT NULL`、`UNIQUE`、`CHECK`**，不要把所有数据一致性都寄托在应用层 `if` 判断上；
-- 理解一/二/三范式（消除冗余与更新异常），也知道在读多写少场景下何时可以**有意识地适度反范式**；
-- 金额一律使用定点数 **`DECIMAL / NUMERIC`**（或以“分”为单位存整数），**绝对不要用 `FLOAT / DOUBLE` 存钱**。
+## 建表、索引与事务
 
-### 4. 事务、索引与执行计划
+- 主键、外键、`NOT NULL`、`UNIQUE`、`CHECK` 这些约束能放数据库就放数据库，别把数据完整性全压在业务代码的 `if` 上；
+- 了解一/二/三范式怎么避免冗余和更新异常，也知道读多写少场景何时可以刻意留一点冗余字段；
+- 搞清楚事务 ACID、常见隔离级别（`READ COMMITTED` / `REPEATABLE READ`）以及 B+ 树索引和最左前缀原则；遇到慢 SQL，第一时间跑 **`EXPLAIN ANALYZE`** 看是不是走了全表扫描；
+- **防 SQL 注入**：任何来自外部的输入，一律用参数化查询或安全 ORM 绑定参数，绝对不要字符串拼接 SQL。
 
-- **ACID 与事务隔离级别**：理解脏读、不可重复读、幻读以及 `READ COMMITTED` / `REPEATABLE READ` 的真实行为；
-- **B+ 树索引与最左前缀原则**：学会用 **`EXPLAIN` / `EXPLAIN ANALYZE`** 看懂查询是否走了索引（`Index Scan` vs 全表扫描 `Seq Scan`），避免在索引列上套函数导致索引失效；
-- **安全铁律**：永远使用**参数化查询（Prepared Statements）**或安全 ORM 绑定参数，绝对禁止字符串拼接用户输入来拼 SQL（防范 SQL 注入）。
+## 练手任务
 
-<LumNote>
+- 刷一遍浏览器里的免费互动站 **[SQLBolt](https://sqlbolt.com/)** 和 **[PostgreSQL Exercises](https://pgexercises.com/)**，把 `JOIN`、聚合和窗口函数写熟；
+- 自己给“课程与选课系统”建几张表，脚本灌入 10 万条模拟数据，实际跑一跑加索引前后的 `EXPLAIN ANALYZE` 耗时对比。
 
-不要只用 ORM 点点点就以为不用学 SQL！项目一旦数据量上到十万、百万级，定位慢查询、设计联合索引和写复杂报表，拼的全是原生 SQL 功底。
+## 参考资料
 
-</LumNote>
-
-## 实践任务
-
-1. 通关免费互动练习站 **[SQLBolt](https://sqlbolt.com/)** 和 **[PostgreSQL Exercises](https://pgexercises.com/)**，把 `JOIN`、聚合和窗口函数练到信手拈来；
-2. 自己为一门“校园课程与选课系统”设计完整表结构（学生、课程、选课记录、成绩），插入 10 万条模拟数据，对比加索引前后的 `EXPLAIN ANALYZE` 耗时变化。
-
-## 精选资源
-
-- [SQLBolt 交互式免费入门](https://sqlbolt.com/) — 边读边在浏览器里写 SQL 实时校验
-- [PostgreSQL Exercises](https://pgexercises.com/) — 进阶窗口函数与复杂查询绝佳题库
-- [Use The Index, Luke!（中文版）](https://use-the-index-luke.com/zh-hans) — 把数据库索引原理讲得最透彻的免费站点
+- [SQLBolt](https://sqlbolt.com/)：边看边在网页里写 SQL 实时校验
+- [PostgreSQL Exercises](https://pgexercises.com/)：质量很高的进阶查询题库
+- [Use The Index, Luke! 中文版](https://use-the-index-luke.com/zh-hans)：把索引原理和慢查询讲得很透
 - [PostgreSQL 官方文档](https://www.postgresql.org/docs/)

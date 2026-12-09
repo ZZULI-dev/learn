@@ -1,56 +1,43 @@
 # C
 
-C 语言诞生超过半个世纪，依然是操作系统内核、编译器、数据库引擎、音视频编解码与嵌入式硬件的绝对基石。学 C 语言不只是多掌握一门语法，更是**拿掉高级语言的“防护罩”，亲眼看清内存、指针、栈帧与操作系统究竟如何工作**。
+C 语言很老，但操作系统内核、数据库存储引擎、编译器、音视频库和单片机固件至今还在大量用它。学 C 语言不只是多会一门语法，更是把高级语言帮你藏起来的内存、指针、栈帧和编译链接全摊开在桌面上看。
 
-> 学习定位：如果你走 [Embedded](/directions/embedded)、系统编程或二进制安全，C 是绝对主力；就算你未来主攻 Web 或 AI，认真用 C 写过几个底层小项目，也会让你对计算机系统的理解高出同龄人一个台阶。
+如果目标在 [Embedded](/directions/embedded)、系统软件或二进制安全，C 是主力；就算以后写 Web 或 AI，认真用 C 写过几个小工具，对程序底层运行方式也会清楚很多。
 
 ## 学习路线
 
 <RoadmapView id="c" />
 
-## 分阶段学习建议
+## 怎么跨过指针和内存这关
 
-### 1. 语法与“从源码到可执行文件”的全链路
+刚学 C 最容易卡在指针和各种莫名其妙的段错误（Segmentation Fault）。靠死记规则很难绕明白，最好的办法是**在纸上画内存格子，再配合调试器亲眼看地址**：
 
-- 熟练掌握基本数据类型（推荐优先使用 `<stdint.h>` 中的定宽整数如 `int32_t`、`uint8_t`、`size_t`）、位运算、流程控制与函数调用；
-- 亲手用命令行走一遍 **预处理 → 编译 → 汇编 → 链接**，彻底搞懂为什么会出现 `undefined reference`（链接错误）以及头文件为什么要加 `#ifndef` / `#pragma once` 防止重复包含。
+- 分清“指针变量自己的地址”“指针里存的目标地址”和“解引用拿到的值”；搞明白数组传参为什么会退化成指针，C 字符串为什么必须以 `'\0'` 结尾；
+- 整数类型优先用 `<stdint.h>` 里的定宽类型（`int32_t`、`uint8_t`、`size_t`），少去赌不同平台 `int`/`long` 占几个字节；
+- 分清栈和堆的生命周期：`malloc`/`calloc` 出来的内存谁申请谁明确负责 `free`，严防越界读写、野指针、重复释放和未定义行为（UB）；
+- 看懂结构体的内存对齐规则，以及怎么用函数指针实现回调。
 
-### 2. 指针与内存管理（C 语言的灵魂）
+## 别再裸跑 `gcc main.c`
 
-绝大多数同学被 C 劝退都在这一关，克服它的唯一办法是**画内存图 + 用调试器看地址**：
-- 分清指针本身的地址、指针存的地址、解引用后的值；理解数组名在表达式中的退化规则，以及 C 字符串本质是以 `'\0'` 结尾的字符数组；
-- 吃透**栈内存（Stack）与堆内存（Heap）**的生命周期差异：谁 `malloc`/`calloc`，谁就明确负责 `free`；警惕野指针、悬垂指针、缓冲区溢出、内存泄漏与未定义行为（UB）；
-- 掌握结构体（`struct`）的内存对齐规则、联合体（`union`）以及函数指针（回调机制的基础）。
+把编译器和调试工具用起来，写 C 的体验会好很多。日常编译建议直接带上警告和内存检查：
 
-### 3. 模块化、文件 I/O 与 POSIX 接口
-
-- 学会把代码拆分为 `.h`（对外接口声明）和 `.c`（内部实现，私有函数加 `static`）；
-- 熟悉标准库文件读写与缓冲机制，并在 [Linux](/core-skills/linux) 下初步接触 POSIX 系统调用（`open`/`read`/`write`/`fork`/`pipe`/Socket），体会“一切皆文件”。
-
-### 4. 现代编译器警告与排错神器（事半功倍！）
-
-**千万不要裸跑 `gcc main.c`！** 现代编译器与消毒剂（Sanitizer）能帮你瞬间抓住 90% 的内存 Bug：
 ```bash
 gcc -std=c17 -Wall -Wextra -Werror -g -fsanitize=address,undefined main.c -o main
 ```
-- `-Wall -Wextra` 开启严苛警告，养成“零警告编译”习惯；
-- `-fsanitize=address,undefined`（ASan / UBSan）在运行时一发生越界、泄漏或未定义行为立刻精准报错到行号；
-- 学会使用 **GDB / LLDB** 断点单步查看内存，并用 Makefile / CMake 管理多文件工程。
 
-<LumNote>
+- `-Wall -Wextra` 把潜在隐患在编译期标出来；
+- `-fsanitize=address,undefined`（ASan / UBSan）能在运行时一旦越界或内存泄漏就直接报到具体行号；
+- 再配合 **GDB / LLDB** 打断点看变量和栈帧，别再用老旧的 VC++ 6.0 或 Dev-C++ 折腾自己了。
 
-别用古老的 VC++ 6.0 或 Dev-C++ 折磨自己了！在 Linux / WSL2 / macOS 终端里配合 VS Code + GCC/Clang + GDB + AddressSanitizer，写 C 语言的体验会好上十倍。
+多文件项目记得规范拆 `.h`（声明接口、加防重包含宏）和 `.c`（实现细节、内部函数加 `static`），用 Makefile 或 CMake 管理构建。学有余力可以在 [Linux](/core-skills/linux) 下接触一点 POSIX 系统调用（`open`/`read`/`write`/`fork`/`pipe`/Socket）。
 
-</LumNote>
+## 练手方向
 
-## 实践练习建议
+- 不引第三方库，用纯 C 手写动态数组、双向链表和哈希表，开着 AddressSanitizer 把单元测试全部跑绿且零内存泄漏；
+- 写一个简化版 `my_shell`（支持常见命令、管道和重定向）、迷你内存分配器，或者基于 Socket 的简单静态文件 HTTP 服务器。
 
-1. **数据结构手写包**：不依赖任何第三方库，用纯 C 实现动态数组（类似 `vector`）、双向链表和开链法哈希表，确保在 ASan 下零内存泄漏通过全部测试。
-2. **命令行或系统小工具**：实现简化版 `my_shell`（支持管道与重定向）、简易内存分配器（mini `malloc`）或基于 Socket 的极简静态文件 HTTP 服务器。
+## 参考资料
 
-## 精选资源
-
-- [《C 程序设计语言（K&R）》](/resources/books) / 《C Primer Plus》 — 经典入门与精读教材
-- [Beej's Guide to C Programming（免费在线）](https://beej.us/guide/bgc/) — 轻松幽默且现代的 C 语言神级免费书
-- [cppreference C 语言参考手册](https://zh.cppreference.com/w/c) — 查标准库与语义最权威的工具站
-- 进阶关联：[Computer Science ↗](/getting-started/computer-science) · [Embedded ↗](/directions/embedded) · [C++ ↗](/languages/cpp)
+- [Beej's Guide to C Programming](https://beej.us/guide/bgc/)：写得轻松又现代的免费 C 语言教程
+- [cppreference C 语言参考](https://zh.cppreference.com/w/c)：查标准库函数和边界语义的首选
+- 经典读物：《C 程序设计语言（K&R）》，详见 [书籍推荐](/resources/books)

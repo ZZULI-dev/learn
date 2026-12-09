@@ -1,54 +1,38 @@
 # JavaScript
 
-JavaScript（简称 JS）是浏览器原生支持的唯一通用脚本语言，如今也通过 Node.js、Bun 和 Deno 深入服务端、命令行工具、桌面端与跨端开发。只要你的目标沾到 Web，JavaScript 就是绕不开的基本功。
+JavaScript 是浏览器原生运行的脚本语言，现在也通过 Node.js 和 Bun 覆盖到了服务端、构建工具和桌面端。只要打算写 Web 相关的内容，JS 基本绕不开。
 
-> 学习建议：JavaScript 历史包袱不轻，市面上充斥着过时的 ES5 写法（比如满篇 `var`、回调地狱）。**请直接按现代 ES6+ 规范学习，在彻底理解 JS 核心机制后，尽早过渡到 [TypeScript](/languages/typescript)**。
+网上的老教程里还有不少过时写法（比如满篇 `var` 和层层回调），学的时候直接按现代 ES6+ 语法来，核心机制摸透之后建议尽早切到 [TypeScript](/languages/typescript)。
 
 ## 学习路线
 
 <RoadmapView id="javascript" />
 
-## 分阶段学习建议
+## 重点吃透什么
 
-### 1. 语言基础与常见“反直觉”点
+**先甩掉历史包袱**
+默认用 `const`，确实要重新赋值才用 `let`，忘掉 `var`；比较相等一律用 `===` / `!==`，别去记 `==` 那些稀奇古怪的隐式类型转换规则。解构赋值、展开运算符、可选链 `?.`、空值合并 `??` 以及 `map` / `filter` / `reduce` 每天都会写，早点用顺手。
 
-- 彻底抛弃 `var`，默认使用 `const`，仅在确实需要重新赋值时用 `let`；
-- 永远使用严格相等 `===` / `!==`，避免 `==` 隐式类型转换带来的莫名 Bug；
-- 熟练掌握解构赋值、展开运算符、模板字符串以及数组高阶方法（`map`、`filter`、`reduce`、`find`、`some`）。
+**把三大运行机制搞明白**
+前端平时遇到的奇怪 Bug 和面试题，十有八九绕不开这三块：
 
-### 2. 吃透三大核心运行机制（面试 & 排错核心）
+- **作用域与闭包**：函数能记住自己定义时所处的词法环境，理解了这个就能看懂防抖、节流和模块私有状态；
+- **`this` 与原型链**：分清普通函数调用、对象方法调用、箭头函数（继承外层 `this`）以及 `call/apply/bind`；
+- **事件循环与异步**：理清调用栈、微任务队列（`Promise.then`）和宏任务队列（`setTimeout`）的执行顺序；日常异步用 `async/await` 搭配 `try/catch`，多路并发用 `Promise.all`。
 
-绝大多数前端疑难 Bug 和面试题，根源都在这三块：
-- **作用域与闭包（Closure）**：函数记住了它定义时所处的词法环境——理解这一点就能看懂防抖/节流、私有状态和 React Hooks；
-- **`this` 与原型链（Prototype）**：分清普通函数调用、方法调用、箭头函数（词法绑定 `this`）与 `call/apply/bind`；
-- **事件循环（Event Loop）与异步编程**：理解调用栈、微任务队列（`Promise.then`）与宏任务队列（`setTimeout`）的执行顺序，熟练用 `async/await` + `try/catch` 写清晰可读的异步代码，并用 `Promise.all` 处理并发请求。
+**浏览器 DOM、网络与调试**
+熟悉 `querySelector`、事件冒泡和事件委托；用原生 `fetch` 时记住一个坑——服务端返回 `404` 或 `500` 时 `fetch` 不会自动抛错，需要手动判断 `response.ok`。遇到问题打开浏览器 DevTools 打断点看调用栈和 Network，别只靠满屏 `console.log`。
 
-### 3. 浏览器 DOM 与 Web API
+**模块化与运行时**
+统一用 ES Modules（`import` / `export`），包管理推荐 `pnpm` 或 `bun`，代码规范配 ESLint / Biome，单元测试用 Vitest。
 
-- 熟练使用 `querySelector`、事件监听与**事件委托（Event Delegation）**，理解冒泡与捕获；
-- 用原生 `fetch` 配合 `AbortController`（取消请求）和 [HTTP](/core-skills/http) 状态码检查处理网络请求（注意：`fetch` 遇到 404/500 不会自动 reject，需要手动检查 `response.ok`！）；
-- 善用浏览器 DevTools 设置条件断点、查看调用栈和 Network 面板，别只靠满屏 `console.log` 盲猜。
+## 练手建议
 
-### 4. 模块化与现代运行时
+- 不引任何框架，用原生 JS + `fetch` + `localStorage` 写一个带搜索防抖和本地收藏的小工具（比如查天气或查 GitHub 仓库）；
+- 自己手写一遍 `debounce`（防抖）、`throttle`（节流）、深拷贝和简化版 `Promise.all`，用 Vitest 跑测试验证边界情况。
 
-- 统一使用 **ES Modules**（`import` / `export`），了解它与老旧 CommonJS（`require`）的区别；
-- 熟悉 Node.js 或 **Bun** 运行时，包管理优先使用 `pnpm` 或 `bun`；
-- 学会使用 **ESLint / Biome** 规范代码风格，用 **Vitest** 写单元测试。
+## 参考资料
 
-<LumNote>
-
-不要在还没搞懂 `Promise`、事件循环和模块化之前，就去背各种偏门面试题（比如 `[] == ![]` 等于什么）。把精力花在写出清晰、可维护的现代 JS 上更划算。
-
-</LumNote>
-
-## 实践练习建议
-
-1. **纯原生 JS 交互应用**：不引入任何框架，用原生 JS + `fetch` + `localStorage` 实现一个支持搜索、防抖、收藏和离线缓存的天气 / GitHub 仓库查询工具。
-2. **手写核心工具函数**：自己实现一遍 `debounce`（防抖）、`throttle`（节流）、深拷贝与简化版 `Promise.all`，并用 Vitest 写测试用例验证。
-
-## 精选资源
-
-- [现代 JavaScript 教程（javascript.info 中文版）](https://zh.javascript.info/) — 目前最好的免费 JS 系统教程
+- [现代 JavaScript 教程（javascript.info）](https://zh.javascript.info/)：目前最适合系统通读的免费中文站
 - [MDN JavaScript 指南](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Guide)
-- [《你不知道的 JavaScript》](/resources/books) — 深入理解作用域、闭包与异步原理的经典
-- 下一步推荐：[TypeScript ↗](/languages/typescript) · [Frontend ↗](/directions/frontend)
+- 下一步建议直接看 [TypeScript ↗](/languages/typescript) 或 [Frontend ↗](/directions/frontend)
