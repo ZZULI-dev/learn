@@ -37,5 +37,5 @@ Rust 在不引入垃圾回收（GC）的前提下，靠编译期的所有权和�
 
 - [Rust 程序设计语言（The Rust Book 中文版）](https://kaisery.github.io/trpl-zh-cn/)：最推荐从头跟着读的官方书
 - [Rustlings 官方练习题](https://github.com/rust-lang/rustlings)
-- [Rust 语言圣经（Course.rs）](https://course.rs/)
+- [Rust By Example 官方示例集](https://doc.rust-lang.org/rust-by-example/)
 - [Comprehensive Rust（Google）](https://google.github.io/comprehensive-rust/)

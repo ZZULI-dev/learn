@@ -114,7 +114,14 @@
         "x": 464,
         "y": 504
       },
-      "summary": "掌握 GPIO 输入输出、按键消抖、外部中断、定时器周期调度与中断服务函数（ISR）快进快出原则。"
+      "summary": "掌握 GPIO 输入输出、按键消抖、外部中断、定时器周期调度与中断服务函数（ISR）快进快出原则。",
+      "resources": [
+        {
+          "label": "STM32CubeMX 官方工具页",
+          "url": "https://www.st.com/en/development-tools/stm32cubemx.html",
+          "type": "tool"
+        }
+      ]
     },
     {
       "id": "protocols",
@@ -134,7 +141,14 @@
         "x": 296,
         "y": 624
       },
-      "summary": "吃透三大板级必会通信协议：UART（串口日志与通信）、I2C（双线多设备）与 SPI（高速屏幕/Flash）。"
+      "summary": "吃透三大板级必会通信协议：UART（串口日志与通信）、I2C（双线多设备）与 SPI（高速屏幕/Flash）。",
+      "resources": [
+        {
+          "label": "SparkFun I2C / SPI / UART 图解指南",
+          "url": "https://learn.sparkfun.com/tutorials/i2c",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "adc-pwm-dma",
@@ -197,7 +211,14 @@
       },
       "choice": "alternative",
       "choicePosition": "right",
-      "summary": "国内社区与组件生态极佳的国产开源 RTOS，内置设备驱动框架与丰富软件包。"
+      "summary": "国内社区与组件生态极佳的国产开源 RTOS，内置设备驱动框架与丰富软件包。",
+      "resources": [
+        {
+          "label": "RT-Thread 官方文档中心",
+          "url": "https://www.rt-thread.org/document/site/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "sync-ipc",
@@ -255,7 +276,14 @@
         "x": 296,
         "y": 1200
       },
-      "summary": "编写字符设备驱动，理解平台总线、内核并发锁、中断上下半部与用户态/内核态数据交互。"
+      "summary": "编写字符设备驱动，理解平台总线、内核并发锁、中断上下半部与用户态/内核态数据交互。",
+      "resources": [
+        {
+          "label": "Linux Kernel 设备驱动文档",
+          "url": "https://docs.kernel.org/driver-api/index.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "product",

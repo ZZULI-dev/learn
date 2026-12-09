@@ -62,7 +62,14 @@
         "x": 608,
         "y": 272
       },
-      "summary": "互联网数据岗高频必考：样本量估算、随机分流一致性、显著性检验、新奇效应与多重检验陷阱。"
+      "summary": "互联网数据岗高频必考：样本量估算、随机分流一致性、显著性检验、新奇效应与多重检验陷阱。",
+      "resources": [
+        {
+          "label": "Evan Miller A/B 样本量计算器与文章",
+          "url": "https://www.evanmiller.org/ab-testing/sample-size.html",
+          "type": "tool"
+        }
+      ]
     },
     {
       "id": "data-tools",
@@ -141,7 +148,14 @@
         "x": 296,
         "y": 680
       },
-      "summary": "熟练使用 Matplotlib / Seaborn / Plotly（或 BI 看板），做到一张图只清晰传达一个核心观点。"
+      "summary": "熟练使用 Matplotlib / Seaborn / Plotly（或 BI 看板），做到一张图只清晰传达一个核心观点。",
+      "resources": [
+        {
+          "label": "Matplotlib 官方指南",
+          "url": "https://matplotlib.org/stable/tutorials/index.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "storytelling",
@@ -200,7 +214,19 @@
       },
       "choice": "recommended",
       "choicePosition": "right",
-      "summary": "深入理解决策树、随机森林与 GBDT 家族（XGBoost / LightGBM / CatBoost）的原理与调参直觉。"
+      "summary": "深入理解决策树、随机森林与 GBDT 家族（XGBoost / LightGBM / CatBoost）的原理与调参直觉。",
+      "resources": [
+        {
+          "label": "XGBoost 官方文档",
+          "url": "https://xgboost.readthedocs.io/en/stable/",
+          "type": "doc"
+        },
+        {
+          "label": "LightGBM 官方文档",
+          "url": "https://lightgbm.readthedocs.io/en/stable/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "deep-learning",
@@ -239,7 +265,14 @@
         "x": 296,
         "y": 1144
       },
-      "summary": "理解 Transformer、Embedding 表征与微调迁移学习，知道何时该用预训练模型而非从头训练。"
+      "summary": "理解 Transformer、Embedding 表征与微调迁移学习，知道何时该用预训练模型而非从头训练。",
+      "resources": [
+        {
+          "label": "Hugging Face Transformers 文档",
+          "url": "https://huggingface.co/docs/transformers/index",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "project-ops",

@@ -82,7 +82,14 @@
         "x": 464,
         "y": 392
       },
-      "summary": "吃透 ArrayList 扩容、HashMap 哈希冲突/红黑树转换、LinkedHashMap 与 ConcurrentHashMap 底层实现。"
+      "summary": "吃透 ArrayList 扩容、HashMap 哈希冲突/红黑树转换、LinkedHashMap 与 ConcurrentHashMap 底层实现。",
+      "resources": [
+        {
+          "label": "Dev.java 集合框架教程",
+          "url": "https://dev.java/learn/api/collections-framework/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "stream-lambda",
@@ -92,7 +99,14 @@
         "x": 464,
         "y": 448
       },
-      "summary": "熟练运用 Lambda、函数式接口与 Stream（filter/map/collect/groupingBy）编写声明式数据处理链。"
+      "summary": "熟练运用 Lambda、函数式接口与 Stream（filter/map/collect/groupingBy）编写声明式数据处理链。",
+      "resources": [
+        {
+          "label": "Dev.java Lambda 与 Stream API",
+          "url": "https://dev.java/learn/api/streams/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "io-nio",
@@ -122,7 +136,14 @@
         "x": 296,
         "y": 624
       },
-      "summary": "理解类加载双亲委派、堆/栈/元空间、G1/ZGC 垃圾回收思路，会用 jstack/jmap/Arthas 排查内存泄漏。"
+      "summary": "理解类加载双亲委派、堆/栈/元空间、G1/ZGC 垃圾回收思路，会用 jstack/jmap/Arthas 排查内存泄漏。",
+      "resources": [
+        {
+          "label": "JavaGuide JVM 知识梳理",
+          "url": "https://javaguide.cn/java/jvm/memory-area.html",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "threads-locks",
@@ -142,7 +163,14 @@
         "x": 296,
         "y": 736
       },
-      "summary": "掌握 ThreadPoolExecutor 七大参数与拒绝策略、CAS 原子类、CompletableFuture 与 JDK 21 虚拟线程。"
+      "summary": "掌握 ThreadPoolExecutor 七大参数与拒绝策略、CAS 原子类、CompletableFuture 与 JDK 21 虚拟线程。",
+      "resources": [
+        {
+          "label": "JavaGuide 并发编程梳理",
+          "url": "https://javaguide.cn/java/concurrent/java-concurrent-questions-01.html",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "build-test",
@@ -162,7 +190,14 @@
         "x": 464,
         "y": 856
       },
-      "summary": "掌握 Maven 生命周期、依赖传递与冲突排除（或 Gradle），能独立配置多模块企业工程。"
+      "summary": "掌握 Maven 生命周期、依赖传递与冲突排除（或 Gradle），能独立配置多模块企业工程。",
+      "resources": [
+        {
+          "label": "Apache Maven 5 分钟入门",
+          "url": "https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "junit",
@@ -172,7 +207,14 @@
         "x": 464,
         "y": 912
       },
-      "summary": "用 JUnit 5 与 Mockito 编写清晰的服务层单元测试，用切片测试验证 Web/数据访问层。"
+      "summary": "用 JUnit 5 与 Mockito 编写清晰的服务层单元测试，用切片测试验证 Web/数据访问层。",
+      "resources": [
+        {
+          "label": "JUnit 5 官方用户指南",
+          "url": "https://junit.org/junit5/docs/current/user-guide/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "logging-git",
@@ -224,7 +266,14 @@
         "y": 1144
       },
       "summary": "熟练使用 MyBatis-Plus 或 Spring Data JPA，警惕 #{} 与 ${} 区别严防 SQL 注入，保持手写复杂 SQL 能力。",
-      "link": "/core-skills/sql"
+      "link": "/core-skills/sql",
+      "resources": [
+        {
+          "label": "MyBatis-Plus 官方文档",
+          "url": "https://baomidou.com/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "redis-cloud",

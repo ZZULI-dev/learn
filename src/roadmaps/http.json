@@ -62,7 +62,19 @@
         "x": 608,
         "y": 272
       },
-      "summary": "牢记 GET/POST/PUT/PATCH/DELETE 的幂等语义，以及 2xx/3xx/4xx（401 vs 403）/5xx 状态码准确含义。"
+      "summary": "牢记 GET/POST/PUT/PATCH/DELETE 的幂等语义，以及 2xx/3xx/4xx（401 vs 403）/5xx 状态码准确含义。",
+      "resources": [
+        {
+          "label": "MDN HTTP 请求方法",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Reference/Methods",
+          "type": "doc"
+        },
+        {
+          "label": "MDN HTTP 状态码参考",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Reference/Status",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "semantics",
@@ -92,7 +104,14 @@
         "x": 464,
         "y": 448
       },
-      "summary": "吃透强缓存（Cache-Control: max-age/immutable）与协商缓存（ETag/If-None-Match 返回 304）的协作机制。"
+      "summary": "吃透强缓存（Cache-Control: max-age/immutable）与协商缓存（ETag/If-None-Match 返回 304）的协作机制。",
+      "resources": [
+        {
+          "label": "MDN HTTP 缓存指南",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Guides/Caching",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "keepalive-h2",
@@ -122,7 +141,14 @@
         "x": 296,
         "y": 624
       },
-      "summary": "理解 TLS 握手如何用非对称加密安全协商会话密钥、CA 证书链防中间人攻击，以及对称加密传输正文。"
+      "summary": "理解 TLS 握手如何用非对称加密安全协商会话密钥、CA 证书链防中间人攻击，以及对称加密传输正文。",
+      "resources": [
+        {
+          "label": "MDN 传输层安全性 (TLS)",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/Security/Defenses/Transport_Layer_Security",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "cookie-auth",
@@ -132,7 +158,14 @@
         "x": 296,
         "y": 680
       },
-      "summary": "对比 Cookie（配置 HttpOnly/Secure/SameSite）与 Authorization: Bearer Token 的安全边界与跨站行为。"
+      "summary": "对比 Cookie（配置 HttpOnly/Secure/SameSite）与 Authorization: Bearer Token 的安全边界与跨站行为。",
+      "resources": [
+        {
+          "label": "MDN 使用 HTTP Cookie",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Guides/Cookies",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "cors-csp",
@@ -142,7 +175,14 @@
         "x": 296,
         "y": 736
       },
-      "summary": "搞懂浏览器同源策略、简单请求 vs OPTIONS 预检请求（CORS 必须由服务端放行），以及 CSRF 与 CSP 防护。"
+      "summary": "搞懂浏览器同源策略、简单请求 vs OPTIONS 预检请求（CORS 必须由服务端放行），以及 CSRF 与 CSP 防护。",
+      "resources": [
+        {
+          "label": "MDN 跨源资源共享 (CORS)",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Guides/CORS",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "realtime-api",
@@ -172,7 +212,14 @@
         "x": 464,
         "y": 912
       },
-      "summary": "单向实时流（如 AI 对话打字机、通知推送）优先用轻量的 SSE；高频双向通信（聊天室/协作）选 WebSocket。"
+      "summary": "单向实时流（如 AI 对话打字机、通知推送）优先用轻量的 SSE；高频双向通信（聊天室/协作）选 WebSocket。",
+      "resources": [
+        {
+          "label": "MDN 服务器发送事件 (SSE)",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/API/Server-sent_events/Using_server-sent_events",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "debug-tools",

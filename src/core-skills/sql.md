@@ -39,5 +39,5 @@ SQL 用了快五十年，至今还是操作关系型数据库的通用语言。�
 
 - [SQLBolt](https://sqlbolt.com/)：边看边在网页里写 SQL 实时校验
 - [PostgreSQL Exercises](https://pgexercises.com/)：质量很高的进阶查询题库
-- [Use The Index, Luke! 中文版](https://use-the-index-luke.com/zh-hans)：把索引原理和慢查询讲得很透
+- [Use The Index, Luke!](https://use-the-index-luke.com/)：把索引原理和慢查询讲得很透
 - [PostgreSQL 官方文档](https://www.postgresql.org/docs/)

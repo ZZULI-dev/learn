@@ -131,7 +131,14 @@
         "x": 296,
         "y": 624
       },
-      "summary": "写出分层合理、多阶段构建、体积极小且以非 root 用户运行的安全 Dockerfile。"
+      "summary": "写出分层合理、多阶段构建、体积极小且以非 root 用户运行的安全 Dockerfile。",
+      "resources": [
+        {
+          "label": "Dockerfile 最佳实践",
+          "url": "https://docs.docker.com/build/building/best-practices/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "compose",
@@ -141,7 +148,14 @@
         "x": 296,
         "y": 680
       },
-      "summary": "用 Docker Compose 管理多容器开发/测试栈、健康检查、网络隔离与卷持久化。"
+      "summary": "用 Docker Compose 管理多容器开发/测试栈、健康检查、网络隔离与卷持久化。",
+      "resources": [
+        {
+          "label": "Docker Compose 官方文档",
+          "url": "https://docs.docker.com/compose/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "registry",
@@ -188,7 +202,14 @@
         "x": 464,
         "y": 912
       },
-      "summary": "掌握 Ingress/Gateway 流量入口、自动 HTTPS（cert-manager）与 Helm Chart 应用打包发布。"
+      "summary": "掌握 Ingress/Gateway 流量入口、自动 HTTPS（cert-manager）与 Helm Chart 应用打包发布。",
+      "resources": [
+        {
+          "label": "Helm 官方中文文档",
+          "url": "https://helm.sh/zh/docs/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "cloud-basics",
@@ -239,7 +260,14 @@
       },
       "choice": "alternative",
       "choicePosition": "left",
-      "summary": "无需在目标机装 Agent 的批量服务器配置与自动化运维工具，适合传统主机环境。"
+      "summary": "无需在目标机装 Agent 的批量服务器配置与自动化运维工具，适合传统主机环境。",
+      "resources": [
+        {
+          "label": "Ansible 官方文档",
+          "url": "https://docs.ansible.com/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "gitops",
@@ -249,7 +277,14 @@
         "x": 296,
         "y": 1200
       },
-      "summary": "以 Git 仓库作为唯一事实来源，通过 ArgoCD 等控制器自动将集群状态对齐到目标声明。"
+      "summary": "以 Git 仓库作为唯一事实来源，通过 ArgoCD 等控制器自动将集群状态对齐到目标声明。",
+      "resources": [
+        {
+          "label": "Argo CD 官方文档",
+          "url": "https://argo-cd.readthedocs.io/en/stable/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "observability",
@@ -286,7 +321,14 @@
         "x": 464,
         "y": 1376
       },
-      "summary": "落地结构化 JSON 日志与集中式采集检索（如轻量级 Loki 或 ELK），告别逐台 SSH 翻日志。"
+      "summary": "落地结构化 JSON 日志与集中式采集检索（如轻量级 Loki 或 ELK），告别逐台 SSH 翻日志。",
+      "resources": [
+        {
+          "label": "Grafana Loki 文档",
+          "url": "https://grafana.com/docs/loki/latest/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "sre-incident",

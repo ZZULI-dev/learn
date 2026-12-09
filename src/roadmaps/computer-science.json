@@ -73,7 +73,14 @@
         "x": 196,
         "y": 344
       },
-      "summary": "计算机科学的数学语言，支撑算法证明、图论建模、数据库关系代数与密码学。"
+      "summary": "计算机科学的数学语言，支撑算法证明、图论建模、数据库关系代数与密码学。",
+      "resources": [
+        {
+          "label": "MIT 6.042J 计算机科学数学",
+          "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "logic-proofs",
@@ -141,7 +148,14 @@
         "x": 318,
         "y": 532
       },
-      "summary": "亲手实现数组、链表、栈、队列、哈希表、堆、二叉搜索树与邻接表，理解各自的内存与耗时取舍。"
+      "summary": "亲手实现数组、链表、栈、队列、哈希表、堆、二叉搜索树与邻接表，理解各自的内存与耗时取舍。",
+      "resources": [
+        {
+          "label": "OI Wiki 数据结构",
+          "url": "https://oi-wiki.org/ds/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "classic-algorithms",
@@ -151,7 +165,14 @@
         "x": 318,
         "y": 588
       },
-      "summary": "熟练掌握二分查找、快排/归并、DFS/BFS、拓扑排序、并查集与 Dijkstra 最短路。"
+      "summary": "熟练掌握二分查找、快排/归并、DFS/BFS、拓扑排序、并查集与 Dijkstra 最短路。",
+      "resources": [
+        {
+          "label": "VisuAlgo 算法可视化",
+          "url": "https://visualgo.net/zh",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "algorithm-design",
@@ -161,7 +182,14 @@
         "x": 318,
         "y": 644
       },
-      "summary": "学会用分治、贪心选择性质和动态规划状态转移方程拆解复杂优化问题。"
+      "summary": "学会用分治、贪心选择性质和动态规划状态转移方程拆解复杂优化问题。",
+      "resources": [
+        {
+          "label": "OI Wiki 动态规划与算法设计",
+          "url": "https://oi-wiki.org/dp/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "systems",
@@ -188,7 +216,14 @@
         "x": 438,
         "y": 714
       },
-      "summary": "了解指令集、CPU 流水线、分支预测与 L1/L2/L3 多级缓存局部性对程序性能的巨大影响。"
+      "summary": "了解指令集、CPU 流水线、分支预测与 L1/L2/L3 多级缓存局部性对程序性能的巨大影响。",
+      "resources": [
+        {
+          "label": "CSAPP 课程官网 (CMU 15-213)",
+          "url": "https://www.cs.cmu.edu/~213/",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "operating-systems",
@@ -215,7 +250,14 @@
         "x": 438,
         "y": 826
       },
-      "summary": "理解竞态条件、互斥锁、条件变量、信号量与死锁四条件，写出线程安全的并发程序。"
+      "summary": "理解竞态条件、互斥锁、条件变量、信号量与死锁四条件，写出线程安全的并发程序。",
+      "resources": [
+        {
+          "label": "OSTEP 并发章节（免费）",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "storage-io",
@@ -246,7 +288,14 @@
         "y": 952
       },
       "summary": "沿着输入网址到页面加载的全链路，吃透 DNS、TCP 三次握手/拥塞控制、TLS 与 HTTP。",
-      "link": "/core-skills/http"
+      "link": "/core-skills/http",
+      "resources": [
+        {
+          "label": "MDN Web 网络基础",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTTP",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "databases",
@@ -257,7 +306,14 @@
         "y": 1008
       },
       "summary": "掌握关系模型、SQL 查询、表结构范式与约束，学会设计干净可靠的业务数据模型。",
-      "link": "/core-skills/sql"
+      "link": "/core-skills/sql",
+      "resources": [
+        {
+          "label": "PostgreSQL 官方教程",
+          "url": "https://www.postgresql.org/docs/current/tutorial.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "transactions",
@@ -324,7 +380,14 @@
         "x": 438,
         "y": 1332
       },
-      "summary": "理解词法/语法分析、AST、解释器与编译器区别，以及静态类型、函数式与面向对象范式。"
+      "summary": "理解词法/语法分析、AST、解释器与编译器区别，以及静态类型、函数式与面向对象范式。",
+      "resources": [
+        {
+          "label": "Crafting Interpreters（免费在线书）",
+          "url": "https://craftinginterpreters.com/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "practice",

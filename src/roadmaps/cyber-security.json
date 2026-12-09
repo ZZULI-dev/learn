@@ -78,7 +78,14 @@
         "x": 464,
         "y": 392
       },
-      "summary": "分清对称加密（AES）、非对称加密（RSA/ECC）、单向哈希（SHA-256/Argon2）与签名验签的正确用法。"
+      "summary": "分清对称加密（AES）、非对称加密（RSA/ECC）、单向哈希（SHA-256/Argon2）与签名验签的正确用法。",
+      "resources": [
+        {
+          "label": "CryptoHack 交互密码学练习",
+          "url": "https://cryptohack.org/",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "auth-pki",
@@ -140,7 +147,14 @@
         "x": 296,
         "y": 680
       },
-      "summary": "熟练使用 Burp Suite 代理抓包、Repeater 重放改包与请求分析，观察应用真实交互边界。"
+      "summary": "熟练使用 Burp Suite 代理抓包、Repeater 重放改包与请求分析，观察应用真实交互边界。",
+      "resources": [
+        {
+          "label": "Burp Suite 官方文档",
+          "url": "https://portswigger.net/burp/documentation",
+          "type": "tool"
+        }
+      ]
     },
     {
       "id": "code-audit",
@@ -234,7 +248,14 @@
         "x": 296,
         "y": 1144
       },
-      "summary": "熟练使用 Wireshark 过滤分析恶意数据包，理解 WAF 规则设计与误报/绕过权衡。"
+      "summary": "熟练使用 Wireshark 过滤分析恶意数据包，理解 WAF 规则设计与误报/绕过权衡。",
+      "resources": [
+        {
+          "label": "Wireshark 官方用户指南",
+          "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
+          "type": "tool"
+        }
+      ]
     },
     {
       "id": "hardening",
@@ -244,7 +265,14 @@
         "x": 296,
         "y": 1200
       },
-      "summary": "落实最小权限、端口收敛、补丁管理、密钥轮换以及中毒/被入侵后的标准应急处置流程。"
+      "summary": "落实最小权限、端口收敛、补丁管理、密钥轮换以及中毒/被入侵后的标准应急处置流程。",
+      "resources": [
+        {
+          "label": "OWASP Top 10 官方项目",
+          "url": "https://owasp.org/www-project-top-ten/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "practice",
@@ -281,7 +309,14 @@
         "x": 464,
         "y": 1376
       },
-      "summary": "用 Docker 复现几个经典历史 CVE 到源码层，顺手写清楚复盘笔记（Writeup）方便回头查阅。"
+      "summary": "用 Docker 复现几个经典历史 CVE 到源码层，顺手写清楚复盘笔记（Writeup）方便回头查阅。",
+      "resources": [
+        {
+          "label": "Vulhub Docker 漏洞复现环境",
+          "url": "https://vulhub.org/",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "src-bounty",

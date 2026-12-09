@@ -47,7 +47,14 @@
         "x": 608,
         "y": 160
       },
-      "summary": "吃透 Slice 底层三元组（指针/长度/容量）与扩容共享陷阱、Map 非并发安全与随机遍历，以及指针 vs 值接收者。"
+      "summary": "吃透 Slice 底层三元组（指针/长度/容量）与扩容共享陷阱、Map 非并发安全与随机遍历，以及指针 vs 值接收者。",
+      "resources": [
+        {
+          "label": "Go Blog：Slice 底层原理",
+          "url": "https://go.dev/blog/slices-intro",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "error-defer",
@@ -67,7 +74,14 @@
         "x": 608,
         "y": 272
       },
-      "summary": "掌握 Go Modules（go.mod/go.sum）、首字母大小写可见性规则以及 internal 包私有边界设计。"
+      "summary": "掌握 Go Modules（go.mod/go.sum）、首字母大小写可见性规则以及 internal 包私有边界设计。",
+      "resources": [
+        {
+          "label": "Go Modules 官方参考",
+          "url": "https://go.dev/ref/mod",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "interfaces",
@@ -161,7 +175,14 @@
         "x": 296,
         "y": 736
       },
-      "summary": "贯穿整个调用链传递 context.Context 实现超时与取消，熟练运用 WaitGroup、errgroup、Once 与 atomic。"
+      "summary": "贯穿整个调用链传递 context.Context 实现超时与取消，熟练运用 WaitGroup、errgroup、Once 与 atomic。",
+      "resources": [
+        {
+          "label": "Go 标准库 context 文档",
+          "url": "https://pkg.go.dev/context",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "quality-perf",
@@ -181,7 +202,14 @@
         "x": 464,
         "y": 856
       },
-      "summary": "养成写表驱动测试（Table-Driven Tests）、覆盖率统计与 go test -bench 基准性能对比的习惯。"
+      "summary": "养成写表驱动测试（Table-Driven Tests）、覆盖率统计与 go test -bench 基准性能对比的习惯。",
+      "resources": [
+        {
+          "label": "Go 官方测试入门教程",
+          "url": "https://go.dev/doc/tutorial/add-a-test",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "race-pprof",
@@ -191,7 +219,14 @@
         "x": 464,
         "y": 912
       },
-      "summary": "CI 与本地测试始终加上 go test -race 抓数据竞争；学会用 pprof 生成 CPU/内存/协程火焰图定位瓶颈。"
+      "summary": "CI 与本地测试始终加上 go test -race 抓数据竞争；学会用 pprof 生成 CPU/内存/协程火焰图定位瓶颈。",
+      "resources": [
+        {
+          "label": "Go Data Race Detector 指南",
+          "url": "https://go.dev/doc/articles/race_detector",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "golangci",
@@ -222,7 +257,14 @@
         "x": 296,
         "y": 1088
       },
-      "summary": "先写通标准库 net/http（含中间件与优雅停机），再按业务需要引入 Gin / Echo 与 log/slog 结构化日志。"
+      "summary": "先写通标准库 net/http（含中间件与优雅停机），再按业务需要引入 Gin / Echo 与 log/slog 结构化日志。",
+      "resources": [
+        {
+          "label": "Go 标准库 net/http 文档",
+          "url": "https://pkg.go.dev/net/http",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "sql-grpc",

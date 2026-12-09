@@ -109,7 +109,14 @@
         "x": 464,
         "y": 504
       },
-      "summary": "掌握 ROW_NUMBER/RANK/LAG/LEAD 与 SUM() OVER(...)，一行优雅写出每组 Top N、累计求和与留存分析。"
+      "summary": "掌握 ROW_NUMBER/RANK/LAG/LEAD 与 SUM() OVER(...)，一行优雅写出每组 Top N、累计求和与留存分析。",
+      "resources": [
+        {
+          "label": "PostgreSQL 窗口函数官方教程",
+          "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "schema-dml",
@@ -129,7 +136,14 @@
         "x": 296,
         "y": 624
       },
-      "summary": "善用 PRIMARY KEY、FOREIGN KEY、UNIQUE、NOT NULL 与 CHECK 约束，在存储层守住数据完整性。"
+      "summary": "善用 PRIMARY KEY、FOREIGN KEY、UNIQUE、NOT NULL 与 CHECK 约束，在存储层守住数据完整性。",
+      "resources": [
+        {
+          "label": "PostgreSQL 表约束官方文档",
+          "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "normalization",
@@ -169,7 +183,14 @@
         "x": 464,
         "y": 856
       },
-      "summary": "吃透事务 ACID 与脏读/不可重复读/幻读，对比 READ COMMITTED 与 REPEATABLE READ 下的锁与 MVCC 行为。"
+      "summary": "吃透事务 ACID 与脏读/不可重复读/幻读，对比 READ COMMITTED 与 REPEATABLE READ 下的锁与 MVCC 行为。",
+      "resources": [
+        {
+          "label": "PostgreSQL 事务隔离级别",
+          "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "btree-index",
@@ -182,8 +203,8 @@
       "summary": "理解 B+ 树结构、联合索引最左前缀、覆盖索引与回表代价，避免对索引列套函数或隐式类型转换导致失效。",
       "resources": [
         {
-          "label": "Use The Index, Luke! 中文版",
-          "url": "https://use-the-index-luke.com/zh-hans",
+          "label": "Use The Index, Luke!（索引原理）",
+          "url": "https://use-the-index-luke.com/",
           "type": "article"
         }
       ]
@@ -196,7 +217,14 @@
         "x": 464,
         "y": 968
       },
-      "summary": "遇到慢查询第一时间跑 EXPLAIN ANALYZE，看懂全表扫描（Seq Scan）与索引扫描（Index Scan）的真实耗时。"
+      "summary": "遇到慢查询第一时间跑 EXPLAIN ANALYZE，看懂全表扫描（Seq Scan）与索引扫描（Index Scan）的真实耗时。",
+      "resources": [
+        {
+          "label": "PostgreSQL EXPLAIN 使用指南",
+          "url": "https://www.postgresql.org/docs/current/using-explain.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "db-practice",
@@ -226,7 +254,14 @@
         "x": 296,
         "y": 1144
       },
-      "summary": "安全红线：所有外部输入一律通过参数化查询（Prepared Statements）绑定，绝不拼接 SQL 字符串。"
+      "summary": "安全红线：所有外部输入一律通过参数化查询（Prepared Statements）绑定，绝不拼接 SQL 字符串。",
+      "resources": [
+        {
+          "label": "OWASP SQL 注入防御速查表",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+          "type": "doc"
+        }
+      ]
     }
   ],
   "edges": [

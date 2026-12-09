@@ -52,7 +52,14 @@
         "x": 608,
         "y": 216
       },
-      "summary": "吃透 RAII 哲学——把内存、锁与文件句柄的释放绑定到对象析构上，从根源消灭资源泄漏。"
+      "summary": "吃透 RAII 哲学——把内存、锁与文件句柄的释放绑定到对象析构上，从根源消灭资源泄漏。",
+      "resources": [
+        {
+          "label": "C++ Core Guidelines（Bjarne 等维护）",
+          "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "move-semantics",
@@ -82,7 +89,14 @@
         "x": 464,
         "y": 392
       },
-      "summary": "默认优先值语义；动态分配首选 std::unique_ptr，共享所有权才用 shared_ptr + weak_ptr，几乎不再裸写 new/delete。"
+      "summary": "默认优先值语义；动态分配首选 std::unique_ptr，共享所有权才用 shared_ptr + weak_ptr，几乎不再裸写 new/delete。",
+      "resources": [
+        {
+          "label": "cppreference 智能指针",
+          "url": "https://zh.cppreference.com/w/cpp/memory",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "containers",
@@ -109,7 +123,14 @@
         "x": 464,
         "y": 504
       },
-      "summary": "善用 <algorithm>、Lambda 表达式与 C++20 Ranges 替代易出边界 Bug 的手写裸 for 循环。"
+      "summary": "善用 <algorithm>、Lambda 表达式与 C++20 Ranges 替代易出边界 Bug 的手写裸 for 循环。",
+      "resources": [
+        {
+          "label": "cppreference 标准算法库",
+          "url": "https://zh.cppreference.com/w/cpp/algorithm",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "templates",
@@ -139,7 +160,14 @@
         "x": 296,
         "y": 680
       },
-      "summary": "用 C++20 Concepts 给模板参数加上清晰约束让报错可读，用 constexpr 将常量计算前移到编译期。"
+      "summary": "用 C++20 Concepts 给模板参数加上清晰约束让报错可读，用 constexpr 将常量计算前移到编译期。",
+      "resources": [
+        {
+          "label": "cppreference C++20 约束与概念",
+          "url": "https://zh.cppreference.com/w/cpp/language/constraints",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "error-handling",
@@ -216,7 +244,14 @@
         "x": 296,
         "y": 1088
       },
-      "summary": "掌握 Target-based 现代 CMake 写法，配合 vcpkg 或 Conan 干净管理第三方依赖。"
+      "summary": "掌握 Target-based 现代 CMake 写法，配合 vcpkg 或 Conan 干净管理第三方依赖。",
+      "resources": [
+        {
+          "label": "CMake 官方入门教程",
+          "url": "https://cmake.org/cmake/help/latest/guide/tutorial/index.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "gtest",
@@ -226,7 +261,14 @@
         "x": 296,
         "y": 1144
       },
-      "summary": "使用 GoogleTest / Catch2 编写单元测试，配置 clang-format 与 clang-tidy 守住代码质量。"
+      "summary": "使用 GoogleTest / Catch2 编写单元测试，配置 clang-format 与 clang-tidy 守住代码质量。",
+      "resources": [
+        {
+          "label": "GoogleTest 官方文档",
+          "url": "https://google.github.io/googletest/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "cpp-tracks",

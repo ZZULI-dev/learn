@@ -47,7 +47,14 @@
         "x": 608,
         "y": 160
       },
-      "summary": "用 rustup 管理工具链，用 Cargo 一站式完成依赖管理、构建、测试、文档生成与发布。"
+      "summary": "用 rustup 管理工具链，用 Cargo 一站式完成依赖管理、构建、测试、文档生成与发布。",
+      "resources": [
+        {
+          "label": "The Cargo Book 官方手册",
+          "url": "https://doc.rust-lang.org/cargo/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "vars-pattern",
@@ -77,7 +84,14 @@
         "x": 192,
         "y": 448
       },
-      "summary": "所有权与借用检查器是 Rust 无需 GC 也能保证内存与并发安全的核心秘密。"
+      "summary": "所有权与借用检查器是 Rust 无需 GC 也能保证内存与并发安全的核心秘密。",
+      "resources": [
+        {
+          "label": "The Rust Book：认识所有权",
+          "url": "https://kaisery.github.io/trpl-zh-cn/ch04-00-understanding-ownership.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "move-copy",
@@ -107,7 +121,14 @@
         "x": 464,
         "y": 504
       },
-      "summary": "生命周期标注不是延长变量寿命，而是帮助编译器证明“引用绝不会比它指向的数据活得更久”。"
+      "summary": "生命周期标注不是延长变量寿命，而是帮助编译器证明“引用绝不会比它指向的数据活得更久”。",
+      "resources": [
+        {
+          "label": "The Rust Book：生命周期验证",
+          "url": "https://kaisery.github.io/trpl-zh-cn/ch10-03-lifetime-syntax.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "abstraction",
@@ -130,8 +151,8 @@
       "summary": "掌握 Trait 定义、静态分发（泛型约束）与动态分发（dyn Trait）、派生宏以及孤儿规则。",
       "resources": [
         {
-          "label": "Rust 语言圣经 (Course.rs)",
-          "url": "https://course.rs/",
+          "label": "The Rust Book：Trait 共享行为",
+          "url": "https://kaisery.github.io/trpl-zh-cn/ch10-02-traits.html",
           "type": "doc"
         }
       ]
@@ -154,7 +175,14 @@
         "x": 296,
         "y": 736
       },
-      "summary": "分清 Box（堆分配）、Rc/Arc（单/多线程引用计数）与 RefCell/Mutex（内部可变性）的适用场景。"
+      "summary": "分清 Box（堆分配）、Rc/Arc（单/多线程引用计数）与 RefCell/Mutex（内部可变性）的适用场景。",
+      "resources": [
+        {
+          "label": "The Rust Book：智能指针",
+          "url": "https://kaisery.github.io/trpl-zh-cn/ch15-00-smart-pointers.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "concurrency-async",
@@ -184,7 +212,14 @@
         "x": 464,
         "y": 912
       },
-      "summary": "理解 Future 惰性轮询模型与 Tokio 异步运行时，需要高并发网络 I/O 时再引入 async/await。"
+      "summary": "理解 Future 惰性轮询模型与 Tokio 异步运行时，需要高并发网络 I/O 时再引入 async/await。",
+      "resources": [
+        {
+          "label": "Tokio 官方异步教程",
+          "url": "https://tokio.rs/tokio/tutorial",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "unsafe-ffi",
@@ -224,7 +259,14 @@
         "x": 296,
         "y": 1144
       },
-      "summary": "日常最常用的三个基础库：serde 做序列化，clap 解析命令行参数，anyhow/thiserror 处理错误。"
+      "summary": "日常最常用的三个基础库：serde 做序列化，clap 解析命令行参数，anyhow/thiserror 处理错误。",
+      "resources": [
+        {
+          "label": "Serde 官方文档",
+          "url": "https://serde.rs/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "axum-sys",
@@ -234,7 +276,14 @@
         "x": 296,
         "y": 1200
       },
-      "summary": "按兴趣落地：用 Axum 写高性能后端、用 Rust 编译 WebAssembly，或写系统/CLI 提效工具。"
+      "summary": "按兴趣落地：用 Axum 写高性能后端、用 Rust 编译 WebAssembly，或写系统/CLI 提效工具。",
+      "resources": [
+        {
+          "label": "Comprehensive Rust（Google 课程）",
+          "url": "https://google.github.io/comprehensive-rust/",
+          "type": "course"
+        }
+      ]
     }
   ],
   "edges": [

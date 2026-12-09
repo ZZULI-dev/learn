@@ -42,7 +42,14 @@
         "x": 608,
         "y": 160
       },
-      "summary": "正确使用 header/nav/main/article/section/footer 与 h1→h3 标题层级，跳链接用 a、动作按钮用 button。"
+      "summary": "正确使用 header/nav/main/article/section/footer 与 h1→h3 标题层级，跳链接用 a、动作按钮用 button。",
+      "resources": [
+        {
+          "label": "MDN HTML 语义化元素参考",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTML/Reference/Elements",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "links-media",
@@ -62,7 +69,14 @@
         "x": 608,
         "y": 272
       },
-      "summary": "给每个表单控件绑定 label，善用原生 type 与校验属性，保证焦点轮廓清晰与键盘 Tab 完整可达。"
+      "summary": "给每个表单控件绑定 label，善用原生 type 与校验属性，保证焦点轮廓清晰与键盘 Tab 完整可达。",
+      "resources": [
+        {
+          "label": "MDN HTML 表单指南",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Learn_web_development/Extensions/Forms",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "css-core",
@@ -99,7 +113,14 @@
         "x": 464,
         "y": 448
       },
-      "summary": "全局开启 box-sizing: border-box，理清 margin 折叠、inline/block 区别以及 rem/em/dvh/clamp() 单位。"
+      "summary": "全局开启 box-sizing: border-box，理清 margin 折叠、inline/block 区别以及 rem/em/dvh/clamp() 单位。",
+      "resources": [
+        {
+          "label": "MDN CSS 盒模型详解",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Learn_web_development/Core/Styling_basics/Box_model",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "vars-color",
@@ -163,7 +184,14 @@
         "x": 296,
         "y": 736
       },
-      "summary": "分清 relative/absolute/fixed/sticky 定位基准，吃透层叠上下文（解释为何 z-index: 9999 有时仍被遮挡）。"
+      "summary": "分清 relative/absolute/fixed/sticky 定位基准，吃透层叠上下文（解释为何 z-index: 9999 有时仍被遮挡）。",
+      "resources": [
+        {
+          "label": "Josh Comeau：层叠上下文图解",
+          "url": "https://www.joshwcomeau.com/css/stacking-contexts/",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "responsive-motion",
@@ -183,7 +211,14 @@
         "x": 464,
         "y": 856
       },
-      "summary": "掌握响应式断点（@media）与面向组件复用的容器查询（@container），真机测试移动端触控体验。"
+      "summary": "掌握响应式断点（@media）与面向组件复用的容器查询（@container），真机测试移动端触控体验。",
+      "resources": [
+        {
+          "label": "MDN CSS 容器查询",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/CSS_containment/Container_queries",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "transition-anim",

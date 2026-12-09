@@ -62,7 +62,14 @@
         "x": 608,
         "y": 272
       },
-      "summary": "Context Engineering 决定了 Agent 的智商上限：精准控制每轮喂给模型的系统指令、工具定义与状态摘要。"
+      "summary": "Context Engineering 决定了 Agent 的智商上限：精准控制每轮喂给模型的系统指令、工具定义与状态摘要。",
+      "resources": [
+        {
+          "label": "Anthropic: Effective Context Engineering",
+          "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "tools-mcp",
@@ -82,7 +89,14 @@
         "x": 464,
         "y": 392
       },
-      "summary": "给工具起清晰无歧义的名称、精炼参数 Schema，并在失败时返回“可读的修正建议”而非晦涩堆栈。"
+      "summary": "给工具起清晰无歧义的名称、精炼参数 Schema，并在失败时返回“可读的修正建议”而非晦涩堆栈。",
+      "resources": [
+        {
+          "label": "Writing Tools for Agents",
+          "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "mcp-protocol",
@@ -212,7 +226,14 @@
         "x": 296,
         "y": 1088
       },
-      "summary": "不仅评测最终答案对不对，还要评测完整工具调用轨迹、步数效率、成本以及真实环境端到端通过率。"
+      "summary": "不仅评测最终答案对不对，还要评测完整工具调用轨迹、步数效率、成本以及真实环境端到端通过率。",
+      "resources": [
+        {
+          "label": "SWE-bench 编程智能体基准",
+          "url": "https://www.swebench.com/",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "failure-modes",
@@ -232,7 +253,14 @@
         "x": 296,
         "y": 1200
       },
-      "summary": "遵循最小权限原则，警惕来自网页/文档/邮件内容的间接提示注入（Indirect Prompt Injection）劫持工具。"
+      "summary": "遵循最小权限原则，警惕来自网页/文档/邮件内容的间接提示注入（Indirect Prompt Injection）劫持工具。",
+      "resources": [
+        {
+          "label": "OWASP LLM Top 10 安全清单",
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "production",

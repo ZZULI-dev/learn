@@ -82,7 +82,14 @@
         "x": 464,
         "y": 392
       },
-      "summary": "理清指针运算步长、数组退化规则、多级指针，以及 C 字符串必须以 '\\0' 结尾且严防越界拷贝。"
+      "summary": "理清指针运算步长、数组退化规则、多级指针，以及 C 字符串必须以 '\\0' 结尾且严防越界拷贝。",
+      "resources": [
+        {
+          "label": "Beej's Guide：指针章节",
+          "url": "https://beej.us/guide/bgc/html/split/pointers.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "malloc-free",
@@ -92,7 +99,14 @@
         "x": 464,
         "y": 448
       },
-      "summary": "分清栈区自动回收与堆区手动管理，坚持谁分配谁释放，警惕野指针、重复释放、内存泄漏与未定义行为（UB）。"
+      "summary": "分清栈区自动回收与堆区手动管理，坚持谁分配谁释放，警惕野指针、重复释放、内存泄漏与未定义行为（UB）。",
+      "resources": [
+        {
+          "label": "Beej's Guide：手动内存分配",
+          "url": "https://beej.us/guide/bgc/html/split/manual-memory-allocation.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "struct-union",
@@ -143,7 +157,14 @@
         "y": 736
       },
       "summary": "在 Linux 下初探 open/read/write、fork/exec/pipe 与 Socket 系统调用，直通操作系统内核世界。",
-      "link": "/core-skills/linux"
+      "link": "/core-skills/linux",
+      "resources": [
+        {
+          "label": "Linux man-pages 在线手册",
+          "url": "https://man7.org/linux/man-pages/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "toolchain",
@@ -180,7 +201,14 @@
         "x": 464,
         "y": 912
       },
-      "summary": "编译时开启 -g -fsanitize=address,undefined，再配合 GDB 单步查看寄存器、堆栈与变量内存。"
+      "summary": "编译时开启 -g -fsanitize=address,undefined，再配合 GDB 单步查看寄存器、堆栈与变量内存。",
+      "resources": [
+        {
+          "label": "GDB 官方文档",
+          "url": "https://sourceware.org/gdb/current/onlinedocs/gdb.html/",
+          "type": "tool"
+        }
+      ]
     },
     {
       "id": "make-cmake",
@@ -190,7 +218,14 @@
         "x": 464,
         "y": 968
       },
-      "summary": "学会编写清晰的 Makefile（或 CMakeLists.txt）实现增量编译与自动化测试运行。"
+      "summary": "学会编写清晰的 Makefile（或 CMakeLists.txt）实现增量编译与自动化测试运行。",
+      "resources": [
+        {
+          "label": "GNU Make 官方手册",
+          "url": "https://www.gnu.org/software/make/manual/make.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "c-practice",

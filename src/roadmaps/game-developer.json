@@ -46,7 +46,14 @@
         "x": 608,
         "y": 216
       },
-      "summary": "重点掌握向量加减、点乘（视野/投影）、叉乘（法线/左右判定）、矩阵变换与四元数旋转。"
+      "summary": "重点掌握向量加减、点乘（视野/投影）、叉乘（法线/左右判定）、矩阵变换与四元数旋转。",
+      "resources": [
+        {
+          "label": "3Blue1Brown 线性代数的本质",
+          "url": "https://www.3blue1brown.com/topics/linear-algebra",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "game-loop",
@@ -116,7 +123,14 @@
       },
       "choice": "alternative",
       "choicePosition": "right",
-      "summary": "次世代 3A 与高画质项目标杆，适合有 C++ 基础且电脑硬件配置较好的同学深入。"
+      "summary": "次世代 3A 与高画质项目标杆，适合有 C++ 基础且电脑硬件配置较好的同学深入。",
+      "resources": [
+        {
+          "label": "Unreal Engine 官方文档",
+          "url": "https://dev.epicgames.com/documentation/zh-cn/unreal-engine/unreal-engine-5-documentation",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "cocos",
@@ -128,7 +142,14 @@
       },
       "choice": "alternative",
       "choicePosition": "right",
-      "summary": "基于 TypeScript/JS，在国内微信/抖音小游戏与轻量跨端 H5 游戏领域需求稳健。"
+      "summary": "基于 TypeScript/JS，在国内微信/抖音小游戏与轻量跨端 H5 游戏领域需求稳健。",
+      "resources": [
+        {
+          "label": "Cocos Creator 中文文档",
+          "url": "https://docs.cocos.com/creator/manual/zh/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "gameplay",
@@ -257,7 +278,14 @@
         "x": 296,
         "y": 1200
       },
-      "summary": "掌握 A* 寻路、导航网格（NavMesh）与行为树（Behavior Tree）驱动敌人智能行为。"
+      "summary": "掌握 A* 寻路、导航网格（NavMesh）与行为树（Behavior Tree）驱动敌人智能行为。",
+      "resources": [
+        {
+          "label": "Red Blob Games：A* 寻路互动讲解",
+          "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "multiplayer",
@@ -297,7 +325,14 @@
         "x": 464,
         "y": 1432
       },
-      "summary": "参加 48 小时 Game Jam，用死线逼出完成度，学会取舍与团队配合。"
+      "summary": "参加 48 小时 Game Jam，用死线逼出完成度，学会取舍与团队配合。",
+      "resources": [
+        {
+          "label": "itch.io 全球 Game Jams 日历",
+          "url": "https://itch.io/jams",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "steam-itch",

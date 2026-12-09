@@ -52,7 +52,14 @@
         "x": 608,
         "y": 216
       },
-      "summary": "熟练组合 ls -la、find、grep/rg、less、tail -f 与 tar 打包解压，敲 rm -rf 前务必确认路径。"
+      "summary": "熟练组合 ls -la、find、grep/rg、less、tail -f 与 tar 打包解压，敲 rm -rf 前务必确认路径。",
+      "resources": [
+        {
+          "label": "Linux Journey 命令行章节",
+          "url": "https://linuxjourney.com/lesson/the-shell",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "vim-nano",
@@ -62,7 +69,14 @@
         "x": 608,
         "y": 272
       },
-      "summary": "至少掌握 Vim 生存与高频键位（i 插入、Esc、/ 搜索、dd 删行、:wq 保存、:q! 强制退出），远程改配置极省心。"
+      "summary": "至少掌握 Vim 生存与高频键位（i 插入、Esc、/ 搜索、dd 删行、:wq 保存、:q! 强制退出），远程改配置极省心。",
+      "resources": [
+        {
+          "label": "OpenVim 互动入门练习",
+          "url": "https://www.openvim.com/",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "perm-proc",
@@ -82,7 +96,14 @@
         "x": 464,
         "y": 392
       },
-      "summary": "吃透 rwx 数字权限（644/755/600）、用户组归属 chown 与 sudo 最小权限原则，平时绝不用 root 裸奔。"
+      "summary": "吃透 rwx 数字权限（644/755/600）、用户组归属 chown 与 sudo 最小权限原则，平时绝不用 root 裸奔。",
+      "resources": [
+        {
+          "label": "Linux Journey 权限管理",
+          "url": "https://linuxjourney.com/lesson/file-permissions",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "process-mgmt",
@@ -102,7 +123,14 @@
         "x": 464,
         "y": 504
       },
-      "summary": "学会编写简单 .service 文件托管后台服务，用 systemctl 启停开机自启，用 journalctl -f 实时查日志。"
+      "summary": "学会编写简单 .service 文件托管后台服务，用 systemctl 启停开机自启，用 journalctl -f 实时查日志。",
+      "resources": [
+        {
+          "label": "ArchWiki：systemd 详尽参考",
+          "url": "https://wiki.archlinuxcn.org/wiki/Systemd",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "net-pkg",
@@ -122,7 +150,14 @@
         "x": 296,
         "y": 624
       },
-      "summary": "配置 ~/.ssh/config 别名与公钥免密登录，掌握 rsync 增量同步文件与 ssh -L 本地端口转发。"
+      "summary": "配置 ~/.ssh/config 别名与公钥免密登录，掌握 rsync 增量同步文件与 ssh -L 本地端口转发。",
+      "resources": [
+        {
+          "label": "ArchWiki：OpenSSH 配置指南",
+          "url": "https://wiki.archlinuxcn.org/wiki/OpenSSH",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "net-tools",

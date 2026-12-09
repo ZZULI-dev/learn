@@ -52,7 +52,14 @@
         "x": 608,
         "y": 216
       },
-      "summary": "熟练掌握 docker run -p -e -v、ps -a、logs -f、exec -it sh、rm/rmi 与 system prune 清理空间。"
+      "summary": "熟练掌握 docker run -p -e -v、ps -a、logs -f、exec -it sh、rm/rmi 与 system prune 清理空间。",
+      "resources": [
+        {
+          "label": "Docker CLI 官方参考",
+          "url": "https://docs.docker.com/reference/cli/docker/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "hub-mirrors",
@@ -82,7 +89,14 @@
         "x": 464,
         "y": 392
       },
-      "summary": "利用构建层缓存：先拷贝依赖清单安装依赖，再拷贝变动频繁的业务代码，避免每次改一行就全量重装。"
+      "summary": "利用构建层缓存：先拷贝依赖清单安装依赖，再拷贝变动频繁的业务代码，避免每次改一行就全量重装。",
+      "resources": [
+        {
+          "label": "Dockerfile 参考手册",
+          "url": "https://docs.docker.com/reference/dockerfile/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "multi-stage",
@@ -92,7 +106,14 @@
         "x": 464,
         "y": 448
       },
-      "summary": "用多阶段构建（AS builder → 拷贝产物到精简运行时镜像）将镜像体积从 GB 级压缩到几十 MB。"
+      "summary": "用多阶段构建（AS builder → 拷贝产物到精简运行时镜像）将镜像体积从 GB 级压缩到几十 MB。",
+      "resources": [
+        {
+          "label": "Docker 多阶段构建指南",
+          "url": "https://docs.docker.com/build/building/multi-stage/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "non-root",
@@ -122,7 +143,14 @@
         "x": 296,
         "y": 624
       },
-      "summary": "数据库等持久化数据必须挂载 Docker Volume；本地开发代码热更新使用 Bind Mount。"
+      "summary": "数据库等持久化数据必须挂载 Docker Volume；本地开发代码热更新使用 Bind Mount。",
+      "resources": [
+        {
+          "label": "Docker 数据卷管理",
+          "url": "https://docs.docker.com/engine/storage/volumes/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "bridge-dns",
@@ -132,7 +160,14 @@
         "x": 296,
         "y": 680
       },
-      "summary": "自定义桥接网络内的容器可直接通过服务名互相解析访问（如 postgres:5432），别再硬编码 localhost 或内网 IP。"
+      "summary": "自定义桥接网络内的容器可直接通过服务名互相解析访问（如 postgres:5432），别再硬编码 localhost 或内网 IP。",
+      "resources": [
+        {
+          "label": "Docker 容器网络指南",
+          "url": "https://docs.docker.com/engine/network/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "env-secrets",
@@ -169,7 +204,14 @@
         "x": 464,
         "y": 856
       },
-      "summary": "熟练声明 services、networks、volumes、ports 与 env_file，实现多容器一键 up/down 编排。"
+      "summary": "熟练声明 services、networks、volumes、ports 与 env_file，实现多容器一键 up/down 编排。",
+      "resources": [
+        {
+          "label": "Docker Compose 文件规范",
+          "url": "https://docs.docker.com/reference/compose-file/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "healthcheck",

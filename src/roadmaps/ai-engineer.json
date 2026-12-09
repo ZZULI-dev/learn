@@ -100,7 +100,14 @@
         "x": 464,
         "y": 448
       },
-      "summary": "借助 JSON Schema / Pydantic / Zod 强制模型输出严格类型化 JSON，让下游代码可靠消费。"
+      "summary": "借助 JSON Schema / Pydantic / Zod 强制模型输出严格类型化 JSON，让下游代码可靠消费。",
+      "resources": [
+        {
+          "label": "Pydantic 官方文档",
+          "url": "https://docs.pydantic.dev/latest/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "tool-calling",
@@ -110,7 +117,14 @@
         "x": 464,
         "y": 504
       },
-      "summary": "掌握 Function Calling 协议往返：模型输出结构化意图 → 服务端执行真实逻辑 → 回传结果继续生成。"
+      "summary": "掌握 Function Calling 协议往返：模型输出结构化意图 → 服务端执行真实逻辑 → 回传结果继续生成。",
+      "resources": [
+        {
+          "label": "Anthropic Tool Use 指南",
+          "url": "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "rag",
@@ -140,7 +154,14 @@
         "x": 296,
         "y": 680
       },
-      "summary": "单独向量检索常漏掉专有名词与精确编号，生产级 RAG 强烈建议采用「向量 + BM25 混合检索」。"
+      "summary": "单独向量检索常漏掉专有名词与精确编号，生产级 RAG 强烈建议采用「向量 + BM25 混合检索」。",
+      "resources": [
+        {
+          "label": "pgvector PostgreSQL 向量扩展",
+          "url": "https://github.com/pgvector/pgvector",
+          "type": "tool"
+        }
+      ]
     },
     {
       "id": "rerank",
@@ -170,7 +191,14 @@
         "x": 464,
         "y": 856
       },
-      "summary": "收集至少 50~100 条覆盖典型需求与刁钻边界的黄金测试集，每次改动自动回归跑分。"
+      "summary": "收集至少 50~100 条覆盖典型需求与刁钻边界的黄金测试集，每次改动自动回归跑分。",
+      "resources": [
+        {
+          "label": "OpenAI Evals 指南",
+          "url": "https://platform.openai.com/docs/guides/evals",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "llm-judge",
@@ -190,7 +218,14 @@
         "x": 464,
         "y": 968
       },
-      "summary": "接入链路追踪（如 Langfuse / OpenTelemetry），监控每一步上下文、P95 延迟与单次请求成本。"
+      "summary": "接入链路追踪（如 Langfuse / OpenTelemetry），监控每一步上下文、P95 延迟与单次请求成本。",
+      "resources": [
+        {
+          "label": "Langfuse 开源 LLM 观测文档",
+          "url": "https://langfuse.com/docs",
+          "type": "tool"
+        }
+      ]
     },
     {
       "id": "agent-workflow",
@@ -277,7 +312,19 @@
         "x": 464,
         "y": 1376
       },
-      "summary": "本机验证开源模型用 Ollama，生产高吞吐私有部署学习 vLLM、量化（AWQ/FP8）与批处理调度。"
+      "summary": "本机验证开源模型用 Ollama，生产高吞吐私有部署学习 vLLM、量化（AWQ/FP8）与批处理调度。",
+      "resources": [
+        {
+          "label": "Ollama 官方文档",
+          "url": "https://ollama.com/",
+          "type": "tool"
+        },
+        {
+          "label": "vLLM 官方文档",
+          "url": "https://docs.vllm.ai/en/latest/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "prod-app",

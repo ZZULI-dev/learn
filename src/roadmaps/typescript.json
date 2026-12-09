@@ -72,7 +72,14 @@
         "x": 192,
         "y": 448
       },
-      "summary": "学会用类型收窄写出零 any、零强转、分支完备的安全业务代码。"
+      "summary": "学会用类型收窄写出零 any、零强转、分支完备的安全业务代码。",
+      "resources": [
+        {
+          "label": "TS Handbook：Narrowing 类型收窄",
+          "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "type-guards",
@@ -112,7 +119,14 @@
         "x": 568,
         "y": 680
       },
-      "summary": "用泛型把类型本身变成参数，优雅封装可复用组件、API 响应包装和工具函数。"
+      "summary": "用泛型把类型本身变成参数，优雅封装可复用组件、API 响应包装和工具函数。",
+      "resources": [
+        {
+          "label": "TS Handbook：Generics 泛型",
+          "url": "https://www.typescriptlang.org/docs/handbook/2/generics.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "generic-fn",
@@ -132,7 +146,14 @@
         "x": 296,
         "y": 680
       },
-      "summary": "熟练运用 Partial、Required、Readonly、Pick、Omit、Record、ReturnType 与 Awaited 避免重复定义类型。"
+      "summary": "熟练运用 Partial、Required、Readonly、Pick、Omit、Record、ReturnType 与 Awaited 避免重复定义类型。",
+      "resources": [
+        {
+          "label": "TS 内置 Utility Types 参考",
+          "url": "https://www.typescriptlang.org/docs/handbook/utility-types.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "keyof-typeof",
@@ -179,7 +200,14 @@
         "x": 464,
         "y": 912
       },
-      "summary": "了解映射类型与模板字面量类型（如 `on${Capitalize<Event>}`），在合适场景减少手工重复声明。"
+      "summary": "了解映射类型与模板字面量类型（如 `on${Capitalize<Event>}`），在合适场景减少手工重复声明。",
+      "resources": [
+        {
+          "label": "Type Challenges 练习题库",
+          "url": "https://github.com/type-challenges/type-challenges",
+          "type": "practice"
+        }
+      ]
     },
     {
       "id": "declaration",
@@ -209,7 +237,14 @@
         "x": 296,
         "y": 1088
       },
-      "summary": "读懂 moduleResolution、target、strict、noUncheckedIndexedAccess 与 paths 路径别名等关键配置。"
+      "summary": "读懂 moduleResolution、target、strict、noUncheckedIndexedAccess 与 paths 路径别名等关键配置。",
+      "resources": [
+        {
+          "label": "TSConfig 官方参数全参考",
+          "url": "https://www.typescriptlang.org/tsconfig/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "zod-runtime",

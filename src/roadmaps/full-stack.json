@@ -116,7 +116,14 @@
         "x": 464,
         "y": 504
       },
-      "summary": "搭配 Tailwind CSS 与无障碍组件原语（如 shadcn/ui、Radix/Reka UI）高效做出精致界面。"
+      "summary": "搭配 Tailwind CSS 与无障碍组件原语（如 shadcn/ui、Radix/Reka UI）高效做出精致界面。",
+      "resources": [
+        {
+          "label": "Tailwind CSS 官方文档",
+          "url": "https://tailwindcss.com/docs",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "backend-api",
@@ -137,7 +144,14 @@
         "x": 296,
         "y": 624
       },
-      "summary": "根据项目规模选用 REST API、tRPC 或 Server Actions，保持边界清晰与运行时参数校验。"
+      "summary": "根据项目规模选用 REST API、tRPC 或 Server Actions，保持边界清晰与运行时参数校验。",
+      "resources": [
+        {
+          "label": "Hono 轻量全栈路由文档",
+          "url": "https://hono.dev/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "auth-session",
@@ -147,7 +161,14 @@
         "x": 296,
         "y": 680
       },
-      "summary": "实现安全的邮箱/OAuth 登录、HttpOnly Cookie 会话管理与资源归属权限校验。"
+      "summary": "实现安全的邮箱/OAuth 登录、HttpOnly Cookie 会话管理与资源归属权限校验。",
+      "resources": [
+        {
+          "label": "Lucia Auth 认证原理指南",
+          "url": "https://thecopenhagenbook.com/",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "file-jobs",
@@ -180,7 +201,14 @@
       },
       "choice": "recommended",
       "choicePosition": "right",
-      "summary": "首选 PostgreSQL 作为主力数据库，覆盖关系事务、JSONB、全文搜索乃至向量检索。"
+      "summary": "首选 PostgreSQL 作为主力数据库，覆盖关系事务、JSONB、全文搜索乃至向量检索。",
+      "resources": [
+        {
+          "label": "PostgreSQL 官方文档",
+          "url": "https://www.postgresql.org/docs/current/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "orm",
@@ -248,7 +276,14 @@
         "x": 296,
         "y": 1200
       },
-      "summary": "配置 GitHub Actions 在每次 PR/Push 时自动跑类型检查、测试与构建，守住主干质量。"
+      "summary": "配置 GitHub Actions 在每次 PR/Push 时自动跑类型检查、测试与构建，守住主干质量。",
+      "resources": [
+        {
+          "label": "GitHub Actions 快速入门",
+          "url": "https://docs.github.com/zh/actions/get-started/quickstart",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "product-delivery",
@@ -268,7 +303,14 @@
         "x": 464,
         "y": 1320
       },
-      "summary": "配置好 Meta/OG 标签、Sitemap、图片优化与缓存策略，让产品打开快且能被搜到。"
+      "summary": "配置好 Meta/OG 标签、Sitemap、图片优化与缓存策略，让产品打开快且能被搜到。",
+      "resources": [
+        {
+          "label": "Google 搜索中心 SEO 入门",
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=zh-cn",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "monitoring",

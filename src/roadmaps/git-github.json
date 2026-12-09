@@ -62,7 +62,19 @@
         "x": 608,
         "y": 272
       },
-      "summary": "项目第一天就写好 .gitignore，严禁提交 .env 密钥、node_modules 与构建产物，推荐遵循 Conventional Commits。"
+      "summary": "项目第一天就写好 .gitignore，严禁提交 .env 密钥、node_modules 与构建产物，推荐遵循 Conventional Commits。",
+      "resources": [
+        {
+          "label": "Conventional Commits 提交规范",
+          "url": "https://www.conventionalcommits.org/zh-hans/",
+          "type": "doc"
+        },
+        {
+          "label": "GitHub 官方 gitignore 模板库",
+          "url": "https://github.com/github/gitignore",
+          "type": "tool"
+        }
+      ]
     },
     {
       "id": "branch-merge",
@@ -109,7 +121,14 @@
         "x": 464,
         "y": 504
       },
-      "summary": "用 git stash 临时收起半成品改动；用 git pull --rebase / 交互式 rebase 整理自己未推送的本地提交。"
+      "summary": "用 git stash 临时收起半成品改动；用 git pull --rebase / 交互式 rebase 整理自己未推送的本地提交。",
+      "resources": [
+        {
+          "label": "Pro Git：变基（Rebase）章节",
+          "url": "https://git-scm.com/book/zh/v2/Git-%E5%88%86%E6%94%AF-%E5%8F%98%E5%9F%BA",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "undo-rescue",
@@ -166,7 +185,14 @@
         "x": 464,
         "y": 800
       },
-      "summary": "生成 Ed25519 SSH 密钥并配置到 GitHub，告别反复输密码；理清 origin 与 upstream 远程别名。"
+      "summary": "生成 Ed25519 SSH 密钥并配置到 GitHub，告别反复输密码；理清 origin 与 upstream 远程别名。",
+      "resources": [
+        {
+          "label": "GitHub SSH 密钥配置指南",
+          "url": "https://docs.github.com/zh/authentication/connecting-to-github-with-ssh",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "pr-review",
@@ -176,7 +202,14 @@
         "x": 464,
         "y": 856
       },
-      "summary": "熟悉 Fork/特性分支 → 小步提交 → 提 PR 评审 → 修改合并的完整远程协作流程。"
+      "summary": "熟悉 Fork/特性分支 → 小步提交 → 提 PR 评审 → 修改合并的完整远程协作流程。",
+      "resources": [
+        {
+          "label": "GitHub Pull Request 官方文档",
+          "url": "https://docs.github.com/zh/pull-requests",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "issues-wiki",
@@ -206,7 +239,14 @@
         "x": 296,
         "y": 1032
       },
-      "summary": "编写 .github/workflows/*.yml，每次提交自动跑 Lint、单测与静态构建，守住代码质量防线。"
+      "summary": "编写 .github/workflows/*.yml，每次提交自动跑 Lint、单测与静态构建，守住代码质量防线。",
+      "resources": [
+        {
+          "label": "GitHub Actions 官方文档",
+          "url": "https://docs.github.com/zh/actions",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "gh-pages",
@@ -216,7 +256,14 @@
         "x": 296,
         "y": 1088
       },
-      "summary": "免费把个人博客、项目文档站或课程作品自动部署到公网 HTTPS 地址。"
+      "summary": "免费把个人博客、项目文档站或课程作品自动部署到公网 HTTPS 地址。",
+      "resources": [
+        {
+          "label": "GitHub Pages 官方文档",
+          "url": "https://docs.github.com/zh/pages",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "open-source",

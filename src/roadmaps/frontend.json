@@ -53,7 +53,14 @@
         "x": 608,
         "y": 220
       },
-      "summary": "了解 DOM 树、CSSOM、重排（Reflow）与重绘（Repaint）、合成层以及浏览器的多进程模型。"
+      "summary": "了解 DOM 树、CSSOM、重排（Reflow）与重绘（Repaint）、合成层以及浏览器的多进程模型。",
+      "resources": [
+        {
+          "label": "MDN 浏览器渲染页面原理",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/Performance/Guides/How_browsers_work",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "html",
@@ -74,7 +81,14 @@
         "x": 464,
         "y": 340
       },
-      "summary": "合理使用 header/nav/main/article/button/a 等语义标签，兼顾代码可读性、SEO 与键盘导航。"
+      "summary": "合理使用 header/nav/main/article/button/a 等语义标签，兼顾代码可读性、SEO 与键盘导航。",
+      "resources": [
+        {
+          "label": "MDN HTML 元素参考",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/HTML/Reference/Elements",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "forms",
@@ -84,7 +98,14 @@
         "x": 464,
         "y": 396
       },
-      "summary": "掌握表单控件、label 关联、原生校验与受控提交，做好防重复点击与清晰错误提示。"
+      "summary": "掌握表单控件、label 关联、原生校验与受控提交，做好防重复点击与清晰错误提示。",
+      "resources": [
+        {
+          "label": "MDN Web 表单指南",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Learn_web_development/Extensions/Forms",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "accessibility",
@@ -144,7 +165,14 @@
         "x": 296,
         "y": 628
       },
-      "summary": "熟练运用媒体查询、容器查询、流式单位与断点策略，兼顾手机、平板与宽屏桌面端。"
+      "summary": "熟练运用媒体查询、容器查询、流式单位与断点策略，兼顾手机、平板与宽屏桌面端。",
+      "resources": [
+        {
+          "label": "web.dev 响应式设计",
+          "url": "https://web.dev/learn/design",
+          "type": "course"
+        }
+      ]
     },
     {
       "id": "tailwind",
@@ -196,7 +224,14 @@
         "x": 464,
         "y": 860
       },
-      "summary": "吃透事件冒泡/捕获、事件委托，以及调用栈、微任务队列与宏任务队列的事件循环顺序。"
+      "summary": "吃透事件冒泡/捕获、事件委托，以及调用栈、微任务队列与宏任务队列的事件循环顺序。",
+      "resources": [
+        {
+          "label": "现代 JS 教程：浏览器与事件",
+          "url": "https://zh.javascript.info/ui",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "async-network",
@@ -206,7 +241,14 @@
         "x": 464,
         "y": 916
       },
-      "summary": "熟练运用 Promise、async/await、Fetch 与 AbortController 处理并发请求、超时和错误兜底。"
+      "summary": "熟练运用 Promise、async/await、Fetch 与 AbortController 处理并发请求、超时和错误兜底。",
+      "resources": [
+        {
+          "label": "现代 JS 教程：Promise 与 async/await",
+          "url": "https://zh.javascript.info/async",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "modules",
@@ -226,7 +268,14 @@
         "x": 464,
         "y": 1028
       },
-      "summary": "善用浏览器 DevTools 的 Sources 断点、Network 抓包、Performance 火焰图与 Memory 面板。"
+      "summary": "善用浏览器 DevTools 的 Sources 断点、Network 抓包、Performance 火焰图与 Memory 面板。",
+      "resources": [
+        {
+          "label": "Chrome DevTools 官方文档",
+          "url": "https://developer.chrome.com/docs/devtools",
+          "type": "tool"
+        }
+      ]
     },
     {
       "id": "framework",
@@ -284,7 +333,19 @@
         "x": 296,
         "y": 1260
       },
-      "summary": "区分服务端缓存状态（如 TanStack Query）与客户端 UI 状态，合理规划 SPA 路由与权限守卫。"
+      "summary": "区分服务端缓存状态（如 TanStack Query）与客户端 UI 状态，合理规划 SPA 路由与权限守卫。",
+      "resources": [
+        {
+          "label": "Pinia 官方中文文档",
+          "url": "https://pinia.vuejs.org/zh/",
+          "type": "doc"
+        },
+        {
+          "label": "TanStack Query 文档",
+          "url": "https://tanstack.com/query/latest",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "engineering",

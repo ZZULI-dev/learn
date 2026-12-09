@@ -72,7 +72,14 @@
         "x": 192,
         "y": 448
       },
-      "summary": "掌握清晰克制的脚本语法；记住边界：超过 150 行或涉及复杂数据结构时果断改用 Python/Go。"
+      "summary": "掌握清晰克制的脚本语法；记住边界：超过 150 行或涉及复杂数据结构时果断改用 Python/Go。",
+      "resources": [
+        {
+          "label": "Greg's BashGuide 免费指南",
+          "url": "https://mywiki.wooledge.org/BashGuide",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "shebang-vars",
@@ -82,7 +89,14 @@
         "x": 464,
         "y": 392
       },
-      "summary": "脚本首行写 #!/usr/bin/env bash，牢记赋值等号两侧无空格，且引用变量几乎永远加双引号 \"$var\"。"
+      "summary": "脚本首行写 #!/usr/bin/env bash，牢记赋值等号两侧无空格，且引用变量几乎永远加双引号 \"$var\"。",
+      "resources": [
+        {
+          "label": "BashFAQ 常见引号与变量陷阱",
+          "url": "https://mywiki.wooledge.org/Quotes",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "control-flow",
@@ -122,7 +136,14 @@
         "x": 296,
         "y": 624
       },
-      "summary": "熟练运用 grep -rn / ripgrep (rg) 结合正则表达式高速检索代码与日志。"
+      "summary": "熟练运用 grep -rn / ripgrep (rg) 结合正则表达式高速检索代码与日志。",
+      "resources": [
+        {
+          "label": "ripgrep 官方指南",
+          "url": "https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md",
+          "type": "tool"
+        }
+      ]
     },
     {
       "id": "sed-awk",
@@ -142,7 +163,14 @@
         "x": 296,
         "y": 736
       },
-      "summary": "现代开发必会 jq 过滤/重塑 API JSON 输出，配合 xargs -0 安全批处理含空格的文件名列表。"
+      "summary": "现代开发必会 jq 过滤/重塑 API JSON 输出，配合 xargs -0 安全批处理含空格的文件名列表。",
+      "resources": [
+        {
+          "label": "jq 官方手册",
+          "url": "https://jqlang.org/manual/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "safety-debug",
@@ -162,7 +190,14 @@
         "x": 464,
         "y": 856
       },
-      "summary": "严肃脚本开头必加 set -euo pipefail：遇错即停、禁止未定义变量、管道任意一环失败即报错。"
+      "summary": "严肃脚本开头必加 set -euo pipefail：遇错即停、禁止未定义变量、管道任意一环失败即报错。",
+      "resources": [
+        {
+          "label": "Bash 非官方严格模式说明",
+          "url": "https://redsymbol.net/articles/unofficial-bash-strict-mode/",
+          "type": "article"
+        }
+      ]
     },
     {
       "id": "shellcheck",

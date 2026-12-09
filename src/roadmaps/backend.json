@@ -150,8 +150,8 @@
       "summary": "吃透 B+ 树索引、最左前缀、EXPLAIN 慢查询调优，以及事务 ACID、隔离级别与行锁机制。",
       "resources": [
         {
-          "label": "Use The Index, Luke!",
-          "url": "https://use-the-index-luke.com/zh-hans",
+          "label": "Use The Index, Luke!（索引原理）",
+          "url": "https://use-the-index-luke.com/",
           "type": "article"
         }
       ]
@@ -191,7 +191,14 @@
         "x": 464,
         "y": 856
       },
-      "summary": "规范资源路径、HTTP 方法与状态码、游标/偏移分页、幂等键设计与 OpenAPI 文档生成。"
+      "summary": "规范资源路径、HTTP 方法与状态码、游标/偏移分页、幂等键设计与 OpenAPI 文档生成。",
+      "resources": [
+        {
+          "label": "OpenAPI 规范文档",
+          "url": "https://swagger.io/specification/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "auth",
@@ -201,7 +208,14 @@
         "x": 464,
         "y": 912
       },
-      "summary": "分清 Session、JWT 与 OAuth 2.0 适用边界，安全哈希存储密码并实现 RBAC 权限控制。"
+      "summary": "分清 Session、JWT 与 OAuth 2.0 适用边界，安全哈希存储密码并实现 RBAC 权限控制。",
+      "resources": [
+        {
+          "label": "OWASP 认证防御速查表",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "rpc-grpc",
@@ -250,7 +264,14 @@
         "x": 296,
         "y": 1144
       },
-      "summary": "用 Kafka 或 RabbitMQ 实现异步解耦与削峰填谷，重点掌握消息不丢、防重复消费（幂等）与死信队列。"
+      "summary": "用 Kafka 或 RabbitMQ 实现异步解耦与削峰填谷，重点掌握消息不丢、防重复消费（幂等）与死信队列。",
+      "resources": [
+        {
+          "label": "RabbitMQ 官方教程",
+          "url": "https://www.rabbitmq.com/tutorials",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "caching-strategy",
@@ -260,7 +281,14 @@
         "x": 296,
         "y": 1200
       },
-      "summary": "理解 Cache-Aside 模式，掌握缓存穿透、击穿、雪崩及缓存与数据库双写一致性的工程解法。"
+      "summary": "理解 Cache-Aside 模式，掌握缓存穿透、击穿、雪崩及缓存与数据库双写一致性的工程解法。",
+      "resources": [
+        {
+          "label": "Redis 缓存模式指南",
+          "url": "https://redis.io/docs/latest/develop/use/patterns/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "concurrency",
@@ -290,7 +318,14 @@
         "x": 464,
         "y": 1376
       },
-      "summary": "为核心业务规则写单元测试，用测试数据库或 Testcontainers 验证关键接口集成链路。"
+      "summary": "为核心业务规则写单元测试，用测试数据库或 Testcontainers 验证关键接口集成链路。",
+      "resources": [
+        {
+          "label": "Testcontainers 官方文档",
+          "url": "https://testcontainers.com/",
+          "type": "tool"
+        }
+      ]
     },
     {
       "id": "docker",
@@ -311,7 +346,14 @@
         "x": 464,
         "y": 1488
       },
-      "summary": "建立结构化日志（带 Request ID）、Prometheus 核心指标与 OpenTelemetry 链路追踪意识。"
+      "summary": "建立结构化日志（带 Request ID）、Prometheus 核心指标与 OpenTelemetry 链路追踪意识。",
+      "resources": [
+        {
+          "label": "OpenTelemetry 官方文档",
+          "url": "https://opentelemetry.io/docs/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "security",

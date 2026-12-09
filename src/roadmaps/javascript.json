@@ -42,7 +42,14 @@
         "x": 608,
         "y": 160
       },
-      "summary": "默认用 const，需要重新赋值再用 let，不用 var；比较用 ===，分清原始值拷贝和对象引用。"
+      "summary": "默认用 const，需要重新赋值再用 let，不用 var；比较用 ===，分清原始值拷贝和对象引用。",
+      "resources": [
+        {
+          "label": "现代 JS 教程：数据类型与基础",
+          "url": "https://zh.javascript.info/first-steps",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "functions",
@@ -82,7 +89,14 @@
         "x": 464,
         "y": 392
       },
-      "summary": "理解词法作用域与闭包（函数记住定义时的环境），以及基于原型的属性查找链与 class 语法糖。"
+      "summary": "理解词法作用域与闭包（函数记住定义时的环境），以及基于原型的属性查找链与 class 语法糖。",
+      "resources": [
+        {
+          "label": "现代 JS 教程：作用域与闭包",
+          "url": "https://zh.javascript.info/closure",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "event-loop",
@@ -92,7 +106,14 @@
         "x": 464,
         "y": 448
       },
-      "summary": "理清调用栈、微任务队列（Promise.then）与宏任务队列（setTimeout/I/O）的执行优先级。"
+      "summary": "理清调用栈、微任务队列（Promise.then）与宏任务队列（setTimeout/I/O）的执行优先级。",
+      "resources": [
+        {
+          "label": "MDN 并发模型与事件循环",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Execution_model",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "async-await",
@@ -102,7 +123,14 @@
         "x": 464,
         "y": 504
       },
-      "summary": "用 async/await + try/catch 写出清晰异步逻辑，熟练用 Promise.all / Promise.allSettled 并发编排。"
+      "summary": "用 async/await + try/catch 写出清晰异步逻辑，熟练用 Promise.all / Promise.allSettled 并发编排。",
+      "resources": [
+        {
+          "label": "现代 JS 教程：Promise 与 async/await",
+          "url": "https://zh.javascript.info/async",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "browser-dom",
@@ -123,7 +151,14 @@
         "x": 296,
         "y": 624
       },
-      "summary": "熟练使用 querySelector、动态节点更新，善用事件冒泡与事件委托优化列表交互性能。"
+      "summary": "熟练使用 querySelector、动态节点更新，善用事件冒泡与事件委托优化列表交互性能。",
+      "resources": [
+        {
+          "label": "MDN DOM 简介与操作",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/API/Document_Object_Model/Introduction",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "fetch-storage",
@@ -134,7 +169,14 @@
         "y": 680
       },
       "summary": "掌握 fetch（记得手动检查 response.ok！）、AbortController 取消请求、localStorage 与 CORS 排错。",
-      "link": "/core-skills/http"
+      "link": "/core-skills/http",
+      "resources": [
+        {
+          "label": "MDN Fetch API 使用指南",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/API/Fetch_API/Using_Fetch",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "devtools",
@@ -164,7 +206,14 @@
         "x": 464,
         "y": 856
       },
-      "summary": "统一使用 ES Modules（import/export）组织代码，了解其静态分析优势与老旧 CommonJS 的区别。"
+      "summary": "统一使用 ES Modules（import/export）组织代码，了解其静态分析优势与老旧 CommonJS 的区别。",
+      "resources": [
+        {
+          "label": "MDN JavaScript 模块",
+          "url": "https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Guide/Modules",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "runtime-env",
@@ -204,7 +253,14 @@
         "x": 296,
         "y": 1088
       },
-      "summary": "配置 ESLint / Biome 自动维持代码整洁，用 Vitest 为核心工具与业务逻辑补齐单元测试。"
+      "summary": "配置 ESLint / Biome 自动维持代码整洁，用 Vitest 为核心工具与业务逻辑补齐单元测试。",
+      "resources": [
+        {
+          "label": "Vitest 官方文档",
+          "url": "https://vitest.dev/",
+          "type": "doc"
+        }
+      ]
     },
     {
       "id": "to-typescript",
