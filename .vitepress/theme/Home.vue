@@ -223,10 +223,11 @@ const roadmapCatalog = [
           <strong>ZZULI.dev</strong> · 内容采用 CC BY-SA 4.0，代码采用 MIT 开源
         </p>
         <nav class="zz-home-footer__links" aria-label="底部导航">
+          <a href="https://zzuli.dev" target="_blank" rel="noreferrer">校友社区</a>
           <a :href="withBase('/roadmap-editor')">路线图编辑器</a>
           <a :href="withBase('/contributing/guide')">参与贡献</a>
           <a :href="withBase('/more')">加入社区</a>
-          <a href="https://github.com/zzuli-dev" target="_blank" rel="noreferrer">GitHub Org</a>
+          <a href="https://github.com/ZZULI-dev" target="_blank" rel="noreferrer">GitHub Org</a>
         </nav>
       </div>
     </footer>
