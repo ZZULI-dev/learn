@@ -1,9 +1,10 @@
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { roadmapDefinitionById, roadmapDefinitions } from '../.vitepress/roadmap-definitions.mjs'
 import { isRoadmapGraphData } from '../.vitepress/roadmap-schema.mjs'
 
-const roadmapsDir = resolve(process.cwd(), 'src/roadmaps')
+const srcDir = resolve(process.cwd(), 'src')
+const roadmapsDir = resolve(srcDir, 'roadmaps')
 
 function nodeBox(node) {
   const sizes = {
@@ -23,11 +24,21 @@ function nodeBox(node) {
   }
 }
 
+function internalLinkExists(route) {
+  if (route === '/') return existsSync(resolve(srcDir, 'index.md'))
+  const clean = route.replace(/^\//, '').replace(/\/$/, '')
+  return existsSync(resolve(srcDir, `${clean}.md`)) || existsSync(resolve(srcDir, clean, 'index.md'))
+}
+
 const files = readdirSync(roadmapsDir)
   .filter((name) => name.endsWith('.json'))
   .sort()
 
 const errors = []
+let totalTrackable = 0
+let totalWithSummary = 0
+let totalWithLinks = 0
+let totalWithResources = 0
 
 for (const definition of roadmapDefinitions) {
   if (!files.includes(definition.fileName)) {
@@ -53,6 +64,26 @@ for (const file of files) {
   const definition = roadmapDefinitionById.get(graph.id)
   if (!definition || definition.fileName !== file) {
     errors.push(`${file}: id "${graph.id}" does not match roadmap-definitions.mjs`)
+  }
+
+  for (const node of graph.nodes) {
+    if (node.kind === 'main' || node.kind === 'branch') {
+      totalTrackable += 1
+      if (typeof node.summary === 'string' && node.summary.trim().length > 0) {
+        totalWithSummary += 1
+      } else {
+        errors.push(`${file}: node "${node.id}" is missing summary`)
+      }
+    }
+    if (node.link) {
+      totalWithLinks += 1
+      if (!internalLinkExists(node.link)) {
+        errors.push(`${file}: node "${node.id}" link "${node.link}" does not resolve to a page in src/`)
+      }
+    }
+    if (Array.isArray(node.resources) && node.resources.length > 0) {
+      totalWithResources += 1
+    }
   }
 
   const { width: vw, height: vh } = graph.viewport
@@ -86,4 +117,6 @@ if (errors.length > 0) {
   process.exit(1)
 }
 
-console.log(`Validated ${files.length} roadmaps (schema + viewport + collision checks passed).`)
+console.log(
+  `Validated ${files.length} roadmaps: ${totalWithSummary}/${totalTrackable} nodes have summaries, ${totalWithLinks} internal links, ${totalWithResources} resource lists (schema + viewport + collision checks passed).`,
+)

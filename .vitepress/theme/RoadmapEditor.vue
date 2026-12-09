@@ -26,6 +26,7 @@ import type {
   RoadmapGraph,
   RoadmapHandle,
   RoadmapNodeKind,
+  RoadmapResource,
 } from './roadmaps/types'
 import RoadmapEditorNode from './RoadmapEditorNode.vue'
 import './roadmap-editor.css'
@@ -35,6 +36,9 @@ interface EditorNodeData {
   kind: RoadmapNodeKind
   choice?: RoadmapChoice
   choicePosition?: RoadmapChoicePosition
+  summary?: string
+  link?: string
+  resources?: RoadmapResource[]
 }
 
 interface EditorEdgeData {
@@ -121,6 +125,11 @@ const graph = computed<RoadmapGraph>(() => ({
     },
     ...(node.data.choice ? { choice: node.data.choice } : {}),
     ...(node.data.choicePosition ? { choicePosition: node.data.choicePosition } : {}),
+    ...(node.data.summary?.trim() ? { summary: node.data.summary.trim() } : {}),
+    ...(node.data.link?.trim() && node.data.link.trim().startsWith('/')
+      ? { link: node.data.link.trim() }
+      : {}),
+    ...(node.data.resources?.length ? { resources: node.data.resources } : {}),
   })),
   edges: edges.value.map((edge) => ({
     id: edge.id,
@@ -149,6 +158,9 @@ function toEditorNodes(source: RoadmapGraph): EditorNode[] {
       kind: node.kind,
       ...(node.choice ? { choice: node.choice } : {}),
       ...(node.choicePosition ? { choicePosition: node.choicePosition } : {}),
+      ...(node.summary ? { summary: node.summary } : {}),
+      ...(node.link ? { link: node.link } : {}),
+      ...(node.resources?.length ? { resources: node.resources.map((item) => ({ ...item })) } : {}),
     },
   }))
 }
@@ -1083,6 +1095,24 @@ watch(
               <input v-model.number="selectedNode.position.y" type="number" @input="updateSelectedNode" />
             </label>
           </div>
+          <label v-if="selectedNode.data.kind === 'main' || selectedNode.data.kind === 'branch'">
+            节点说明
+            <textarea
+              v-model="selectedNode.data.summary"
+              rows="3"
+              maxlength="240"
+              placeholder="一句话说明学习目标与要点"
+              @input="updateSelectedNode"
+            ></textarea>
+          </label>
+          <label v-if="selectedNode.data.kind === 'main' || selectedNode.data.kind === 'branch'">
+            站内专题链接
+            <input
+              v-model="selectedNode.data.link"
+              placeholder="/core-skills/http"
+              @input="updateSelectedNode"
+            />
+          </label>
         </template>
 
         <template v-else-if="selectedEdge">

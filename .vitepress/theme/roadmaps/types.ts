@@ -3,6 +3,13 @@ export type RoadmapChoicePosition = 'left' | 'right'
 export type RoadmapNodeKind = 'root' | 'main' | 'branch' | 'note'
 export type RoadmapEdgeKind = 'main' | 'branch'
 export type RoadmapHandle = 'top' | 'right' | 'bottom' | 'left'
+export type RoadmapResourceType = 'doc' | 'course' | 'practice' | 'article' | 'tool'
+
+export interface RoadmapResource {
+  label: string
+  url: string
+  type?: RoadmapResourceType
+}
 
 export interface RoadmapPosition {
   x: number
@@ -16,6 +23,9 @@ export interface RoadmapNode {
   position: RoadmapPosition
   choice?: RoadmapChoice
   choicePosition?: RoadmapChoicePosition
+  summary?: string
+  link?: string
+  resources?: RoadmapResource[]
 }
 
 export interface RoadmapEdge {

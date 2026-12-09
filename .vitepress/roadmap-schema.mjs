@@ -3,6 +3,7 @@ const edgeKinds = new Set(['main', 'branch'])
 const choices = new Set(['recommended', 'alternative'])
 const choicePositions = new Set(['left', 'right'])
 const handles = new Set(['top', 'right', 'bottom', 'left'])
+const resourceTypes = new Set(['doc', 'course', 'practice', 'article', 'tool'])
 
 function isRecord(value) {
   return Boolean(value) && typeof value === 'object' && !Array.isArray(value)
@@ -10,6 +11,14 @@ function isRecord(value) {
 
 function isFiniteNumber(value) {
   return typeof value === 'number' && Number.isFinite(value)
+}
+
+function isResource(value) {
+  if (!isRecord(value)) return false
+  if (typeof value.label !== 'string' || value.label.trim().length === 0) return false
+  if (typeof value.url !== 'string' || !/^(https?:\/\/|\/)/.test(value.url)) return false
+  if (value.type !== undefined && !resourceTypes.has(String(value.type))) return false
+  return true
 }
 
 function isNode(value) {
@@ -20,6 +29,15 @@ function isNode(value) {
     !nodeKinds.has(String(value.kind)) ||
     !isFiniteNumber(value.position.x) ||
     !isFiniteNumber(value.position.y)
+  ) {
+    return false
+  }
+
+  if (value.summary !== undefined && typeof value.summary !== 'string') return false
+  if (value.link !== undefined && (typeof value.link !== 'string' || !value.link.startsWith('/'))) return false
+  if (
+    value.resources !== undefined &&
+    (!Array.isArray(value.resources) || value.resources.length > 8 || !value.resources.every(isResource))
   ) {
     return false
   }
